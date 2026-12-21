@@ -1,0 +1,92 @@
+# Ch.17: The Last of the Six
+
+🌐 [简体中文](Restoration-of-Grado-ZH-Ch17) | **English** | [日本語](Restoration-of-Grado-JA-Ch17)
+
+⬅️ [Previous Chapter: Ch.16: The Southern Fissure](Restoration-of-Grado-EN-Ch16) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.18: The Regent's End](Restoration-of-Grado-EN-Ch18) ➡️
+
+## Chapter Overview
+
+| | |
+| --- | --- |
+| **Map Dimensions** | `20 × 14` (TileConfig 3) |
+| **Prep Screen** | Yes |
+| **Max Deployment** | 11 |
+| **Victory Condition** | Defeat all phantoms |
+| **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
+| **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
+| **Player / Enemy BGM** | `SONG_LAND_OF_PROMISE` / `SONG_TWISTED_SHADOWS_A` |
+
+## Tactical Terrain Map (Decoded from Live Game Map)
+
+```text
+              1111111111
+    01234567890123456789
+   +--------------------+
+ 0 |~~~~~~~~~~~~~~~~~~~~|
+ 1 |~..................~|
+ 2 |~..C......V.....C..~|
+ 3 |~.........B........~|
+ 4 |~.........B........~|
+ 5 |~...B..........B...~|
+ 6 |~..................~|
+ 7 |~..................~|
+ 8 |~....B........B....~|
+ 9 |~..................~|
+10 |~.......PP.........~|
+11 |~......PPPPP....C..~|
+12 |~.......PPPP.......~|
+13 |~~~~~~~~~~~~~~~~~~~~|
+   +--------------------+
+```
+
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+
+## Story Summary & Key Events
+
+Inside the Imperial Crypt, Regent Roderich attempts to claim Grado's Sacred Twins, awakening phantoms of the five fallen Imperial Generals—Valter, Selena, Caellach, Riev, and Glen! The last of the Six must lay them to rest.
+
+## Walkthrough & Tactical Strategy
+
+1. **GAIDEN UNLOCK — DO NOT MISS!** Visit the **Prayer Stele at `(10, 2)`** before defeating the last phantom! This sets `GRADO_FLAG_CH18X_OPEN = 1` and unlocks **Ch.18x: May Everyone Be Happy** after Ch.18.
+2. **Claim Both Grado Sacred Twins Before Clearing**:
+  - Chest `(3, 2)`: **Garm** (+5 Spd S-rank Axe, Monster-effective) + **+3,000G**!
+  - Chest `(16, 2)`: **Gleipnir** (+5 Skl S-rank Dark Tome, Monster-effective)!
+  - Chest `(16, 11)`: **Master Seal**!
+3. **Tackle the Five Fallen Generals One by One**:
+  - **Valter** (Wyvern Knight Lv.13, Pierce): snipe with bows/magic immediately.
+  - **Selena** (Mage Knight Lv.13, 17 Res): hit with physical lances/axes.
+  - **Caellach** (Hero Lv.13): bait with lance/magic.
+  - **Riev** (Bishop Lv.13, 21 Skl / 19 Spd): burst physically.
+  - **Glen** (Wyvern Lord Lv.14, 18 Def / 5 Res): delete with magic!
+4. Roderich withdraws for Ch.18; once the stele and all 3 chests are secured, finish the final phantom to clear.
+
+> 💡 Garm (Duessel/Dozla/Halric), Gleipnir (Knoll/Ewan), and Ch.16's Vidofnir (Amelia/Cormag/Tana) are your ultimate weapons for Ch.Final!
+
+## Villages, Houses, Chests & Shops
+
+| Coords | Type | Contents / Reward | Trigger / Unlock Condition |
+| --- | --- | --- | --- |
+| `(10, 2)` | Prayer Stele (Gaiden Key) | **Unlocks Ch.18x: May Everyone Be Happy** | Visit `(10, 2)` before routing |
+| `(3, 2)` | Chest | **Garm (Sacred Twin Axe)** + 3,000G | Open chest |
+| `(16, 2)` | Chest | **Gleipnir (Sacred Twin Dark Tome)** | Open chest |
+| `(16, 11)` | Chest | **Master Seal** | Open chest |
+
+## Enemy Roster (Normal/Hard Baseline)
+
+| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | ---: | --- | --- | --- | --- |
+| **[Boss] Valter** | Wyvern Kn. | 13 | `(4, 5)` | Killer Lance | — | Aggressive |
+| **[Boss] Selena** | Mage Knight | 13 | `(15, 5)` | Elfire | — | Aggressive |
+| **[Boss] Caellach** | Hero | 13 | `(5, 8)` | Silver Axe | — | Aggressive |
+| **[Boss] Riev** | Bishop | 13 | `(14, 8)` | Aura | — | Aggressive |
+| **[Boss] Glen** | Wyvern Lord | 14 | `(10, 4)` | Silver Lance | — | Guard / Range |
+| **[Boss] Roderich** | General | 12 | `(10, 3)` | Spear | — | Guard / Range |
+
+## Reinforcements & Turn Triggers
+
+- No turn-based reinforcements—lure and defeat each of the five fallen generals methodically.
+
+---
+⬅️ [Previous Chapter: Ch.16: The Southern Fissure](Restoration-of-Grado-EN-Ch16) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.18: The Regent's End](Restoration-of-Grado-EN-Ch18) ➡️
+
+*Data on this page is generated directly from `examples/restoration-of-grado/` and framework tables to match the compiled ROM.*

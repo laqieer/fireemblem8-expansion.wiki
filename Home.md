@@ -5,11 +5,26 @@ Welcome to the project wiki for
 a modern GCC/AAPCS framework for building Fire Emblem: The Sacred Stones
 expansions.
 
-> **Documentation policy:** this wiki is a concise navigation portal.
-> The versioned Markdown files in the repository are the authoritative
-> technical documentation and are checked by CI.
+> **Documentation policy:** for the core framework, the versioned Markdown files
+> in the repository (`docs/`) remain the authoritative technical documentation
+> and are checked by CI. For the playable example campaign (**Restoration of
+> Grado**), this wiki also hosts complete trilingual player walkthroughs and
+> game data generated directly from the repository's live game sources.
 
-## Quick start
+## Example Project Player Wiki — Restoration of Grado
+
+Complete chapter-by-chapter walkthroughs (22 chapters), character recruitment,
+base stats, growth rates & Lv.20 averages, class caps & promotions, weapons &
+items, shops & chests, supports, combat formulas, branching choices, and all
+endings in all **3 supported in-game languages**:
+
+| Language | Player Wiki Portal | Direct Highlights |
+| --- | --- | --- |
+| **简体中文 (Simplified Chinese)** | [《古拉德复兴录》攻略与资料首页](Restoration-of-Grado-ZH) | [全22章攻略](Restoration-of-Grado-ZH) · [人物加入](Restoration-of-Grado-ZH-Characters-Recruitment) · [全武器道具](Restoration-of-Grado-ZH-Items) · [分支与结局](Restoration-of-Grado-ZH-Choices-Endings) |
+| **English** | [Restoration of Grado — Walkthrough & Data Home](Restoration-of-Grado-EN) | [22-Ch Walkthrough](Restoration-of-Grado-EN) · [Recruitment](Restoration-of-Grado-EN-Characters-Recruitment) · [Weapons & Items](Restoration-of-Grado-EN-Items) · [Choices & Endings](Restoration-of-Grado-EN-Choices-Endings) |
+| **日本語 (Japanese)** | [『グラド復興記』攻略＆データベース トップ](Restoration-of-Grado-JA) | [全22章攻略](Restoration-of-Grado-JA) · [仲間加入表](Restoration-of-Grado-JA-Characters-Recruitment) · [武器・アイテム](Restoration-of-Grado-JA-Items) · [分岐・ED一覧](Restoration-of-Grado-JA-Choices-Endings) |
+
+## Quick start (Framework)
 
 From a repository checkout:
 

@@ -1,0 +1,104 @@
+# Ch.18: The Regent's End
+
+🌐 [简体中文](Restoration-of-Grado-ZH-Ch18) | **English** | [日本語](Restoration-of-Grado-JA-Ch18)
+
+⬅️ [Previous Chapter: Ch.17: The Last of the Six](Restoration-of-Grado-EN-Ch17) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.18x: May Everyone Be Happy](Restoration-of-Grado-EN-Ch18x) ➡️
+
+## Chapter Overview
+
+| | |
+| --- | --- |
+| **Map Dimensions** | `20 × 14` (TileConfig 3) |
+| **Prep Screen** | Yes |
+| **Max Deployment** | 12 |
+| **Victory Condition** | Defend the Hall (10t) |
+| **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
+| **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
+| **Player / Enemy BGM** | `SONG_TRUTH_DESPAIR_AND_HOPE` / `SONG_TWISTED_SHADOWS_A` |
+
+## Tactical Terrain Map (Decoded from Live Game Map)
+
+```text
+              1111111111
+    01234567890123456789
+   +--------------------+
+ 0 |####################|
+ 1 |####################|
+ 2 |#..#.....oKo....#..#|
+ 3 |#..#..o.PPP..o..#..#|
+ 4 |#......PPPPP.......#|
+ 5 |#....RR.PPPP.RR....#|
+ 6 |#..................#|
+ 7 |#..................#|
+ 8 |#.....o......o.....#|
+ 9 |#..............###.#|
+10 |#...............V..#|
+11 |#.........B....B...#|
+12 |#..................#|
+13 |####################|
+   +--------------------+
+```
+
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+
+## Story Summary & Key Events
+
+As the Constitutional Convention opens, Regent Roderich and Count Lund launch a desperate coup. Defend the four delegates, resolve Roderich and Lund's fates, and cast the historic vote that defines New Grado's national ending!
+
+## Walkthrough & Tactical Strategy
+
+1. Objective: **Defend the Hall for 10 turns** (or **Rout**). Shield the **4 Green delegates** on the flanks (delegate survival determines Smooth / Mixed / Conflict transition tone).
+2. **Non-Lethal Capture of Roderich (Recommended!)**: Move **Amelia or Duessel** next to **Roderich** (Lv.15 General, Silver Lance + Tomahawk) and choose **Talk** to **capture** him peacefully! Capturing him removes him cleanly AND **prevents the Ch.Final Martyr Paladin spawn** triggered by killing him.
+3. **Trap Count Lund (if Elwin survived Ch.14)**: Visit the southeast holding room `(16, 10)` **before Turn 5** to free **Elwin**. His testimony seals the hall exits so Lund's Turn 5+ escape fails (`ABANDONED`)! Otherwise, defeat Lund before he exits `(17..18, 10..12)`.
+4. Clear awards **+2,000G** and opens the **4-Way National Direction Vote (`STATE-DIRECTION`)**: **Central Republic**, **Federated Autonomy**, **Treaty Protectorate**, or **Civic Reckoning**. Advances to **Ch.18x** if unlocked in Ch.17, else **Ch.Final**!
+
+> 💡 Keep a separate save slot at Ch.18 Prep so you can easily experience all 4 National Endings afterward!
+
+## Villages, Houses, Chests & Shops
+
+| Coords | Type | Contents / Reward | Trigger / Unlock Condition |
+| --- | --- | --- | --- |
+| `(16, 10)` | Holding Room | Free Elwin → traps Lund on Turn 5+ escape | Elwin survived Ch.14 & visit `(16, 10)` |
+| `Talk Roderich` | Non-Lethal Capture | Captures Roderich & avoids Ch.Final Martyr wave | Amelia or Duessel talks to Roderich |
+| `Clear` | Clear Reward | +2,000G + 4-Way National Direction Vote | Defend 10 turns or rout coup forces |
+
+## Chapter Strategic Choices & Consequences
+
+### Ch.18: New Grado Constitutional Direction (Selects the 4 National Endings!) (`STATE-DIRECTION`)
+
+| Option | Effects / Notes |
+| --- | --- |
+| **Central Republic** | Selects the **Central Republic** National Ending; unlocks Odo & Perrin Central solo variants. |
+| **Federated Autonomy** | Selects the **Federated Autonomy** National Ending; unlocks Perrin Autonomy solo variant. |
+| **Treaty Protectorate** | Selects the **Treaty Protectorate** National Ending; unlocks Natasha & Cormag×Tana (SUP-019) Foreign variants. |
+| **Civic Reckoning** | Selects the **Civic Reckoning** National Ending; unlocks Odo Reckoning solo variant. |
+
+➡️ [Story Arc, Strategic Choices & All Endings](Restoration-of-Grado-EN-Choices-Endings)
+
+## Allied / Neutral NPC Units
+
+| Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | ---: | --- | --- |
+| Villager | Civilian | 1 | `(5, 5)` | — |
+| Villager | Civilian | 1 | `(6, 5)` | — |
+| Villager | Civilian | 1 | `(13, 5)` | — |
+| Villager | Civilian | 1 | `(14, 5)` | — |
+
+## Enemy Roster (Normal/Hard Baseline)
+
+| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | ---: | --- | --- | --- | --- |
+| Soldier | Paladin | 11 | `(6, 10)` | Silver Lance | — | Aggressive |
+| Soldier | Hero | 11 | `(13, 10)` | Silver Sword | — | Aggressive |
+| **[Boss] Lund** | Sage | 10 | `(15, 11)` | Elfire | — | Guard / Range |
+| **[Boss] Roderich** | General | 15 | `(10, 11)` | Silver Lance, Tomahawk | Yes | Aggressive |
+
+## Reinforcements & Turn Triggers
+
+- **Turns 5–10 Enemy**: Count Lund attempts to flee toward `(17..18, 10..12)` (intercepted if Elwin was freed).
+- **Turn 10 Player**: Defense clear and 4-way constitutional vote.
+
+---
+⬅️ [Previous Chapter: Ch.17: The Last of the Six](Restoration-of-Grado-EN-Ch17) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.18x: May Everyone Be Happy](Restoration-of-Grado-EN-Ch18x) ➡️
+
+*Data on this page is generated directly from `examples/restoration-of-grado/` and framework tables to match the compiled ROM.*

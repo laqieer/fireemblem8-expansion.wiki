@@ -1,0 +1,95 @@
+# Ch.7: Glen's Old Guard
+
+🌐 [简体中文](Restoration-of-Grado-ZH-Ch07) | **English** | [日本語](Restoration-of-Grado-JA-Ch07)
+
+⬅️ [Previous Chapter: Ch.6: Renais Envoys](Restoration-of-Grado-EN-Ch06) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.8: Salt Road Revolt](Restoration-of-Grado-EN-Ch08) ➡️
+
+## Chapter Overview
+
+| | |
+| --- | --- |
+| **Map Dimensions** | `17 × 13` (TileConfig 4) |
+| **Prep Screen** | Yes |
+| **Max Deployment** | 10 |
+| **Victory Condition** | Defeat Delvin |
+| **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
+| **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
+| **Player / Enemy BGM** | `SONG_DETERMINATION` / `SONG_ASSAULT` |
+
+## Tactical Terrain Map (Decoded from Live Game Map)
+
+```text
+              1111111
+    01234567890123456
+   +-----------------+
+ 0 |MMM.###...###.M^M|
+ 1 |MM......B......MM|
+ 2 |M....+=====+....M|
+ 3 |^.......B.......^|
+ 4 |...##...=...##...|
+ 5 |......t.=.t......|
+ 6 |...tt...=...tt...|
+ 7 |........=........|
+ 8 |..t...B.=.R...t..|
+ 9 |M....tt.=.tt....M|
+10 |M......PPP......M|
+11 |^M....PPPPP....M^|
+12 |MMM.....PP....M^M|
+   +-----------------+
+```
+
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+
+## Story Summary & Key Events
+
+General Glen's former wyvern battalion is riled up by hardliner Delvin and Baldric. Cormag confronts old comrades Oran and Falk to rally the wavering wingmen before bloodshed escalates.
+
+## Walkthrough & Tactical Strategy
+
+1. **Two Key Talks**:
+  1. Talk to Green Wyvern Rider **Falk** `(10, 8)` with **Cormag or Amelia** to recruit him.
+  2. Have **Cormag** Talk to **Oran** so Oran and the wavering wyverns stand down and leave the field (`GRADO_FLAG_CH07_GUARD_KEPT`).
+2. Watch out for map **Ballistae** (extra on Hard)—keep Cormag, Vanessa, and Falk outside their firing radius!
+3. Baldric withdraws again if defeated. Use magic (Knoll, Vera) and bows (Reva, Neimi) to pierce high-Def wyverns, then focus down Boss **Delvin** (Lv.11 Wyvern Rider, 16 Str / 15 Def) to clear and earn **+2,000G**.
+
+> 💡 Because victory triggers immediately on defeating Delvin, make sure to recruit Falk and have Cormag talk to Oran first!
+
+## Recruitments & Talk Events
+
+| Character | Class | Lv | Starting / Equipped Items | Recruitment Method |
+| --- | --- | ---: | --- | --- |
+| **[Falk](Restoration-of-Grado-EN-Characters-Stats)** | Wyvern Rider | 7 | Iron Lance, Vulnerary | Talk with **Cormag** or **Amelia** in Ch.7 (starts as Green NPC) |
+
+## Villages, Houses, Chests & Shops
+
+| Coords | Type | Contents / Reward | Trigger / Unlock Condition |
+| --- | --- | --- | --- |
+| `Clear` | Clear Reward | +2,000G | Defeat Delvin |
+
+## Allied / Neutral NPC Units
+
+| Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | ---: | --- | --- |
+| Falk | Wyvern Rider | 7 | `(10, 8)` | Iron Lance, Vulnerary |
+
+## Enemy Roster (Normal/Hard Baseline)
+
+| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | ---: | --- | --- | --- | --- |
+| **[Boss] Delvin** | Wyvern Rider | 11 | `(8, 3)` | Steel Lance, Javelin | Yes | Guard / Range |
+| **[Boss] Oran** | Wyvern Rider | 8 | `(6, 8)` | Iron Lance, Vulnerary | — | Guard / Range |
+| Remnant | Wyvern Rider | 8 | `(5, 7)` | Iron Lance | — | Guard / Range |
+| Remnant | Wyvern Rider | 8 | `(7, 7)` | Javelin | — | Guard / Range |
+| Soldier | Archer | 9 | `(5, 2)` | Iron Bow | — | Guard / Range |
+| Soldier | Archer | 9 | `(11, 2)` | Iron Bow | — | Guard / Range |
+| **[Boss] Baldric** | Wyvern Rider | 10 | `(8, 1)` | Steel Lance, Javelin | — | Guard / Range |
+
+## Reinforcements & Turn Triggers
+
+- **Turn 3 Player**: Warning.
+- **Turn 4 Enemy**: Wyvern reinforcement wave.
+
+---
+⬅️ [Previous Chapter: Ch.6: Renais Envoys](Restoration-of-Grado-EN-Ch06) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.8: Salt Road Revolt](Restoration-of-Grado-EN-Ch08) ➡️
+
+*Data on this page is generated directly from `examples/restoration-of-grado/` and framework tables to match the compiled ROM.*

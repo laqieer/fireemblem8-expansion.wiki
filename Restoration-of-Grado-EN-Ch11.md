@@ -1,0 +1,99 @@
+# Ch.11: Winter of Hunger
+
+🌐 [简体中文](Restoration-of-Grado-ZH-Ch11) | **English** | [日本語](Restoration-of-Grado-JA-Ch11)
+
+⬅️ [Previous Chapter: Ch.10: Whose Guilt](Restoration-of-Grado-EN-Ch10) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.12: Prince's Shadow](Restoration-of-Grado-EN-Ch12) ➡️
+
+## Chapter Overview
+
+| | |
+| --- | --- |
+| **Map Dimensions** | `20 × 13` (TileConfig 1) |
+| **Prep Screen** | Yes |
+| **Max Deployment** | 10 |
+| **Victory Condition** | Escort grain |
+| **Defeat Condition** | Amelia is defeated, OR all grain wagons are destroyed before delivery. |
+| **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
+| **Player / Enemy BGM** | `SONG_RISE_ABOVE` / `SONG_ASSAULT` |
+
+## Tactical Terrain Map (Decoded from Live Game Map)
+
+```text
+              1111111111
+    01234567890123456789
+   +--------------------+
+ 0 |^^........~......^^^|
+ 1 |^.H.......~.......^^|
+ 2 |^.=..tt...~........^|
+ 3 |..=....t..~..tt.....|
+ 4 |.P=.......~....t....|
+ 5 |.PP.......~.........|
+ 6 |.PPPR======B======★.|
+ 7 |.PP.R.....=......=..|
+ 8 |.PP.......~....t.=..|
+ 9 |.....tt...~..tt..=..|
+10 |^......t..~......=..|
+11 |^.........~......H.^|
+12 |^^^.......~.......^^|
+   +--------------------+
+```
+
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+
+## Story Summary & Key Events
+
+A brutal winter famine strikes Grado as Krahl returns to ambush the relief grain convoy. Escort the wagons safely to the eastern depot, end Krahl's threat, and decide how to ration scarce grain.
+
+## Walkthrough & Tactical Strategy
+
+1. **Special Loss Condition**: If **all Green grain wagons** are destroyed before reaching the eastern delivery zone, you lose immediately! Clear the road ahead or **Rescue-carry** a wagon straight into the delivery zone.
+2. If you signed Full or Limited Accord with Renais in Ch.6, you receive **+1,000G** subsidy here.
+3. Send fliers to visit both relief houses: Peninsula `(2, 1)` and South `(17, 11)` to record regional relief flags.
+4. Defeat **Krahl** permanently, confirm grain delivery in the east zone, and **Seize `(18, 6)`** with Amelia for **+2,000G**.
+5. **Clear Choice (`CHOICE-RATION`)**: Picking **Feed Frontier** or **Split Evenly** avoids the Ch.Final Wight penalty wave caused by **Feed Capital**.
+
+> 💡 Watch for enemy Longbow range around the central road so fragile grain wagons aren't sniped.
+
+## Villages, Houses, Chests & Shops
+
+| Coords | Type | Contents / Reward | Trigger / Unlock Condition |
+| --- | --- | --- | --- |
+| `Opening` | Renais Subsidy | +1,000G (if Renais Full/Limited pact active) | Ch.6 Full or Limited Accord |
+| `(2, 1) / (17, 11)` | Relief Houses (×2) | Records Peninsula & South famine-relief flags | Visit both houses |
+| `(18, 6)` | Clear Reward | +2,000G | Deliver grain & seize with Amelia |
+
+## Chapter Strategic Choices & Consequences
+
+### Ch.11: Winter Famine Rationing (`STATE-RATION`)
+
+| Option | Effects / Notes |
+| --- | --- |
+| **Feed Capital** | Prioritizes the capital: **spawns an extra Silver Lance Wight wave in Ch.Final!** |
+| **Feed Frontier** | Prioritizes frontier famine relief; improves Ch.13 refugee resilience and epilogue welfare. |
+| **Split Evenly** | Even distribution across all provinces with no Ch.Final penalty wave. |
+
+➡️ [Story Arc, Strategic Choices & All Endings](Restoration-of-Grado-EN-Choices-Endings)
+
+## Allied / Neutral NPC Units
+
+| Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | ---: | --- | --- |
+| Wagon | Civilian | 1 | `(4, 6)` | — |
+| Wagon | Civilian | 1 | `(4, 7)` | — |
+
+## Enemy Roster (Normal/Hard Baseline)
+
+| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | ---: | --- | --- | --- | --- |
+| Brigand | Brigand | 12 | `(8, 4)` | Steel Axe | — | Aggressive |
+| Monster | Revenant | 12 | `(12, 9)` | Rotten Claw | — | Aggressive |
+| **[Boss] Krahl** | Warrior | 10 | `(11, 6)` | Steel Axe, Longbow, Knight Crest | Yes | Guard / Range |
+
+## Reinforcements & Turn Triggers
+
+- Focus on breaking Krahl's ambush line and escorting at least one grain wagon into the eastern delivery area before seizing.
+
+---
+⬅️ [Previous Chapter: Ch.10: Whose Guilt](Restoration-of-Grado-EN-Ch10) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.12: Prince's Shadow](Restoration-of-Grado-EN-Ch12) ➡️
+
+*Data on this page is generated directly from `examples/restoration-of-grado/` and framework tables to match the compiled ROM.*
