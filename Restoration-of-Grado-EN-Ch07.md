@@ -16,6 +16,27 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_DETERMINATION` / `SONG_ASSAULT` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.7: Glen's Old Guard — Live Game Map (Annotated Units & Area Events)](images/maps/CH07.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(8, 11)` |
+| **`P2`** | Cormag | `(9, 11)` |
+| **`P3`** | Duessel | `(7, 11)` |
+| **`P4`** | Natasha | `(6, 11)` |
+| **`P5`** | Knoll | `(10, 11)` |
+| **`P6`** | Vera | `(8, 10)` |
+| **`P7`** | Franz | `(7, 10)` |
+| **`P8`** | Vanessa | `(9, 10)` |
+| **`P9`** | Neimi | `(8, 12)` |
+| **`P10`** | Colm | `(9, 12)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -68,26 +89,37 @@ General Glen's former wyvern battalion is riled up by hardliner Delvin and Baldr
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Falk | Wyvern Rider | 7 | `(10, 8)` | Iron Lance, Vulnerary |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Falk | Wyvern Rider | 7 | `(10, 8)` | Iron Lance, Vulnerary |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| **[Boss] Delvin** | Wyvern Rider | 11 | `(8, 3)` | Steel Lance, Javelin | Yes | Guard / Range |
-| **[Boss] Oran** | Wyvern Rider | 8 | `(6, 8)` | Iron Lance, Vulnerary | — | Guard / Range |
-| Remnant | Wyvern Rider | 8 | `(5, 7)` | Iron Lance | — | Guard / Range |
-| Remnant | Wyvern Rider | 8 | `(7, 7)` | Javelin | — | Guard / Range |
-| Soldier | Archer | 9 | `(5, 2)` | Iron Bow | — | Guard / Range |
-| Soldier | Archer | 9 | `(11, 2)` | Iron Bow | — | Guard / Range |
-| **[Boss] Baldric** | Wyvern Rider | 10 | `(8, 1)` | Steel Lance, Javelin | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | **[Boss] Delvin** | Wyvern Rider | 11 | `(8, 3)` | Steel Lance, Javelin | Yes | Guard / Range |
+| **`E2`** | **[Boss] Oran** | Wyvern Rider | 8 | `(6, 8)` | Iron Lance, Vulnerary | — | Guard / Range |
+| **`E3`** | Remnant | Wyvern Rider | 8 | `(5, 7)` | Iron Lance | — | Guard / Range |
+| **`E4`** | Remnant | Wyvern Rider | 8 | `(7, 7)` | Javelin | — | Guard / Range |
+| **`E5`** | Soldier | Archer | 9 | `(5, 2)` | Iron Bow | — | Guard / Range |
+| **`E6`** | Soldier | Archer | 9 | `(11, 2)` | Iron Bow | — | Guard / Range |
+| **`E7`** | **[Boss] Baldric** | Wyvern Rider | 10 | `(8, 1)` | Steel Lance, Javelin | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 
 - **Turn 3 Player**: Warning.
 - **Turn 4 Enemy**: Wyvern reinforcement wave.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Turn 4 Enemy Phase — Wyvern Reinforcements (Normal/Hard, while Baldric active)
+
+*Normal & Hard while Baldric has not withdrawn*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Soldier | Wyvern Rider | 9 | `(3, 1)` | Iron Lance | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.6: Renais Envoys](Restoration-of-Grado-EN-Ch06) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.8: Salt Road Revolt](Restoration-of-Grado-EN-Ch08) ➡️

@@ -16,6 +16,31 @@
 | **Difficulty Scaling** | Easy `-2 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_SHADOWS_APPROACH` / `SONG_TWISTED_SHADOWS_B` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.4: Village in Ashes — Live Game Map (Annotated Units & Area Events)](images/maps/CH04.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(0, 3)–(0, 5)` (1×3) | West Escape Zone (evacuate civilians & all player units) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(2, 4)` |
+| **`P2`** | Duessel | `(3, 4)` |
+| **`P3`** | Cormag | `(2, 5)` |
+| **`P4`** | Natasha | `(3, 5)` |
+| **`P5`** | Knoll | `(2, 6)` |
+| **`P6`** | Reva | `(3, 6)` |
+| **`P7`** | Odo | `(2, 7)` |
+| **`P8`** | Perrin | `(3, 7)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -70,27 +95,27 @@ An ash-choked village is caught between brigand boss Hagen and chasm monsters. Y
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Villager | Civilian | 1 | `(7, 4)` | — |
-| Villager | Civilian | 1 | `(11, 4)` | — |
-| Villager | Civilian | 1 | `(12, 6)` | — |
-| Villager | Civilian | 1 | `(8, 8)` | — |
-| Rein | Thief | 3 | `(13, 8)` | Iron Sword, Lockpick |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Villager | Civilian | 1 | `(7, 4)` | — |
+| **`N2`** | Villager | Civilian | 1 | `(11, 4)` | — |
+| **`N3`** | Villager | Civilian | 1 | `(12, 6)` | — |
+| **`N4`** | Villager | Civilian | 1 | `(8, 8)` | — |
+| **`N5`** | Rein | Thief | 3 | `(13, 8)` | Iron Sword, Lockpick |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Remnant | Fighter | 6 | `(8, 2)` | Iron Axe | — | Aggressive |
-| Remnant | Mercenary | 6 | `(10, 2)` | Iron Sword, Vulnerary | Yes | Aggressive |
-| Remnant | Soldier | 5 | `(8, 1)` | Iron Lance | — | Guard / Range |
-| Monster | Revenant | 5 | `(16, 4)` | Rotten Claw | — | Aggressive |
-| Monster | Revenant | 6 | `(15, 6)` | Rotten Claw | — | Aggressive |
-| Monster | Bael | 6 | `(16, 8)` | Sharp Claw | — | Aggressive |
-| Monster | Mogall | 5 | `(14, 5)` | Evil Eye | — | Aggressive |
-| Remnant | Archer | 6 | `(10, 1)` | Iron Bow | — | Guard / Range |
-| **[Boss] Hagen** | Fighter | 9 | `(9, 1)` | Steel Axe, Hand Axe, Vulnerary | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Remnant | Fighter | 6 | `(8, 2)` | Iron Axe | — | Aggressive |
+| **`E2`** | Remnant | Mercenary | 6 | `(10, 2)` | Iron Sword, Vulnerary | Yes | Aggressive |
+| **`E3`** | Remnant | Soldier | 5 | `(8, 1)` | Iron Lance | — | Guard / Range |
+| **`E4`** | Monster | Revenant | 5 | `(16, 4)` | Rotten Claw | — | Aggressive |
+| **`E5`** | Monster | Revenant | 6 | `(15, 6)` | Rotten Claw | — | Aggressive |
+| **`E6`** | Monster | Bael | 6 | `(16, 8)` | Sharp Claw | — | Aggressive |
+| **`E7`** | Monster | Mogall | 5 | `(14, 5)` | Evil Eye | — | Aggressive |
+| **`E8`** | Remnant | Archer | 6 | `(10, 1)` | Iron Bow | — | Guard / Range |
+| **`E9`** | **[Boss] Hagen** | Fighter | 9 | `(9, 1)` | Steel Axe, Hand Axe, Vulnerary | Yes | Guard / Range |
 
 ### Easy Mode Roster Differences
 
@@ -101,6 +126,47 @@ An ash-choked village is caught between brigand boss Hagen and chasm monsters. Y
 - **Turn 2 Player**: Warning.
 - **Turns 3 / 5 / 7 Enemy**: Wave 1 pursuers (Easy: Turn 4 only).
 - **Turn 4 Enemy**: Wave 2 chasm monsters (Normal/Hard).
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Turns 3 / 5 / 7 Enemy Phase — Wave 1 (Normal; Easy Turn 4 only)
+
+*Normal T3/T5/T7; Easy T4 only*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Monster | Revenant | 5 | `(17, 6)` | Rotten Claw | — | Aggressive |
+| **`R2`** | Monster | Revenant | 5 | `(17, 7)` | Rotten Claw | — | Aggressive |
+
+#### Turns 3 / 5 / 7 Enemy Phase — Wave 1 (Hard)
+
+*Hard mode T3/T5/T7*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Monster | Revenant | 6 | `(17, 6)` | Rotten Claw | — | Aggressive |
+| **`R2`** | Monster | Revenant | 6 | `(17, 7)` | Rotten Claw | — | Aggressive |
+| **`R3`** | Monster | Gargoyle | 6 | `(17, 5)` | Iron Lance | — | Aggressive |
+
+#### Turn 4 Enemy Phase — Wave 2 (Normal)
+
+*Normal mode (omitted on Easy)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R4`** | Remnant | Fighter | 6 | `(9, 0)` | Iron Axe | — | Aggressive |
+| **`R5`** | Remnant | Archer | 5 | `(10, 0)` | Iron Bow | — | Aggressive |
+
+#### Turn 4 Enemy Phase — Wave 2 (Hard)
+
+*Hard mode*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R4`** | Remnant | Fighter | 7 | `(9, 0)` | Iron Axe | — | Aggressive |
+| **`R5`** | Remnant | Archer | 6 | `(10, 0)` | Iron Bow | — | Aggressive |
+| **`R6`** | Remnant | Mercenary | 7 | `(8, 0)` | Iron Sword | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.3: Wyverns Return](Restoration-of-Grado-EN-Ch03) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.5: Lyon's Library](Restoration-of-Grado-EN-Ch05) ➡️

@@ -16,6 +16,34 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_TRUTH_DESPAIR_AND_HOPE` / `SONG_FROM_THE_DARKNESS` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.15: Rausten's Terms — Live Game Map (Annotated Units & Area Events)](images/maps/CH15.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(14, 4)–(16, 6)` (3×3) | Temple Arrival Zone (escort Rausten Envoy here to unlock Seize at `(15, 5)`) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(2, 5)` |
+| **`P2`** | Natasha | `(3, 5)` |
+| **`P3`** | Knoll | `(2, 4)` |
+| **`P4`** | Duessel | `(3, 4)` |
+| **`P5`** | Cormag | `(2, 6)` |
+| **`P6`** | Tana | `(3, 6)` |
+| **`P7`** | Elna | `(4, 5)` |
+| **`P8`** | Saleh | `(4, 6)` |
+| **`P9`** | Gerik | `(1, 5)` |
+| **`P10`** | Artur | `(1, 4)` |
+| **`P11`** | Vera | `(1, 6)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -104,17 +132,17 @@ Princess L'Arachel, Dozla, and a Rausten Envoy arrive to negotiate medical aid a
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Envoy | Bishop | 6 | `(6, 5)` | Mend |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Envoy | Bishop | 6 | `(6, 5)` | Mend |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Soldier | Fighter | 16 | `(11, 3)` | Steel Axe | — | Aggressive |
-| Soldier | Archer | 16 | `(12, 8)` | Steel Bow | — | Aggressive |
-| **[Boss] Holk** | Warrior | 7 | `(15, 5)` | Silver Axe, Steel Bow | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Soldier | Fighter | 16 | `(11, 3)` | Steel Axe | — | Aggressive |
+| **`E2`** | Soldier | Archer | 16 | `(12, 8)` | Steel Bow | — | Aggressive |
+| **`E3`** | **[Boss] Holk** | Warrior | 7 | `(15, 5)` | Silver Axe, Steel Bow | Yes | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 

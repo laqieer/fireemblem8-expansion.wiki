@@ -16,6 +16,26 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_TRUTH_DESPAIR_AND_HOPE` / `SONG_FROM_THE_DARKNESS` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.10: Whose Guilt — Live Game Map (Annotated Units & Area Events)](images/maps/CH10.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(8, 7)` |
+| **`P2`** | Knoll | `(8, 5)` |
+| **`P3`** | Duessel | `(7, 6)` |
+| **`P4`** | Natasha | `(9, 6)` |
+| **`P5`** | Cormag | `(6, 7)` |
+| **`P6`** | Elna | `(10, 7)` |
+| **`P7`** | Artur | `(7, 8)` |
+| **`P8`** | Odo | `(9, 8)` |
+| **`P9`** | Gerik | `(8, 6)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -74,19 +94,19 @@ During the capital's war-crimes trial, dark druid Weiss unleashes assassins to s
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Witness | Civilian | 1 | `(5, 3)` | — |
-| Witness | Civilian | 1 | `(11, 3)` | — |
-| Witness | Civilian | 1 | `(8, 4)` | — |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Witness | Civilian | 1 | `(5, 3)` | — |
+| **`N2`** | Witness | Civilian | 1 | `(11, 3)` | — |
+| **`N3`** | Witness | Civilian | 1 | `(8, 4)` | — |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Bandit | Myrmidon | 11 | `(2, 6)` | Steel Sword | — | Aggressive |
-| Bandit | Shaman | 11 | `(14, 6)` | Flux | — | Aggressive |
-| **[Boss] Weiss** | Druid | 5 | `(8, 9)` | Flux, Sleep | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Bandit | Myrmidon | 11 | `(2, 6)` | Steel Sword | — | Aggressive |
+| **`E2`** | Bandit | Shaman | 11 | `(14, 6)` | Flux | — | Aggressive |
+| **`E3`** | **[Boss] Weiss** | Druid | 5 | `(8, 9)` | Flux, Sleep | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 

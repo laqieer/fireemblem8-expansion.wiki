@@ -16,6 +16,35 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_TRUTH_DESPAIR_AND_HOPE` / `SONG_TWISTED_SHADOWS_A` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.18: The Regent's End — Live Game Map (Annotated Units & Area Events)](images/maps/CH18.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(17, 10)–(18, 12)` (2×3) | Count Lund Escape Zone (Turn 5+ exit unless Elwin was freed) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(9, 4)` |
+| **`P2`** | Duessel | `(10, 4)` |
+| **`P3`** | Cormag | `(8, 4)` |
+| **`P4`** | Knoll | `(11, 4)` |
+| **`P5`** | Natasha | `(9, 5)` |
+| **`P6`** | Tana | `(10, 5)` |
+| **`P7`** | L'Arachel | `(8, 5)` |
+| **`P8`** | Dozla | `(11, 5)` |
+| **`P9`** | Saleh | `(9, 3)` |
+| **`P10`** | Gerik | `(7, 4)` |
+| **`P11`** | Elna | `(8, 3)` |
+| **`P12`** | Artur | `(10, 3)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -77,21 +106,21 @@ As the Constitutional Convention opens, Regent Roderich and Count Lund launch a 
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Villager | Civilian | 1 | `(5, 5)` | — |
-| Villager | Civilian | 1 | `(6, 5)` | — |
-| Villager | Civilian | 1 | `(13, 5)` | — |
-| Villager | Civilian | 1 | `(14, 5)` | — |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Villager | Civilian | 1 | `(5, 5)` | — |
+| **`N2`** | Villager | Civilian | 1 | `(6, 5)` | — |
+| **`N3`** | Villager | Civilian | 1 | `(13, 5)` | — |
+| **`N4`** | Villager | Civilian | 1 | `(14, 5)` | — |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Soldier | Paladin | 11 | `(6, 10)` | Silver Lance | — | Aggressive |
-| Soldier | Hero | 11 | `(13, 10)` | Silver Sword | — | Aggressive |
-| **[Boss] Lund** | Sage | 10 | `(15, 11)` | Elfire | — | Guard / Range |
-| **[Boss] Roderich** | General | 15 | `(10, 11)` | Silver Lance, Tomahawk | Yes | Aggressive |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Soldier | Paladin | 11 | `(6, 10)` | Silver Lance | — | Aggressive |
+| **`E2`** | Soldier | Hero | 11 | `(13, 10)` | Silver Sword | — | Aggressive |
+| **`E3`** | **[Boss] Lund** | Sage | 10 | `(15, 11)` | Elfire | — | Guard / Range |
+| **`E4`** | **[Boss] Roderich** | General | 15 | `(10, 11)` | Silver Lance, Tomahawk | Yes | Aggressive |
 
 ## Reinforcements & Turn Triggers
 

@@ -16,6 +16,35 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_SHADOWS_APPROACH` / `SONG_TWISTED_SHADOWS_B` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.16: The Southern Fissure — Live Game Map (Annotated Units & Area Events)](images/maps/CH16.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(16, 3)` | Secret Armory Tile (Silver weapons, Elixir, Chest Key, Master Seal) |
+| **`B`** | `(1, 4)–(1, 8)` (1×5) | West Rift Escape Zone (evacuee & player escape exit) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(12, 6)` |
+| **`P2`** | Cormag | `(11, 6)` |
+| **`P3`** | Natasha | `(12, 7)` |
+| **`P4`** | Knoll | `(11, 7)` |
+| **`P5`** | Duessel | `(13, 6)` |
+| **`P6`** | Tana | `(13, 7)` |
+| **`P7`** | L'Arachel | `(12, 5)` |
+| **`P8`** | Dozla | `(11, 5)` |
+| **`P9`** | Saleh | `(10, 6)` |
+| **`P10`** | Gerik | `(10, 5)` |
+| **`P11`** | Elna | `(10, 7)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -77,24 +106,35 @@ A violent aftershock tears open the Southern Fissure, exposing a phantom city be
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Villager | Civilian | 1 | `(5, 4)` | — |
-| Villager | Civilian | 1 | `(5, 6)` | — |
-| Villager | Civilian | 1 | `(5, 8)` | — |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Villager | Civilian | 1 | `(5, 4)` | — |
+| **`N2`** | Villager | Civilian | 1 | `(5, 6)` | — |
+| **`N3`** | Villager | Civilian | 1 | `(5, 8)` | — |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Monster | Wight | 6 | `(14, 4)` | Silver Lance | — | Aggressive |
-| Monster | Cyclops | 5 | `(14, 10)` | Battle Axe, Hero Crest | Yes | Aggressive |
-| **[Boss] Weiss** | Druid | 13 | `(17, 6)` | Fenrir, Nosferatu | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Monster | Wight | 6 | `(14, 4)` | Silver Lance | — | Aggressive |
+| **`E2`** | Monster | Cyclops | 5 | `(14, 10)` | Battle Axe, Hero Crest | Yes | Aggressive |
+| **`E3`** | **[Boss] Weiss** | Druid | 13 | `(17, 6)` | Fenrir, Nosferatu | Yes | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 
 - **Turn 3 Player**: Quake warning.
 - **Turn 4 Player**: Twin cliff fissures open at `(8..9, 5)` and `(8..9, 7)`.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Opening Consequence Extra (Ch.15 `RAUSTEN-DATA = RETAIN`)
+
+*Spawns at `(16, 8)` if Dark Stone research was retained in Ch.15*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Monster | Gorgon | 5 | `(16, 8)` | Shadowshot | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.15: Rausten's Terms](Restoration-of-Grado-EN-Ch15) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.17: The Last of the Six](Restoration-of-Grado-EN-Ch17) ➡️

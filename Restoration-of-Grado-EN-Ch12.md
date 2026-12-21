@@ -16,6 +16,27 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_CONFRONT_THE_PAST` / `SONG_ENVOY_FROM_THE_DARK` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.12: Prince's Shadow — Live Game Map (Annotated Units & Area Events)](images/maps/CH12.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(8, 10)` |
+| **`P2`** | Knoll | `(9, 10)` |
+| **`P3`** | Duessel | `(7, 11)` |
+| **`P4`** | Natasha | `(8, 11)` |
+| **`P5`** | Cormag | `(9, 11)` |
+| **`P6`** | Elna | `(10, 11)` |
+| **`P7`** | Artur | `(6, 10)` |
+| **`P8`** | Falk | `(11, 10)` |
+| **`P9`** | Gerik | `(8, 9)` |
+| **`P10`** | Vera | `(7, 9)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -74,15 +95,27 @@ Deep inside a dark sanctum, a false resurrection calling itself the 'Prince's Sh
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Monster | Mogall | 12 | `(6, 5)` | Evil Eye | — | Aggressive |
-| Monster | Bonewalker | 12 | `(12, 5)` | Steel Sword | — | Aggressive |
-| **[Boss] Shadow** | Necromancer | 8 | `(9, 2)` | Nosferatu, Flux | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Monster | Mogall | 12 | `(6, 5)` | Evil Eye | — | Aggressive |
+| **`E2`** | Monster | Bonewalker | 12 | `(12, 5)` | Steel Sword | — | Aggressive |
+| **`E3`** | **[Boss] Shadow** | Necromancer | 8 | `(9, 2)` | Nosferatu, Flux | Yes | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 
 - **Turns 3 & 6 Enemy Phase**: Summoned shade reinforcements.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Turns 3 & 6 Enemy Phase — Summoned Shade Wave
+
+*Spawns on both Turn 3 and Turn 6 Enemy Phase*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Monster | Phantom | 11 | `(8, 3)` | Iron Axe | — | Aggressive |
+| **`R2`** | Monster | Phantom | 11 | `(10, 3)` | Iron Axe | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.11: Winter of Hunger](Restoration-of-Grado-EN-Ch11) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.13: Wyverns No Longer Invade](Restoration-of-Grado-EN-Ch13) ➡️

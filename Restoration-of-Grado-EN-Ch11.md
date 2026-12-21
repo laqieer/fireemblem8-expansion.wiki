@@ -16,6 +16,33 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_RISE_ABOVE` / `SONG_ASSAULT` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.11: Winter of Hunger — Live Game Map (Annotated Units & Area Events)](images/maps/CH11.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(17, 5)–(19, 7)` (3×3) | East Grain Delivery Zone (escort or Rescue-carry ≥1 grain wagon here) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(2, 6)` |
+| **`P2`** | Natasha | `(2, 7)` |
+| **`P3`** | Duessel | `(1, 5)` |
+| **`P4`** | Knoll | `(1, 6)` |
+| **`P5`** | Cormag | `(1, 7)` |
+| **`P6`** | Elna | `(1, 8)` |
+| **`P7`** | Artur | `(2, 5)` |
+| **`P8`** | Falk | `(2, 8)` |
+| **`P9`** | Gerik | `(1, 4)` |
+| **`P10`** | Vera | `(3, 6)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -76,18 +103,18 @@ A brutal winter famine strikes Grado as Krahl returns to ambush the relief grain
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Wagon | Civilian | 1 | `(4, 6)` | — |
-| Wagon | Civilian | 1 | `(4, 7)` | — |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Wagon | Civilian | 1 | `(4, 6)` | — |
+| **`N2`** | Wagon | Civilian | 1 | `(4, 7)` | — |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Brigand | Brigand | 12 | `(8, 4)` | Steel Axe | — | Aggressive |
-| Monster | Revenant | 12 | `(12, 9)` | Rotten Claw | — | Aggressive |
-| **[Boss] Krahl** | Warrior | 10 | `(11, 6)` | Steel Axe, Longbow, Knight Crest | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Brigand | Brigand | 12 | `(8, 4)` | Steel Axe | — | Aggressive |
+| **`E2`** | Monster | Revenant | 12 | `(12, 9)` | Rotten Claw | — | Aggressive |
+| **`E3`** | **[Boss] Krahl** | Warrior | 10 | `(11, 6)` | Steel Axe, Longbow, Knight Crest | Yes | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 

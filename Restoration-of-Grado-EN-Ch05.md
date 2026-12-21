@@ -16,6 +16,26 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_SHADOWS_APPROACH` / `SONG_ASSAULT` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.5: Lyon's Library — Live Game Map (Annotated Units & Area Events)](images/maps/CH05.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(2, 5)` |
+| **`P2`** | Knoll | `(2, 6)` |
+| **`P3`** | Duessel | `(1, 5)` |
+| **`P4`** | Natasha | `(1, 6)` |
+| **`P5`** | Cormag | `(3, 5)` |
+| **`P6`** | Reva | `(3, 6)` |
+| **`P7`** | Odo | `(2, 7)` |
+| **`P8`** | Perrin | `(3, 7)` |
+| **`P9`** | Rein | `(1, 7)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -69,25 +89,37 @@ Arsonist captain Corbin moves to torch Prince Lyon's royal library and imperial 
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Vera | Mage | 3 | `(5, 2)` | Fire, Vulnerary |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Vera | Mage | 3 | `(5, 2)` | Fire, Vulnerary |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Bandit | Soldier | 6 | `(4, 4)` | Iron Lance | — | Guard / Range |
-| Bandit | Fighter | 7 | `(8, 5)` | Iron Axe | — | Aggressive |
-| Bandit | Mercenary | 7 | `(10, 6)` | Iron Sword | — | Aggressive |
-| Bandit | Archer | 7 | `(12, 4)` | Iron Bow | — | Guard / Range |
-| Bandit | Mage | 8 | `(13, 8)` | Fire | — | Aggressive |
-| **[Boss] Corbin** | Mercenary | 10 | `(14, 5)` | Steel Sword, Iron Sword | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Bandit | Soldier | 6 | `(4, 4)` | Iron Lance | — | Guard / Range |
+| **`E2`** | Bandit | Fighter | 7 | `(8, 5)` | Iron Axe | — | Aggressive |
+| **`E3`** | Bandit | Mercenary | 7 | `(10, 6)` | Iron Sword | — | Aggressive |
+| **`E4`** | Bandit | Archer | 7 | `(12, 4)` | Iron Bow | — | Guard / Range |
+| **`E5`** | Bandit | Mage | 8 | `(13, 8)` | Fire | — | Aggressive |
+| **`E6`** | **[Boss] Corbin** | Mercenary | 10 | `(14, 5)` | Steel Sword, Iron Sword | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 
 - **Turn 3 Player**: Warning.
 - **Turns 4 / 5 / 6 Enemy**: Arsonist reinforcement waves.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Turn 4 (Normal/Hard), Turn 5 (Easy), Turn 6 (Hard) Enemy Phase — Arsonist Wave
+
+*Easy: T5 only; Normal: T4; Hard: T4 & T6*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Bandit | Fighter | 7 | `(14, 9)` | Iron Axe | — | Aggressive |
+| **`R2`** | Bandit | Mercenary | 7 | `(15, 8)` | Iron Sword | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.4: Village in Ashes](Restoration-of-Grado-EN-Ch04) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.5x: Unsent Letters](Restoration-of-Grado-EN-Ch05x) ➡️

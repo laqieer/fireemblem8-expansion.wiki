@@ -17,6 +17,16 @@
 | **ROM 容量 / 存档** | 32 MiB（`GRADO RESTOR`），独立存档世代 Epoch 256（与原版圣魔存档隔离） |
 | **作品定位** | 承接《圣魔之光石》战后半年的续篇故事：以年轻新兵**阿米莉娅**、老将**杜塞尔**与圣女**娜塔莎**等为核心，在废墟与饥荒中直面帝国遗骸、旧部叛乱、邻国博弈与“帝国之梦”的残响，重塑古拉德的未来。 |
 
+## 与原版《圣魔之光石》的核心区别（必读）
+
+- **主角与运输队变更**：**阿米莉娅**（新人兵 Lv1）取代艾瑞柯/艾弗拉姆成为唯一领主（`CA_LORD`），亲自兼任**运输队（Supply）**与全章**制压者**（第2章活跃状态的**杜塞尔**亦可制压）。
+- **阵亡与隐退规则大改（老玩家必看！）**：仅核心4将（**杜塞尔、娜塔莎、克诺鲁、科玛古**）战败触发负伤隐退；原版可隐退的**拉切尔**与占用海因斯栏位的**莱因**在内，其余 21 人均为**永久阵亡（Permadeath）**！
+- **角色数值重做与新角色**：阿米莉娅大幅强化为开局主力（HP 20 / 力 7 / 速 8 / 枪 D / 总成长 335%），杜塞尔调整为开局即入队的经典老将（Jagen）但拥有惊人的 395% 总成长（力 75% / 速 85%）；新增 8 名古拉德原创角色，塔娜/拉切尔/尤安等回归角色以更高职业或等级加入。
+- **全新支援与多结局系统**：完全替换原版支援表为 **44 组古拉德专属支援**（极快成长：`15/+8` 与 `25/+15`），全配对均有双人结局；新增 **10 项重大政治抉择**、第18章非致命捕缚 Boss、2 章可解锁外传与 **4 大平行国家结局**；无原版双主角分线与维尔尼塔/拉格杜遗迹刷级。
+- **三语实时切换与独立存档**：单 32 MiB ROM 内置简中 / 英文 / 日文实时切换，采用独立存档世代 **Epoch 256**（与原版 FE8 存档互不兼容）。
+
+➡️ **[与原版《圣魔之光石》的主要区别](Restoration-of-Grado-ZH-Differences)**
+
 ## 全22章流程攻略
 
 ### 第一部：帝国余烬（序章 ～ 第4章）
@@ -65,12 +75,12 @@
 
 | 详细游戏资料 | 剧情、重大抉择与多结局 / 游玩、构建与多语言指南 |
 | --- | --- |
+| [与原版《圣魔之光石》的主要区别](Restoration-of-Grado-ZH-Differences) | [全章节商店、宝箱与村庄报酬一览](Restoration-of-Grado-ZH-Shops-Chests) |
 | [人物加入与角色一览](Restoration-of-Grado-ZH-Characters-Recruitment) | [支援关系表、属性加成与支援对话一览](Restoration-of-Grado-ZH-Supports) |
 | [人物初期能力与武器熟练度](Restoration-of-Grado-ZH-Characters-Stats) | [计算公式、地形、武器相克与特技系统](Restoration-of-Grado-ZH-Mechanics) |
 | [人物成长率与20级期待值](Restoration-of-Grado-ZH-Characters-Growths) | [全剧情路线、分支抉择与全结局条件](Restoration-of-Grado-ZH-Choices-Endings) |
 | [职业基本能力、上限与转职表](Restoration-of-Grado-ZH-Classes) | [全章节 Boss 与强敌资料](Restoration-of-Grado-ZH-Bosses) |
 | [全武器、杖与道具一览](Restoration-of-Grado-ZH-Items) | [构建、多语言切换与游玩指南](Restoration-of-Grado-ZH-Play-Guide) |
-| [全章节商店、宝箱与村庄报酬一览](Restoration-of-Grado-ZH-Shops-Chests) |  |
 
 ---
 *本页数据自动提取自 `examples/restoration-of-grado/` 与框架数据表，与实际编译 ROM 一致。*

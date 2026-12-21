@@ -16,6 +16,27 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_RISE_ABOVE` / `SONG_ASSAULT` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.6: Renais Envoys — Live Game Map (Annotated Units & Area Events)](images/maps/CH06.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(2, 6)` |
+| **`P2`** | Duessel | `(3, 6)` |
+| **`P3`** | Natasha | `(2, 5)` |
+| **`P4`** | Knoll | `(2, 7)` |
+| **`P5`** | Cormag | `(1, 6)` |
+| **`P6`** | Franz | `(3, 5)` |
+| **`P7`** | Vanessa | `(3, 7)` |
+| **`P8`** | Neimi | `(1, 5)` |
+| **`P9`** | Colm | `(1, 7)` |
+| **`P10`** | Vera | `(4, 6)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -96,17 +117,28 @@ Renais dispatches envoys Franz, Vanessa, Neimi, and Colm to the border station. 
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Bandit | Mercenary | 8 | `(7, 5)` | Iron Sword | — | Aggressive |
-| Bandit | Cavalier | 8 | `(10, 6)` | Iron Lance | — | Aggressive |
-| Monster | Revenant | 8 | `(12, 6)` | Rotten Claw | — | Aggressive |
-| **[Boss] Selas** | Archer | 11 | `(15, 6)` | Steel Bow | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Bandit | Mercenary | 8 | `(7, 5)` | Iron Sword | — | Aggressive |
+| **`E2`** | Bandit | Cavalier | 8 | `(10, 6)` | Iron Lance | — | Aggressive |
+| **`E3`** | Monster | Revenant | 8 | `(12, 6)` | Rotten Claw | — | Aggressive |
+| **`E4`** | **[Boss] Selas** | Archer | 11 | `(15, 6)` | Steel Bow | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 
 - **Turn 3 Player**: Warning.
 - **Turn 4 Enemy**: Border ambusher reinforcements.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Turn 4 Enemy Phase — Border Ambusher Wave (Normal/Hard)
+
+*Normal & Hard (omitted on Easy)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Bandit | Cavalier | 8 | `(17, 2)` | Iron Lance | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.5x: Unsent Letters](Restoration-of-Grado-EN-Ch05x) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.7: Glen's Old Guard](Restoration-of-Grado-EN-Ch07) ➡️

@@ -16,6 +16,32 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_CONFRONT_THE_PAST` / `SONG_TWISTED_SHADOWS_B` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.5x: Unsent Letters — Live Game Map (Annotated Units & Area Events)](images/maps/CH05X.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(11, 2)` | Lyon's Final Desk (Energy Ring + Lyon's Wish flag) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(2, 5)` |
+| **`P2`** | Knoll | `(2, 6)` |
+| **`P3`** | Duessel | `(1, 5)` |
+| **`P4`** | Natasha | `(1, 6)` |
+| **`P5`** | Cormag | `(3, 5)` |
+| **`P6`** | Vera | `(3, 6)` |
+| **`P7`** | Reva | `(2, 7)` |
+| **`P8`** | Odo | `(1, 7)` |
+| **`P9`** | Perrin | `(3, 7)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -65,12 +91,12 @@
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Monster | Shaman | 7 | `(5, 4)` | Flux | — | Aggressive |
-| Monster | Bonewalker | 7 | `(8, 5)` | Iron Sword | — | Aggressive |
-| Monster | Mogall | 8 | `(9, 7)` | Evil Eye | — | Aggressive |
-| **[Boss] Echo** | Shaman | 9 | `(10, 2)` | Flux, Shine | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Monster | Shaman | 7 | `(5, 4)` | Flux | — | Aggressive |
+| **`E2`** | Monster | Bonewalker | 7 | `(8, 5)` | Iron Sword | — | Aggressive |
+| **`E3`** | Monster | Mogall | 8 | `(9, 7)` | Evil Eye | — | Aggressive |
+| **`E4`** | **[Boss] Echo** | Shaman | 9 | `(10, 2)` | Flux, Shine | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 

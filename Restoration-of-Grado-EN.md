@@ -17,6 +17,16 @@
 | **ROM Size / Save** | 32 MiB (`GRADO RESTOR`), dedicated Save Compatibility Epoch 256 |
 | **Premise** | Set six months after *The Sacred Stones*, follow **Amelia**, **Duessel**, **Natasha**, **Knoll**, and **Cormag** as they rebuild a shattered Grado amid famine, rogue generals, diplomatic pressure from Renais and Rausten, and lingering echoes of the Demon King's war. |
 
+## Key Differences from Original FE8 (Must-Read for Returning Players)
+
+- **New Lord, Convoy & Seize Rules**: **Amelia** (Lv.1 Recruit with `CA_LORD`) replaces Eirika/Ephraim as sole Lord, carries the **Supply Convoy** (accessible by Amelia and adjacent allies), and seizes every gate/throne (active **Duessel** can also seize in Ch.2).
+- **Defeat & Permadeath Warning (Critical for Vanilla FE8 Players!)**: ONLY the **4 Core Veterans (Duessel, Natasha, Knoll, Cormag)** retreat wounded (`STATE-RETREAT-*`, blocking future deployment and altering choices/endings). **L'Arachel**, **Rein** (Innes's slot), and all other 19 non-core allies suffer **TRUE PERMADEATH**!
+- **Major Roster & Stat Rebalance**: Amelia is heavily buffed (`HP 16→20, Str 4→7, Spd 4→8, Lance E→D`, 335% growth total); Duessel joins in the Prologue as a classic Jagen (`Str 17→12, Spd 12→7`) with massive late-game growths (`Str 75%, Spd 85%`, 395% total). Eight brand-new original Grado allies replace non-returning FE8 slots, while returning allies like **Tana** (Lv.3 Falcon Knight, Lance A) and **L'Arachel** (Lv.3 Valkyrie, Staff/Light C) join pre-promoted.
+- **Overhauled Supports, Branching Politics & 4 National Endings**: All vanilla supports are replaced by **44 reciprocal Grado pairs** with much faster turn rates (`9/19/29` and `4/10/16` turns) and 44 paired endings. Features **10 major political choices**, Ch.18 non-lethal Boss capture, 2 optional Gaidens (`CH-05X`, `CH-18X`), Ch.Final consequence waves (`FEAT-DREAM-READ`), and **4 parallel National Endings**—with no Eirika/Ephraim split or Tower/Ruins postgame grind.
+- **Trilingual ROM & Isolated Save Epoch 256**: One 32 MiB ROM switches live between English, Japanese, and Simplified Chinese, using Save Epoch `256` (isolated from vanilla FE8 Epoch `2` `.sav` files).
+
+➡️ **[Key Differences from Original FE8](Restoration-of-Grado-EN-Differences)**
+
 ## 22-Chapter Walkthrough Guide
 
 ### Act I: Ashes of Empire (Prologue – Ch.4)
@@ -65,12 +75,12 @@
 
 | Detailed Game Data | Story, Strategic Choices & Endings / Build, Languages & Player Guide |
 | --- | --- |
+| [Key Differences from Original FE8](Restoration-of-Grado-EN-Differences) | [All Shops, Chests & Village Rewards](Restoration-of-Grado-EN-Shops-Chests) |
 | [Character Recruitment & Profiles](Restoration-of-Grado-EN-Characters-Recruitment) | [Supports, Affinity Bonuses & Conversations](Restoration-of-Grado-EN-Supports) |
 | [Character Base Stats & Weapon Ranks](Restoration-of-Grado-EN-Characters-Stats) | [Combat Formulas, Terrain, Weapon Triangle & Skills](Restoration-of-Grado-EN-Mechanics) |
 | [Growth Rates & Lv.20 Expected Stats](Restoration-of-Grado-EN-Characters-Growths) | [Story Arc, Strategic Choices & All Endings](Restoration-of-Grado-EN-Choices-Endings) |
 | [Classes: Base Stats, Caps & Promotions](Restoration-of-Grado-EN-Classes) | [Bosses & Antagonists Encyclopedia](Restoration-of-Grado-EN-Bosses) |
 | [Weapons, Staves & Items Database](Restoration-of-Grado-EN-Items) | [How to Build, Switch Languages & Play](Restoration-of-Grado-EN-Play-Guide) |
-| [All Shops, Chests & Village Rewards](Restoration-of-Grado-EN-Shops-Chests) |  |
 
 ---
 *Data on this page is generated directly from `examples/restoration-of-grado/` and framework tables to match the compiled ROM.*

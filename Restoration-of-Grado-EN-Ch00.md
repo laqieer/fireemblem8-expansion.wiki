@@ -16,6 +16,26 @@
 | **Difficulty Scaling** | Easy `-2 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_CONFRONT_THE_PAST` / `SONG_SHADOW_OF_THE_ENEMY` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Prologue: Funeral of an Empire — Live Game Map (Annotated Units & Area Events)](images/maps/CH00.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(3, 3)–(5, 4)` (3×2) | Memorial Altar Omen Zone (records `GRADO_FLAG_CH00_OMEN`) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(2, 5)` |
+| **`P2`** | Duessel | `(2, 4)` |
+| **`P3`** | Natasha | `(2, 6)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -71,24 +91,24 @@ Six months after the War of the Stones, Amelia, General Duessel, and Cleric Nata
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Cortege | Civilian | 1 | `(1, 5)` | — |
-| Cortege | Civilian | 1 | `(1, 6)` | — |
-| Cortege | Civilian | 1 | `(3, 7)` | — |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Cortege | Civilian | 1 | `(1, 5)` | — |
+| **`N2`** | Cortege | Civilian | 1 | `(1, 6)` | — |
+| **`N3`** | Cortege | Civilian | 1 | `(3, 7)` | — |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Soldier | Fighter | 3 | `(12, 4)` | Iron Axe | — | Aggressive |
-| Soldier | Fighter | 3 | `(10, 3)` | Iron Axe | — | Aggressive |
-| Soldier | Fighter | 2 | `(13, 5)` | Hand Axe | — | Aggressive |
-| Soldier | Fighter | 4 | `(12, 6)` | Iron Axe | — | Aggressive |
-| Soldier | Myrmidon | 3 | `(13, 6)` | Iron Sword | — | Aggressive |
-| Soldier | Archer | 2 | `(13, 7)` | Iron Bow | — | Guard / Range |
-| Soldier | Fighter | 2 | `(13, 4)` | Iron Axe | — | Aggressive |
-| **[Boss] Captain** | Fighter | 6 | `(14, 5)` | Iron Axe, Hand Axe, Vulnerary | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Soldier | Fighter | 3 | `(12, 4)` | Iron Axe | — | Aggressive |
+| **`E2`** | Soldier | Fighter | 3 | `(10, 3)` | Iron Axe | — | Aggressive |
+| **`E3`** | Soldier | Fighter | 2 | `(13, 5)` | Hand Axe | — | Aggressive |
+| **`E4`** | Soldier | Fighter | 4 | `(12, 6)` | Iron Axe | — | Aggressive |
+| **`E5`** | Soldier | Myrmidon | 3 | `(13, 6)` | Iron Sword | — | Aggressive |
+| **`E6`** | Soldier | Archer | 2 | `(13, 7)` | Iron Bow | — | Guard / Range |
+| **`E7`** | Soldier | Fighter | 2 | `(13, 4)` | Iron Axe | — | Aggressive |
+| **`E8`** | **[Boss] Captain** | Fighter | 6 | `(14, 5)` | Iron Axe, Hand Axe, Vulnerary | Yes | Guard / Range |
 
 ### Easy Mode Roster Differences
 
@@ -99,6 +119,55 @@ Six months after the War of the Stones, Amelia, General Duessel, and Cleric Nata
 - **Turn 2 Player Phase**: Reinforcement warning.
 - **Turn 3 Enemy Phase**: Wave 1 reinforcements (scaled for Easy / Normal / Hard).
 - **Turn 4 Enemy Phase**: Wave 2 reinforcements (Normal / Hard) and remaining foes switch to aggressive AI.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Turn 4 Enemy Phase — Wave 1 (Easy)
+
+*Easy mode only (delayed to Turn 4)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Soldier | Fighter | 2 | `(12, 1)` | Iron Axe | — | Aggressive |
+
+#### Turn 3 Enemy Phase — Wave 1 (Normal)
+
+*Normal mode*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Soldier | Fighter | 2 | `(12, 1)` | Iron Axe | — | Aggressive |
+| **`R2`** | Soldier | Fighter | 2 | `(13, 1)` | Iron Axe | — | Aggressive |
+
+#### Turn 3 Enemy Phase — Wave 1 (Hard)
+
+*Hard mode*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Soldier | Fighter | 2 | `(12, 1)` | Iron Axe | — | Aggressive |
+| **`R2`** | Soldier | Fighter | 2 | `(13, 1)` | Iron Axe | — | Aggressive |
+| **`R3`** | Soldier | Fighter | 2 | `(12, 2)` | Hand Axe | — | Aggressive |
+
+#### Turn 4 Enemy Phase — Wave 2 (Normal)
+
+*Normal mode (omitted on Easy)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R4`** | Soldier | Fighter | 2 | `(13, 9)` | Iron Axe | — | Aggressive |
+| **`R5`** | Soldier | Archer | 3 | `(12, 9)` | Iron Bow | — | Aggressive |
+
+#### Turn 4 Enemy Phase — Wave 2 (Hard)
+
+*Hard mode*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R4`** | Soldier | Fighter | 2 | `(13, 9)` | Iron Axe | — | Aggressive |
+| **`R5`** | Soldier | Archer | 3 | `(12, 9)` | Iron Bow | — | Aggressive |
+| **`R6`** | Soldier | Myrmidon | 3 | `(11, 9)` | Iron Sword | — | Aggressive |
+
 
 ---
 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.1: A Recruit Returns](Restoration-of-Grado-EN-Ch01) ➡️

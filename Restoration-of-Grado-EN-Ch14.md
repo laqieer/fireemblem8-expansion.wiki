@@ -16,6 +16,27 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_DETERMINATION` / `SONG_FROM_THE_DARKNESS` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.14: Amelia's Village — Live Game Map (Annotated Units & Area Events)](images/maps/CH14.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(2, 6)` |
+| **`P2`** | Reva | `(3, 6)` |
+| **`P3`** | Duessel | `(2, 5)` |
+| **`P4`** | Natasha | `(3, 5)` |
+| **`P5`** | Knoll | `(2, 7)` |
+| **`P6`** | Cormag | `(3, 7)` |
+| **`P7`** | Tana | `(4, 6)` |
+| **`P8`** | Saleh | `(4, 7)` |
+| **`P9`** | Gerik | `(1, 6)` |
+| **`P10`** | Elna | `(1, 5)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -92,22 +113,33 @@ Returning to Amelia's home village of Silva, you discover Count Lund's lackey Vo
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Elwin | Civilian | 1 | `(7, 8)` | — |
-| Elder | Civilian | 1 | `(9, 8)` | — |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Elwin | Civilian | 1 | `(7, 8)` | — |
+| **`N2`** | Elder | Civilian | 1 | `(9, 8)` | — |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Remnant | Cavalier | 15 | `(11, 5)` | Steel Lance | — | Aggressive |
-| Remnant | Swordmaster | 4 | `(13, 4)` | Killing Edge | — | Guard / Range |
-| **[Boss] Vosk** | Paladin | 8 | `(16, 2)` | Silver Lance, Steel Sword | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Remnant | Cavalier | 15 | `(11, 5)` | Steel Lance | — | Aggressive |
+| **`E2`** | Remnant | Swordmaster | 4 | `(13, 4)` | Killing Edge | — | Guard / Range |
+| **`E3`** | **[Boss] Vosk** | Paladin | 8 | `(16, 2)` | Silver Lance, Steel Sword | Yes | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 
 - Strong garrison force (plus extra hostiles if Ch.8 was `SUPPRESS`).
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Opening Conditional Extra (Ch.8 `SUPPRESS`)
+
+*Spawns if Ch.8 Salt Road choice was `SUPPRESS`*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Remnant | Myrmidon | 15 | `(14, 7)` | Steel Sword | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.13: Wyverns No Longer Invade](Restoration-of-Grado-EN-Ch13) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.15: Rausten's Terms](Restoration-of-Grado-EN-Ch15) ➡️

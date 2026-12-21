@@ -16,6 +16,28 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_LAND_OF_PROMISE` / `SONG_TWISTED_SHADOWS_A` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.17: The Last of the Six — Live Game Map (Annotated Units & Area Events)](images/maps/CH17.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(9, 11)` |
+| **`P2`** | Duessel | `(10, 11)` |
+| **`P3`** | Cormag | `(8, 11)` |
+| **`P4`** | Knoll | `(11, 11)` |
+| **`P5`** | Natasha | `(9, 12)` |
+| **`P6`** | Tana | `(10, 12)` |
+| **`P7`** | L'Arachel | `(8, 12)` |
+| **`P8`** | Dozla | `(11, 12)` |
+| **`P9`** | Saleh | `(9, 10)` |
+| **`P10`** | Gerik | `(7, 11)` |
+| **`P11`** | Elna | `(8, 10)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -73,14 +95,14 @@ Inside the Imperial Crypt, Regent Roderich attempts to claim Grado's Sacred Twin
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| **[Boss] Valter** | Wyvern Kn. | 13 | `(4, 5)` | Killer Lance | — | Aggressive |
-| **[Boss] Selena** | Mage Knight | 13 | `(15, 5)` | Elfire | — | Aggressive |
-| **[Boss] Caellach** | Hero | 13 | `(5, 8)` | Silver Axe | — | Aggressive |
-| **[Boss] Riev** | Bishop | 13 | `(14, 8)` | Aura | — | Aggressive |
-| **[Boss] Glen** | Wyvern Lord | 14 | `(10, 4)` | Silver Lance | — | Guard / Range |
-| **[Boss] Roderich** | General | 12 | `(10, 3)` | Spear | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | **[Boss] Valter** | Wyvern Kn. | 13 | `(4, 5)` | Killer Lance | — | Aggressive |
+| **`E2`** | **[Boss] Selena** | Mage Knight | 13 | `(15, 5)` | Elfire | — | Aggressive |
+| **`E3`** | **[Boss] Caellach** | Hero | 13 | `(5, 8)` | Silver Axe | — | Aggressive |
+| **`E4`** | **[Boss] Riev** | Bishop | 13 | `(14, 8)` | Aura | — | Aggressive |
+| **`E5`** | **[Boss] Glen** | Wyvern Lord | 14 | `(10, 4)` | Silver Lance | — | Guard / Range |
+| **`E6`** | **[Boss] Roderich** | General | 12 | `(10, 3)` | Spear | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 

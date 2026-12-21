@@ -16,6 +16,32 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_SHADOWS_APPROACH` / `SONG_ASSAULT` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.9: The White Tents — Live Game Map (Annotated Units & Area Events)](images/maps/CH09.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(8, 2)` | North Supply Depot (reclaim for Restore staff) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(7, 8)` |
+| **`P2`** | Natasha | `(8, 8)` |
+| **`P3`** | Duessel | `(6, 9)` |
+| **`P4`** | Knoll | `(7, 9)` |
+| **`P5`** | Cormag | `(8, 9)` |
+| **`P6`** | Odo | `(9, 9)` |
+| **`P7`** | Perrin | `(6, 10)` |
+| **`P8`** | Vera | `(9, 10)` |
+| **`P9`** | Gerik | `(7, 10)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -81,21 +107,21 @@ Panic and plague grip the white relief tents as an agitator mob storms the camp.
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Elna | Cleric | 6 | `(5, 8)` | Mend, Vulnerary |
-| Artur | Monk | 9 | `(10, 8)` | Shine, Lightning |
-| Doctor | Civilian | 1 | `(6, 7)` | — |
-| Doctor | Civilian | 1 | `(9, 7)` | — |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Elna | Cleric | 6 | `(5, 8)` | Mend, Vulnerary |
+| **`N2`** | Artur | Monk | 9 | `(10, 8)` | Shine, Lightning |
+| **`N3`** | Doctor | Civilian | 1 | `(6, 7)` | — |
+| **`N4`** | Doctor | Civilian | 1 | `(9, 7)` | — |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Brigand | Brigand | 10 | `(4, 3)` | Iron Axe | — | Aggressive |
-| Brigand | Fighter | 10 | `(8, 2)` | Steel Axe | — | Guard / Range |
-| Monster | Revenant | 11 | `(12, 4)` | Rotten Claw | — | Aggressive |
-| **[Boss] Rioter** | Mercenary | 12 | `(11, 3)` | Steel Sword | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Brigand | Brigand | 10 | `(4, 3)` | Iron Axe | — | Aggressive |
+| **`E2`** | Brigand | Fighter | 10 | `(8, 2)` | Steel Axe | — | Guard / Range |
+| **`E3`** | Monster | Revenant | 11 | `(12, 4)` | Rotten Claw | — | Aggressive |
+| **`E4`** | **[Boss] Rioter** | Mercenary | 12 | `(11, 3)` | Steel Sword | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 

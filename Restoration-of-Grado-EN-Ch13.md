@@ -16,6 +16,33 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_FOLLOW_ME` / `SONG_FROM_THE_DARKNESS` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.13: Wyverns No Longer Invade — Live Game Map (Annotated Units & Area Events)](images/maps/CH13.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(12, 3)` | Quake-Cracked Ruin (step to permanently seal Turn 4 & 7 monster surges) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(3, 9)` |
+| **`P2`** | Cormag | `(4, 9)` |
+| **`P3`** | Duessel | `(5, 9)` |
+| **`P4`** | Natasha | `(6, 9)` |
+| **`P5`** | Knoll | `(3, 10)` |
+| **`P6`** | Falk | `(4, 10)` |
+| **`P7`** | Elna | `(5, 10)` |
+| **`P8`** | Saleh | `(6, 10)` |
+| **`P9`** | Gerik | `(4, 8)` |
+| **`P10`** | Artur | `(2, 9)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -82,25 +109,36 @@ Gargoyles pour from a quake-cracked mountain ruin as Princess Tana swoops in to 
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Villager | Civilian | 1 | `(8, 7)` | — |
-| Villager | Civilian | 1 | `(9, 7)` | — |
-| Villager | Civilian | 1 | `(10, 7)` | — |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Villager | Civilian | 1 | `(8, 7)` | — |
+| **`N2`** | Villager | Civilian | 1 | `(9, 7)` | — |
+| **`N3`** | Villager | Civilian | 1 | `(10, 7)` | — |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Remnant | Wyvern Rider | 14 | `(8, 3)` | Steel Lance | — | Aggressive |
-| Remnant | Wyvern Rider | 14 | `(10, 3)` | Javelin | — | Aggressive |
-| Monster | Gargoyle | 13 | `(12, 4)` | Steel Lance | — | Aggressive |
-| **[Boss] Baldric** | Wyvern Lord | 13 | `(14, 2)` | Spear, Orion's Bolt | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Remnant | Wyvern Rider | 14 | `(8, 3)` | Steel Lance | — | Aggressive |
+| **`E2`** | Remnant | Wyvern Rider | 14 | `(10, 3)` | Javelin | — | Aggressive |
+| **`E3`** | Monster | Gargoyle | 13 | `(12, 4)` | Steel Lance | — | Aggressive |
+| **`E4`** | **[Boss] Baldric** | Wyvern Lord | 13 | `(14, 2)` | Spear, Orion's Bolt | Yes | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 
 - **Turn 3 Player**: Omen scene.
 - **Turns 4 & 7 Enemy**: Monster surge from `(12, 3)` unless sealed.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Turns 4 & 7 Enemy Phase — Quake-Ruin Monster Surge
+
+*Spawns on T4 & T7 unless ruin `(12, 3)` is sealed*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Monster | Gargoyle | 12 | `(12, 3)` | Iron Lance | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.12: Prince's Shadow](Restoration-of-Grado-EN-Ch12) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.14: Amelia's Village](Restoration-of-Grado-EN-Ch14) ➡️

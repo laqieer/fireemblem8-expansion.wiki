@@ -16,6 +16,24 @@
 | **Difficulty Scaling** | Easy `-2 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_TRUTH_DESPAIR_AND_HOPE` / `SONG_SHADOW_OF_THE_ENEMY` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.2: An Empire Without an Emperor — Live Game Map (Annotated Units & Area Events)](images/maps/CH02.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(5, 10)` |
+| **`P2`** | Duessel | `(4, 10)` |
+| **`P3`** | Natasha | `(6, 10)` |
+| **`P4`** | Reva | `(7, 10)` |
+| **`P5`** | Odo | `(3, 10)` |
+| **`P6`** | Perrin | `(8, 10)` |
+| **`P7`** | Knoll | `(9, 10)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -103,32 +121,83 @@ At the ruined Imperial Assembly Hall, Regent Roderich asserts authority and with
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Ingrid | Civilian | 1 | `(2, 10)` | — |
-| Odo | Knight | 4 | `(7, 4)` | Iron Lance, Heavy Spear, Vulnerary |
-| Perrin | Cavalier | 3 | `(4, 7)` | Iron Sword, Iron Lance, Vulnerary |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Ingrid | Civilian | 1 | `(2, 10)` | — |
+| **`N2`** | Odo | Knight | 4 | `(7, 4)` | Iron Lance, Heavy Spear, Vulnerary |
+| **`N3`** | Perrin | Cavalier | 3 | `(4, 7)` | Iron Sword, Iron Lance, Vulnerary |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| **[Boss] Roderich** | General | 13 | `(13, 2)` | Silver Lance | — | Guard / Range |
-| Soldier | Knight | 6 | `(12, 2)` | Iron Lance | — | Guard / Range |
-| Soldier | Myrmidon | 6 | `(14, 2)` | Iron Sword | — | Guard / Range |
-| Soldier | Fighter | 6 | `(10, 3)` | Hand Axe | — | Aggressive |
-| Soldier | Archer | 5 | `(5, 6)` | Iron Bow | — | Guard / Range |
-| Thief | Thief | 4 | `(10, 6)` | Iron Sword, Chest Key | Yes | Aggressive |
-| **[Boss] Drus** | Knight | 8 | `(14, 1)` | Vulnerary, Steel Lance | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | **[Boss] Roderich** | General | 13 | `(13, 2)` | Silver Lance | — | Guard / Range |
+| **`E2`** | Soldier | Knight | 6 | `(12, 2)` | Iron Lance | — | Guard / Range |
+| **`E3`** | Soldier | Myrmidon | 6 | `(14, 2)` | Iron Sword | — | Guard / Range |
+| **`E4`** | Soldier | Soldier | 5 | `(9, 4)` | Iron Lance | — | Guard / Range |
+| **`E5`** | Soldier | Cavalier | 5 | `(9, 2)` | Iron Lance | — | Guard / Range |
+| **`E6`** | Soldier | Fighter | 6 | `(10, 3)` | Hand Axe | — | Aggressive |
+| **`E7`** | Soldier | Archer | 5 | `(5, 6)` | Iron Bow | — | Guard / Range |
+| **`E8`** | Thief | Thief | 4 | `(10, 6)` | Iron Sword, Chest Key | Yes | Aggressive |
+| **`E9`** | **[Boss] Drus** | Knight | 8 | `(14, 1)` | Vulnerary, Steel Lance | Yes | Guard / Range |
 
 ### Easy Mode Roster Differences
 
-- Easy Mode roster: **3** units vs Normal/Hard baseline **7** units (`Easy -2 Lv`).
+- Easy Mode roster: **5** units vs Normal/Hard baseline **9** units (`Easy -2 Lv`).
 
 ## Reinforcements & Turn Triggers
 
 - **Turn 3 Enemy Phase**: Wave 1 (single-unit wave on `CENTRAL` or Easy; fuller waves on Normal/Hard).
 - **Turns 4–5**: Wave 2 reinforcements (unless `CENTRAL`) and Armory unlock notices.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Turn 3 Enemy Phase — Wave 1 (`CENTRAL` or Easy)
+
+*Light single-unit wave when `CENTRAL` chosen or on Easy*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Brigand | Brigand | 4 | `(14, 11)` | Iron Axe | — | Aggressive |
+
+#### Turn 3 Enemy Phase — Wave 1 (Normal, `COUNCIL`/`LOCAL`)
+
+*Normal mode with `COUNCIL` or `LOCAL`*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Brigand | Brigand | 4 | `(14, 11)` | Iron Axe | — | Aggressive |
+| **`R2`** | Brigand | Brigand | 4 | `(13, 11)` | Iron Axe | — | Aggressive |
+
+#### Turn 3 Enemy Phase — Wave 1 (Hard, `COUNCIL`/`LOCAL`)
+
+*Hard mode with `COUNCIL` or `LOCAL`*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Brigand | Brigand | 4 | `(14, 11)` | Iron Axe | — | Aggressive |
+| **`R2`** | Brigand | Brigand | 4 | `(13, 11)` | Iron Axe | — | Aggressive |
+| **`R3`** | Brigand | Brigand | 4 | `(12, 11)` | Hand Axe | — | Aggressive |
+
+#### Turns 4 / 5 — Wave 2 (Normal, `COUNCIL`/`LOCAL`)
+
+*Normal mode when not `CENTRAL` (Easy: T4 only)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R4`** | Brigand | Brigand | 4 | `(0, 10)` | Iron Axe | — | Aggressive |
+| **`R5`** | Brigand | Brigand | 4 | `(0, 11)` | Iron Axe | — | Aggressive |
+
+#### Turns 4 / 5 — Wave 2 (Hard, `COUNCIL`/`LOCAL`)
+
+*Hard mode when not `CENTRAL`*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R4`** | Brigand | Brigand | 4 | `(0, 10)` | Iron Axe | — | Aggressive |
+| **`R5`** | Brigand | Brigand | 4 | `(0, 11)` | Iron Axe | — | Aggressive |
+| **`R6`** | Brigand | Brigand | 4 | `(1, 11)` | Hand Axe | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.1: A Recruit Returns](Restoration-of-Grado-EN-Ch01) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.3: Wyverns Return](Restoration-of-Grado-EN-Ch03) ➡️

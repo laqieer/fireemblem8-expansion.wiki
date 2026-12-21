@@ -16,6 +16,37 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_CONFRONT_THE_PAST` / `SONG_ENVOY_FROM_THE_DARK` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.18x: May Everyone Be Happy — Live Game Map (Annotated Units & Area Events)](images/maps/CH18X.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(9, 2)` | Memory Tile 1 — Amelia Axis (1 of 5) |
+| **`B`** | `(4, 3)` | Memory Tile 2 — Duessel Axis (2 of 5) |
+| **`C`** | `(13, 3)` | Memory Tile 3 — Knoll Axis (3 of 5) |
+| **`D`** | `(4, 9)` | Memory Tile 4 — Cormag Axis (4 of 5) |
+| **`E`** | `(13, 9)` | Memory Tile 5 — Natasha Axis (5 of 5) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(9, 6)` |
+| **`P2`** | Duessel | `(5, 4)` |
+| **`P3`** | Knoll | `(12, 4)` |
+| **`P4`** | Cormag | `(5, 8)` |
+| **`P5`** | Natasha | `(12, 8)` |
+| **`P6`** | Tana | `(8, 6)` |
+| **`P7`** | Elna | `(10, 6)` |
+| **`P8`** | Saleh | `(9, 7)` |
+| **`P9`** | Gerik | `(7, 6)` |
+| **`P10`** | Artur | `(8, 5)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -62,13 +93,13 @@
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Monster | Phantom | 10 | `(4, 3)` | Steel Axe | — | Aggressive |
-| Monster | Mogall | 11 | `(13, 3)` | Evil Eye | — | Aggressive |
-| Monster | Wight | 10 | `(4, 9)` | Steel Sword | — | Aggressive |
-| Monster | Gargoyle | 11 | `(13, 9)` | Steel Lance | — | Aggressive |
-| Monster | Phantom | 12 | `(9, 2)` | Killer Axe | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Monster | Phantom | 10 | `(4, 3)` | Steel Axe | — | Aggressive |
+| **`E2`** | Monster | Mogall | 11 | `(13, 3)` | Evil Eye | — | Aggressive |
+| **`E3`** | Monster | Wight | 10 | `(4, 9)` | Steel Sword | — | Aggressive |
+| **`E4`** | Monster | Gargoyle | 11 | `(13, 9)` | Steel Lance | — | Aggressive |
+| **`E5`** | Monster | Phantom | 12 | `(9, 2)` | Killer Axe | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 

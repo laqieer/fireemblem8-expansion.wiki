@@ -16,6 +16,30 @@
 | **Difficulty Scaling** | Easy `-2 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_FOLLOW_ME` / `SONG_SHADOW_OF_THE_ENEMY` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.3: Wyverns Return — Live Game Map (Annotated Units & Area Events)](images/maps/CH03.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(8, 2)` | Camp Banner Tile (triggers banner omen & wavering-squad switch) |
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Cormag | `(8, 9)` |
+| **`P2`** | Amelia | `(7, 10)` |
+| **`P3`** | Duessel | `(8, 10)` |
+| **`P4`** | Natasha | `(9, 10)` |
+| **`P5`** | Knoll | `(7, 11)` |
+| **`P6`** | Reva | `(8, 11)` |
+| **`P7`** | Odo | `(9, 11)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -68,23 +92,102 @@ On a sunset mountain plateau, the surviving Grado Wyvern Corps is split: Baldric
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Soldier | Wyvern Rider | 6 | `(6, 3)` | Iron Lance | — | Aggressive |
-| Soldier | Wyvern Rider | 6 | `(10, 3)` | Javelin | — | Aggressive |
-| Remnant | Archer | 6 | `(4, 4)` | Iron Bow | — | Guard / Range |
-| Remnant | Archer | 7 | `(11, 4)` | Steel Bow, Hand Axe | Yes | Guard / Range |
-| Soldier | Wyvern Rider | 7 | `(14, 2)` | Steel Lance | — | Aggressive |
-| **[Boss] Baldric** | Wyvern Rider | 8 | `(8, 1)` | Steel Lance | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Remnant | Wyvern Rider | 5 | `(5, 4)` | Iron Lance | — | Guard / Range |
+| **`E2`** | Remnant | Wyvern Rider | 5 | `(12, 4)` | Iron Lance | — | Guard / Range |
+| **`E3`** | **[Boss] Kahn** | Wyvern Rider | 6 | `(3, 2)` | Iron Lance, Vulnerary | Yes | Guard / Range |
+| **`E4`** | Soldier | Wyvern Rider | 6 | `(6, 3)` | Iron Lance | — | Aggressive |
+| **`E5`** | Soldier | Wyvern Rider | 6 | `(10, 3)` | Javelin | — | Aggressive |
+| **`E6`** | Remnant | Archer | 6 | `(4, 4)` | Iron Bow | — | Guard / Range |
+| **`E7`** | Remnant | Archer | 7 | `(11, 4)` | Steel Bow, Hand Axe | Yes | Guard / Range |
+| **`E8`** | Soldier | Wyvern Rider | 7 | `(14, 2)` | Steel Lance | — | Aggressive |
+| **`E9`** | **[Boss] Baldric** | Wyvern Rider | 8 | `(8, 1)` | Steel Lance | — | Guard / Range |
 
 ### Easy Mode Roster Differences
 
-- Easy Mode roster: **4** units vs Normal/Hard baseline **6** units (`Easy -2 Lv`).
+- Easy Mode roster: **7** units vs Normal/Hard baseline **9** units (`Easy -2 Lv`).
 
 ## Reinforcements & Turn Triggers
 
 - **Turn 2 Player**: Warning.
 - **Turns 3 / 5 / 7 Enemy**: Periodic plateau reinforcements.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Opening Extra Holdout (Hard)
+
+*Hard mode opening extra*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Soldier | Wyvern Rider | 7 | `(7, 1)` | Steel Lance | — | Aggressive |
+
+#### Opening Conditional Holdout (Ch.2 `LOCAL`)
+
+*Spawns if Ch.2 choice was `LOCAL`*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R2`** | Soldier | Wyvern Rider | 6 | `(13, 2)` | Iron Lance | — | Aggressive |
+
+#### Turn 3 Enemy Phase — Plateau Wyvern Wave (Normal; while Baldric active)
+
+*Easy & Normal (Easy stops after Turn 3)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R3`** | Soldier | Wyvern Rider | 5 | `(7, 0)` | Iron Lance | — | Aggressive |
+| **`R4`** | Soldier | Wyvern Rider | 5 | `(8, 0)` | Iron Lance | — | Aggressive |
+
+#### Turn 3 Enemy Phase — Plateau Wyvern & Archer Wave (Hard; while Baldric active)
+
+*Hard mode while Baldric active*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R3`** | Soldier | Wyvern Rider | 5 | `(7, 0)` | Iron Lance | — | Aggressive |
+| **`R4`** | Soldier | Wyvern Rider | 5 | `(8, 0)` | Iron Lance | — | Aggressive |
+| **`R5`** | Remnant | Archer | 5 | `(6, 0)` | Iron Bow | — | Aggressive |
+
+#### Turn 5 Enemy Phase — Plateau Wyvern Wave (Normal; while Baldric active)
+
+*Normal mode (omitted on Easy)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R3`** | Soldier | Wyvern Rider | 6 | `(7, 0)` | Iron Lance | — | Aggressive |
+| **`R4`** | Soldier | Wyvern Rider | 6 | `(8, 0)` | Iron Lance | — | Aggressive |
+
+#### Turn 5 Enemy Phase — Plateau Wyvern & Archer Wave (Hard; while Baldric active)
+
+*Hard mode while Baldric active*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R3`** | Soldier | Wyvern Rider | 7 | `(7, 0)` | Iron Lance | — | Aggressive |
+| **`R4`** | Soldier | Wyvern Rider | 7 | `(8, 0)` | Iron Lance | — | Aggressive |
+| **`R5`** | Remnant | Archer | 7 | `(6, 0)` | Iron Bow | — | Aggressive |
+
+#### Turn 7 Enemy Phase — Plateau Wyvern Wave (Normal; while Baldric active)
+
+*Normal mode (omitted on Easy)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R3`** | Soldier | Wyvern Rider | 7 | `(7, 0)` | Iron Lance | — | Aggressive |
+| **`R4`** | Soldier | Wyvern Rider | 7 | `(8, 0)` | Iron Lance | — | Aggressive |
+
+#### Turn 7 Enemy Phase — Plateau Wyvern & Archer Wave (Hard; while Baldric active)
+
+*Hard mode while Baldric active*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R3`** | Soldier | Wyvern Rider | 9 | `(7, 0)` | Iron Lance | — | Aggressive |
+| **`R4`** | Soldier | Wyvern Rider | 9 | `(8, 0)` | Iron Lance | — | Aggressive |
+| **`R5`** | Remnant | Archer | 9 | `(6, 0)` | Iron Bow | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.2: An Empire Without an Emperor](Restoration-of-Grado-EN-Ch02) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.4: Village in Ashes](Restoration-of-Grado-EN-Ch04) ➡️

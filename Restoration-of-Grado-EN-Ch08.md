@@ -16,6 +16,27 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_DETERMINATION` / `SONG_ASSAULT` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.8: Salt Road Revolt — Live Game Map (Annotated Units & Area Events)](images/maps/CH08.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(4, 11)` |
+| **`P2`** | Duessel | `(5, 11)` |
+| **`P3`** | Natasha | `(4, 12)` |
+| **`P4`** | Knoll | `(5, 12)` |
+| **`P5`** | Cormag | `(3, 12)` |
+| **`P6`** | Vera | `(2, 11)` |
+| **`P7`** | Falk | `(2, 12)` |
+| **`P8`** | Franz | `(4, 10)` |
+| **`P9`** | Vanessa | `(5, 10)` |
+| **`P10`** | Neimi | `(6, 12)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -99,25 +120,36 @@ A tax revolt erupts along the desert Salt Road led by warrior Krahl. Gerik's Mer
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Halric | Fighter | 5 | `(8, 10)` | Iron Axe, Hand Axe, Vulnerary |
-| Convoy | Civilian | 1 | `(6, 11)` | — |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Halric | Fighter | 5 | `(8, 10)` | Iron Axe, Hand Axe, Vulnerary |
+| **`N2`** | Convoy | Civilian | 1 | `(6, 11)` | — |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Brigand | Fighter | 9 | `(6, 4)` | Iron Axe | — | Guard / Range |
-| Brigand | Mercenary | 9 | `(9, 5)` | Iron Sword | — | Aggressive |
-| Brigand | Brigand | 9 | `(10, 10)` | Hand Axe | — | Guard / Range |
-| Brigand | Archer | 9 | `(14, 4)` | Iron Bow | — | Guard / Range |
-| **[Boss] Krahl** | Warrior | 8 | `(13, 4)` | Steel Axe, Iron Bow | — | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Brigand | Fighter | 9 | `(6, 4)` | Iron Axe | — | Guard / Range |
+| **`E2`** | Brigand | Mercenary | 9 | `(9, 5)` | Iron Sword | — | Aggressive |
+| **`E3`** | Brigand | Brigand | 9 | `(10, 10)` | Hand Axe | — | Guard / Range |
+| **`E4`** | Brigand | Archer | 9 | `(14, 4)` | Iron Bow | — | Guard / Range |
+| **`E5`** | **[Boss] Krahl** | Warrior | 8 | `(13, 4)` | Steel Axe, Iron Bow | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 
 - **Turn 3 Player**: Warning.
 - **Turn 4 Enemy**: Salt rebel reinforcement spawns north at `(14, 1)`.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Turn 4 Enemy Phase — Salt Rebel Reinforcement (Normal/Hard, while Krahl active)
+
+*Normal & Hard while Krahl has not withdrawn*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Brigand | Fighter | 9 | `(14, 1)` | Iron Axe | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.7: Glen's Old Guard](Restoration-of-Grado-EN-Ch07) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.9: The White Tents](Restoration-of-Grado-EN-Ch09) ➡️

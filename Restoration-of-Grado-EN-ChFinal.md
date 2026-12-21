@@ -16,6 +16,29 @@
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_THE_FINAL_BATTLE` / `SONG_TWISTED_SHADOWS_A` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Final: A New Grado — Live Game Map (Annotated Units & Area Events)](images/maps/CHFINAL.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(9, 12)` |
+| **`P2`** | Duessel | `(10, 12)` |
+| **`P3`** | Knoll | `(8, 12)` |
+| **`P4`** | Cormag | `(11, 12)` |
+| **`P5`** | Natasha | `(9, 13)` |
+| **`P6`** | Tana | `(10, 13)` |
+| **`P7`** | L'Arachel | `(8, 13)` |
+| **`P8`** | Dozla | `(11, 13)` |
+| **`P9`** | Saleh | `(9, 11)` |
+| **`P10`** | Gerik | `(7, 12)` |
+| **`P11`** | Elna | `(8, 11)` |
+| **`P12`** | Artur | `(10, 11)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -70,21 +93,56 @@ At the heart of the sunken phantom city awaits the **Dream of Empire**—a dark 
 
 ## Allied / Neutral NPC Units
 
-| Character | Class | Lv | Coords | Starting / Equipped Items |
-| --- | --- | ---: | --- | --- |
-| Villager | Bishop | 10 | `(7, 11)` | Physic, Restore |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items |
+| --- | --- | --- | ---: | --- | --- |
+| **`N1`** | Villager | Bishop | 10 | `(7, 11)` | Physic, Restore |
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Monster | Draco Zombie | 12 | `(6, 5)` | Wretched Air | — | Aggressive |
-| Monster | Cyclops | 14 | `(13, 5)` | Silver Axe | — | Aggressive |
-| **[Boss] Dream** | Necromancer | 20 | `(10, 2)` | Naglfar, Nosferatu | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Monster | Draco Zombie | 12 | `(6, 5)` | Wretched Air | — | Aggressive |
+| **`E2`** | Monster | Cyclops | 14 | `(13, 5)` | Silver Axe | — | Aggressive |
+| **`E3`** | **[Boss] Dream** | Necromancer | 20 | `(10, 2)` | Naglfar, Nosferatu | Yes | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 
 - No mid-battle turn reinforcements; opening consequence foes (0–4) depend strictly on your Ch.10/11/15/18 choices.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Opening Consequence Wave 1 — Witness Echo (Ch.10 `TRUTH = SEALED`)
+
+*Spawns when Ch.10 records were sealed*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Monster | Gorgon | 13 | `(5, 5)` | Shadowshot | — | Aggressive |
+
+#### Opening Consequence Wave 2 — Abandon Echo (Ch.11 `RATION = CAPITAL`)
+
+*Spawns when Ch.11 prioritized the Capital*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R2`** | Monster | Wight | 13 | `(14, 5)` | Silver Lance | — | Aggressive |
+
+#### Opening Consequence Wave 3 — Data Node (Ch.15 `RAUSTEN-DATA = RETAIN`)
+
+*Spawns when Ch.15 retained Dark Stone research*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R3`** | Monster | Mogall | 15 | `(10, 4)` | Crimson Eye | — | Aggressive |
+
+#### Opening Consequence Wave 4 — Martyr Echo (Ch.18 `RODERICH = KILLED`)
+
+*Spawns when Regent Roderich was killed in Ch.18*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R4`** | Monster | Paladin | 14 | `(14, 9)` | Spear | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Ch.18x: May Everyone Be Happy](Restoration-of-Grado-EN-Ch18x) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN)

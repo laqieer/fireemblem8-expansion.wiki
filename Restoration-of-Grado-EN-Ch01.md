@@ -16,6 +16,23 @@
 | **Difficulty Scaling** | Easy `-2 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_DETERMINATION` / `SONG_SHADOW_OF_THE_ENEMY` |
 
+## Live Game Map (Annotated Units & Area Events)
+
+![Ch.1: A Recruit Returns — Live Game Map (Annotated Units & Area Events)](images/maps/CH01.png)
+
+> Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
+
+### Player Starting / Deployment Positions (Blue P#)
+
+| # | Character | Coords |
+| --- | --- | --- |
+| **`P1`** | Amelia | `(2, 2)` |
+| **`P2`** | Duessel | `(2, 3)` |
+| **`P3`** | Natasha | `(2, 4)` |
+| **`P4`** | Reva | `(1, 2)` |
+| **`P5`** | Odo | `(1, 3)` |
+| **`P6`** | Perrin | `(1, 4)` |
+
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
 ```text
@@ -68,17 +85,17 @@ En route to the capital, Amelia's small band clears brigands, imperial deserters
 
 ## Enemy Roster (Normal/Hard Baseline)
 
-| Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
-| --- | --- | ---: | --- | --- | --- | --- |
-| Brigand | Brigand | 5 | `(7, 4)` | Iron Axe | — | Aggressive |
-| Brigand | Brigand | 4 | `(10, 7)` | Hand Axe | — | Aggressive |
-| Remnant | Mercenary | 5 | `(14, 3)` | Iron Sword | Yes | Aggressive |
-| Remnant | Myrmidon | 4 | `(14, 4)` | Iron Sword | — | Aggressive |
-| Brigand | Brigand | 4 | `(14, 5)` | Iron Axe | — | Guard / Range |
-| Remnant | Fighter | 3 | `(13, 5)` | Hand Axe | — | Aggressive |
-| Monster | Revenant | 3 | `(13, 9)` | Rotten Claw | — | Aggressive |
-| Monster | Revenant | 4 | `(3, 9)` | Rotten Claw | — | Aggressive |
-| **[Boss] Garr** | Brigand | 7 | `(15, 4)` | Steel Axe, Hand Axe, Vulnerary | Yes | Guard / Range |
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`E1`** | Brigand | Brigand | 5 | `(7, 4)` | Iron Axe | — | Aggressive |
+| **`E2`** | Brigand | Brigand | 4 | `(10, 7)` | Hand Axe | — | Aggressive |
+| **`E3`** | Remnant | Mercenary | 5 | `(14, 3)` | Iron Sword | Yes | Aggressive |
+| **`E4`** | Remnant | Myrmidon | 4 | `(14, 4)` | Iron Sword | — | Aggressive |
+| **`E5`** | Brigand | Brigand | 4 | `(14, 5)` | Iron Axe | — | Guard / Range |
+| **`E6`** | Remnant | Fighter | 3 | `(13, 5)` | Hand Axe | — | Aggressive |
+| **`E7`** | Monster | Revenant | 3 | `(13, 9)` | Rotten Claw | — | Aggressive |
+| **`E8`** | Monster | Revenant | 4 | `(3, 9)` | Rotten Claw | — | Aggressive |
+| **`E9`** | **[Boss] Garr** | Brigand | 7 | `(15, 4)` | Steel Axe, Hand Axe, Vulnerary | Yes | Guard / Range |
 
 ### Easy Mode Roster Differences
 
@@ -90,6 +107,63 @@ En route to the capital, Amelia's small band clears brigands, imperial deserters
 - **Turn 3 Enemy Phase**: Wave 1 reinforcements (Easy/Normal/Hard scaled).
 - **Turn 4 Enemy Phase**: Wave 2 reinforcements (Normal/Hard).
 - **Turn 5 Enemy Phase**: Boss Garr switches to aggressive movement.
+
+### Detailed Reinforcement & Conditional Wave Unit Data
+
+#### Opening Extra Enemy (Hard)
+
+*Hard mode opening extra*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R1`** | Brigand | Brigand | 5 | `(12, 3)` | Iron Axe | — | Aggressive |
+
+#### Turn 4 Enemy Phase — Wave 1 (Easy)
+
+*Easy mode only (delayed to Turn 4)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R2`** | Brigand | Brigand | 3 | `(16, 3)` | Iron Axe | — | Aggressive |
+
+#### Turn 3 Enemy Phase — Wave 1 (Normal)
+
+*Normal mode*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R2`** | Brigand | Brigand | 4 | `(16, 3)` | Iron Axe | — | Aggressive |
+| **`R3`** | Brigand | Brigand | 4 | `(15, 3)` | Iron Axe | — | Aggressive |
+
+#### Turn 3 Enemy Phase — Wave 1 (Hard)
+
+*Hard mode*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R2`** | Brigand | Brigand | 5 | `(16, 3)` | Iron Axe | — | Aggressive |
+| **`R3`** | Brigand | Brigand | 5 | `(15, 3)` | Hand Axe | — | Aggressive |
+| **`R4`** | Brigand | Brigand | 5 | `(15, 2)` | Iron Axe | — | Aggressive |
+
+#### Turn 4 Enemy Phase — Wave 2 (Normal)
+
+*Normal mode (omitted on Easy)*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R5`** | Monster | Revenant | 3 | `(13, 10)` | Rotten Claw | — | Aggressive |
+| **`R6`** | Monster | Revenant | 3 | `(12, 10)` | Rotten Claw | — | Aggressive |
+
+#### Turn 4 Enemy Phase — Wave 2 (Hard)
+
+*Hard mode*
+
+| # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
+| --- | --- | --- | ---: | --- | --- | --- | --- |
+| **`R5`** | Monster | Revenant | 4 | `(13, 10)` | Rotten Claw | — | Aggressive |
+| **`R6`** | Monster | Revenant | 4 | `(12, 10)` | Rotten Claw | — | Aggressive |
+| **`R7`** | Monster | Mogall | 4 | `(11, 10)` | Evil Eye | — | Aggressive |
+
 
 ---
 ⬅️ [Previous Chapter: Prologue: Funeral of an Empire](Restoration-of-Grado-EN-Ch00) · 🏠 [Back to Grado Wiki Home](Restoration-of-Grado-EN) · [Next Chapter: Ch.2: An Empire Without an Emperor](Restoration-of-Grado-EN-Ch02) ➡️
