@@ -23,13 +23,16 @@ GBA 原作『ファイアーエムブレム 聖魔の光石』（FE8）をプレ
 | キャラクター | 原作 FE8 基準 | 『グラド復興記』仕様 |
 | --- | --- | --- |
 | **[アメリア](Restoration-of-Grado-JA-Characters-Stats)** | 新人兵士 Lv.1 · HP 16, 力/魔 4, 技 3, 速 4, 運 6, 守 2, 魔防 3, 体格 6 · 成長率 270% (60/35/40/40/50/30/15) · 槍 E | 新人兵士 Lv.1 (CH00) · HP 20, 力/魔 7, 技 7, 速 8, 運 8, 守 5, 魔防 4, 体格 7 · 成長率 335% (70/45/50/55/55/35/25) · 槍 D · `CA_LORD` |
-| **[デュッセル](Restoration-of-Grado-JA-Characters-Stats)** | グレートナイト Lv.8 · HP 41, 力/魔 17, 速 12, 魔防 9 · 成長率 305% (85/55/40/30/20/45/30) | グレートナイト Lv.8 (CH00) · HP 40, 力/魔 12, 速 7, 魔防 10 · 成長率 395% (85/75/45/85/25/45/35) |
+| **[デュッセル](Restoration-of-Grado-JA-Characters-Stats)** | グレートナイト Lv.8 (エフラム編) / Lv.10 (エイリーク編) · HP 41, 力/魔 17, 速 12, 魔防 9 · 成長率 305% (85/55/40/30/20/45/30) | グレートナイト Lv.8 (CH00) · HP 40, 力/魔 12, 速 7, 魔防 10 · 成長率 395% (85/75/45/85/25/45/35) |
+| **[ノール](Restoration-of-Grado-JA-Characters-Stats)** | シャーマン Lv.10 | シャーマン Lv.9 (CH02) |
+| **[クーガー](Restoration-of-Grado-JA-Characters-Stats)** | ドラゴンナイト Lv.9 (エフラム編) / Lv.11 (エイリーク編) | ドラゴンナイト Lv.9 (CH03) |
 | **[マリカ](Restoration-of-Grado-JA-Characters-Stats)** | 剣士 Lv.5 · 剣 D | 剣士 Lv.5 (CH08) · 剣 C |
 | **[ヴァネッサ](Restoration-of-Grado-JA-Characters-Stats)** | ペガサスナイト Lv.1 | ペガサスナイト Lv.6 (CH06) |
 | **[フランツ](Restoration-of-Grado-JA-Characters-Stats)** | ソシアルナイト Lv.1 | ソシアルナイト Lv.6 (CH06) |
 | **[ネイミー](Restoration-of-Grado-JA-Characters-Stats)** | アーチャー Lv.1 | アーチャー Lv.5 (CH06) |
 | **[コーマ](Restoration-of-Grado-JA-Characters-Stats)** | 盗賊 Lv.2 | 盗賊 Lv.5 (CH06) |
-| **[ユアン](Restoration-of-Grado-JA-Characters-Stats)** | 魔道士見習い Lv.2 · HP 15, 力/魔 3, 技 2, 速 5, 守 0 | 魔道士見習い Lv.5 (CH12) · HP 19, 力/魔 4, 技 5, 速 7, 守 3 |
+| **[サレフ](Restoration-of-Grado-JA-Characters-Stats)** | 賢者 Lv.1 (エイリーク編) / Lv.4 (エフラム編) | 賢者 Lv.2 (CH12) |
+| **[ユアン](Restoration-of-Grado-JA-Characters-Stats)** | 魔道士見習い Lv.1 · HP 15, 力/魔 3, 技 2, 速 5, 守 0 | 魔道士見習い Lv.5 (CH12) · HP 19, 力/魔 4, 技 5, 速 7, 守 3 |
 | **[アスレイ](Restoration-of-Grado-JA-Characters-Stats)** | 修道士 Lv.2 | 修道士 Lv.9 (CH09) |
 | **[ラーチェル](Restoration-of-Grado-JA-Characters-Stats)** | トルバドール Lv.3 · HP 18, 力/魔 6, 技 6, 速 10, 守 5, 魔防 8, 体格 5 · 杖 D · 原作: 負傷離脱 | ヴァルキュリア Lv.3 (CH15) · HP 22, 力/魔 9, 技 8, 速 12, 守 7, 魔防 11, 体格 6 · 杖 C / 光 C · ロスト（戦死） |
 | **[ドズラ](Restoration-of-Grado-JA-Characters-Stats)** | バーサーカー Lv.1 | バーサーカー Lv.5 (CH15) |

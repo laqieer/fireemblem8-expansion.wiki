@@ -23,13 +23,16 @@ If you already know official GBA *Fire Emblem: The Sacred Stones* (FE8), read th
 | Character | Vanilla FE8 Default | Restoration of Grado |
 | --- | --- | --- |
 | **[Amelia](Restoration-of-Grado-EN-Characters-Stats)** | Recruit Lv.1 · HP 16, Pow 4, Skl 3, Spd 4, Lck 6, Def 2, Res 3, Con 6 · Growth 270% (60/35/40/40/50/30/15) · Lance E | Recruit Lv.1 (CH00) · HP 20, Pow 7, Skl 7, Spd 8, Lck 8, Def 5, Res 4, Con 7 · Growth 335% (70/45/50/55/55/35/25) · Lance D · `CA_LORD` |
-| **[Duessel](Restoration-of-Grado-EN-Characters-Stats)** | Great Knight Lv.8 · HP 41, Pow 17, Spd 12, Res 9 · Growth 305% (85/55/40/30/20/45/30) | Great Knight Lv.8 (CH00) · HP 40, Pow 12, Spd 7, Res 10 · Growth 395% (85/75/45/85/25/45/35) |
+| **[Duessel](Restoration-of-Grado-EN-Characters-Stats)** | Great Knight Lv.8 (Ephraim) / Lv.10 (Eirika) · HP 41, Pow 17, Spd 12, Res 9 · Growth 305% (85/55/40/30/20/45/30) | Great Knight Lv.8 (CH00) · HP 40, Pow 12, Spd 7, Res 10 · Growth 395% (85/75/45/85/25/45/35) |
+| **[Knoll](Restoration-of-Grado-EN-Characters-Stats)** | Shaman Lv.10 | Shaman Lv.9 (CH02) |
+| **[Cormag](Restoration-of-Grado-EN-Characters-Stats)** | Wyvern Rider Lv.9 (Ephraim) / Lv.11 (Eirika) | Wyvern Rider Lv.9 (CH03) |
 | **[Marisa](Restoration-of-Grado-EN-Characters-Stats)** | Myrmidon Lv.5 · Sword D | Myrmidon Lv.5 (CH08) · Sword C |
 | **[Vanessa](Restoration-of-Grado-EN-Characters-Stats)** | Pegasus Kn. Lv.1 | Pegasus Kn. Lv.6 (CH06) |
 | **[Franz](Restoration-of-Grado-EN-Characters-Stats)** | Cavalier Lv.1 | Cavalier Lv.6 (CH06) |
 | **[Neimi](Restoration-of-Grado-EN-Characters-Stats)** | Archer Lv.1 | Archer Lv.5 (CH06) |
 | **[Colm](Restoration-of-Grado-EN-Characters-Stats)** | Thief Lv.2 | Thief Lv.5 (CH06) |
-| **[Ewan](Restoration-of-Grado-EN-Characters-Stats)** | Pupil Lv.2 · HP 15, Pow 3, Skl 2, Spd 5, Def 0 | Pupil Lv.5 (CH12) · HP 19, Pow 4, Skl 5, Spd 7, Def 3 |
+| **[Saleh](Restoration-of-Grado-EN-Characters-Stats)** | Sage Lv.1 (Eirika) / Lv.4 (Ephraim) | Sage Lv.2 (CH12) |
+| **[Ewan](Restoration-of-Grado-EN-Characters-Stats)** | Pupil Lv.1 · HP 15, Pow 3, Skl 2, Spd 5, Def 0 | Pupil Lv.5 (CH12) · HP 19, Pow 4, Skl 5, Spd 7, Def 3 |
 | **[Artur](Restoration-of-Grado-EN-Characters-Stats)** | Monk Lv.2 | Monk Lv.9 (CH09) |
 | **[L'Arachel](Restoration-of-Grado-EN-Characters-Stats)** | Troubadour Lv.3 · HP 18, Pow 6, Skl 6, Spd 10, Def 5, Res 8, Con 5 · Staff D · Vanilla: retreats | Valkyrie Lv.3 (CH15) · HP 22, Pow 9, Skl 8, Spd 12, Def 7, Res 11, Con 6 · Staff C / Light C · Permadeath |
 | **[Dozla](Restoration-of-Grado-EN-Characters-Stats)** | Berserker Lv.1 | Berserker Lv.5 (CH15) |

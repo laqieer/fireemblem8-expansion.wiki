@@ -23,13 +23,16 @@
 | 角色 | 原版 FE8 默认数据 | 本作《古拉德复兴录》数据 |
 | --- | --- | --- |
 | **[阿米莉娅](Restoration-of-Grado-ZH-Characters-Stats)** | 新人士兵 Lv.1 · HP 16, 力/魔 4, 技 3, 速 4, 运 6, 守 2, 魔防 3, 体格 6 · 成长率 270% (60/35/40/40/50/30/15) · 枪 E | 新人士兵 Lv.1 (CH00) · HP 20, 力/魔 7, 技 7, 速 8, 运 8, 守 5, 魔防 4, 体格 7 · 成长率 335% (70/45/50/55/55/35/25) · 枪 D · `CA_LORD` |
-| **[杜塞尔](Restoration-of-Grado-ZH-Characters-Stats)** | 重骑士 Lv.8 · HP 41, 力/魔 17, 速 12, 魔防 9 · 成长率 305% (85/55/40/30/20/45/30) | 重骑士 Lv.8 (CH00) · HP 40, 力/魔 12, 速 7, 魔防 10 · 成长率 395% (85/75/45/85/25/45/35) |
+| **[杜塞尔](Restoration-of-Grado-ZH-Characters-Stats)** | 重骑士 Lv.8 (艾弗拉姆篇) / Lv.10 (艾瑞柯篇) · HP 41, 力/魔 17, 速 12, 魔防 9 · 成长率 305% (85/55/40/30/20/45/30) | 重骑士 Lv.8 (CH00) · HP 40, 力/魔 12, 速 7, 魔防 10 · 成长率 395% (85/75/45/85/25/45/35) |
+| **[克诺鲁](Restoration-of-Grado-ZH-Characters-Stats)** | 巫师 Lv.10 | 巫师 Lv.9 (CH02) |
+| **[科玛古](Restoration-of-Grado-ZH-Characters-Stats)** | 龙骑士 Lv.9 (艾弗拉姆篇) / Lv.11 (艾瑞柯篇) | 龙骑士 Lv.9 (CH03) |
 | **[玛丽莎](Restoration-of-Grado-ZH-Characters-Stats)** | 剑士 Lv.5 · 剑 D | 剑士 Lv.5 (CH08) · 剑 C |
 | **[温妮莎](Restoration-of-Grado-ZH-Characters-Stats)** | 天马骑士 Lv.1 | 天马骑士 Lv.6 (CH06) |
 | **[弗兰兹](Restoration-of-Grado-ZH-Characters-Stats)** | 轻骑士 Lv.1 | 轻骑士 Lv.6 (CH06) |
 | **[内美](Restoration-of-Grado-ZH-Characters-Stats)** | 弓箭手 Lv.1 | 弓箭手 Lv.5 (CH06) |
 | **[寇尔姆](Restoration-of-Grado-ZH-Characters-Stats)** | 盗贼 Lv.2 | 盗贼 Lv.5 (CH06) |
-| **[尤安](Restoration-of-Grado-ZH-Characters-Stats)** | 见习魔法师 Lv.2 · HP 15, 力/魔 3, 技 2, 速 5, 守 0 | 见习魔法师 Lv.5 (CH12) · HP 19, 力/魔 4, 技 5, 速 7, 守 3 |
+| **[萨雷](Restoration-of-Grado-ZH-Characters-Stats)** | 贤者 Lv.1 (艾瑞柯篇) / Lv.4 (艾弗拉姆篇) | 贤者 Lv.2 (CH12) |
+| **[尤安](Restoration-of-Grado-ZH-Characters-Stats)** | 见习魔法师 Lv.1 · HP 15, 力/魔 3, 技 2, 速 5, 守 0 | 见习魔法师 Lv.5 (CH12) · HP 19, 力/魔 4, 技 5, 速 7, 守 3 |
 | **[亚瑟](Restoration-of-Grado-ZH-Characters-Stats)** | 修道士 Lv.2 | 修道士 Lv.9 (CH09) |
 | **[拉切尔](Restoration-of-Grado-ZH-Characters-Stats)** | 神官骑士 Lv.3 · HP 18, 力/魔 6, 技 6, 速 10, 守 5, 魔防 8, 体格 5 · 杖 D · 原版负伤隐退 | 女武神 Lv.3 (CH15) · HP 22, 力/魔 9, 技 8, 速 12, 守 7, 魔防 11, 体格 6 · 杖 C / 光 C · 永久阵亡 |
 | **[德兹拉](Restoration-of-Grado-ZH-Characters-Stats)** | 狂战士 Lv.1 | 狂战士 Lv.5 (CH15) |
