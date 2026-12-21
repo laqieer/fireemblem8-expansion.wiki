@@ -55,16 +55,16 @@
    +--------------------+
  0 |####################|
  1 |####################|
- 2 |#..#.....oKo....#..#|
- 3 |#..#..o.PPP..o..#..#|
+ 2 |#..#......K.....#..#|
+ 3 |#..#....PPP..o..#..#|
  4 |#......PPPPP.......#|
  5 |#....RR.PPPP.RR....#|
  6 |#..................#|
  7 |#..................#|
- 8 |#.....o......o.....#|
- 9 |#..............###.#|
-10 |#...............V..#|
-11 |#.........B....B...#|
+ 8 |#.............###..#|
+ 9 |#.............###..#|
+10 |#.........B.....V..#|
+11 |#..............B...#|
 12 |#..................#|
 13 |####################|
    +--------------------+
@@ -122,7 +122,7 @@ As the Constitutional Convention opens, Regent Roderich and Count Lund launch a 
 | **`E1`** | Soldier | Paladin | 11 | `(6, 10)` | Silver Lance | — | Aggressive |
 | **`E2`** | Soldier | Hero | 11 | `(13, 10)` | Silver Sword | — | Aggressive |
 | **`E3`** | **[Boss] Lund** | Sage | 10 | `(15, 11)` | Elfire | — | Guard / Range |
-| **`E4`** | **[Boss] Roderich** | General | 15 | `(10, 11)` | Silver Lance, Tomahawk | Yes | Aggressive |
+| **`E4`** | **[Boss] Roderich** | General | 15 | `(10, 10)` | Silver Lance, Tomahawk | Yes | Aggressive |
 
 ## Reinforcements & Turn Triggers
 

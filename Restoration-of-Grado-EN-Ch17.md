@@ -46,20 +46,20 @@
               1111111111
     01234567890123456789
    +--------------------+
- 0 |~~~~~~~~~~~~~~~~~~~~|
- 1 |~..................~|
- 2 |~..C......V.....C..~|
- 3 |~.........B........~|
- 4 |~.........B........~|
- 5 |~...B..........B...~|
- 6 |~..................~|
- 7 |~..................~|
- 8 |~....B........B....~|
- 9 |~..................~|
-10 |~.......PP.........~|
-11 |~......PPPPP....C..~|
-12 |~.......PPPP.......~|
-13 |~~~~~~~~~~~~~~~~~~~~|
+ 0 |####################|
+ 1 |#..................#|
+ 2 |#..C......V.....C..#|
+ 3 |#........B.........#|
+ 4 |#.........B.....B..#|
+ 5 |#..............B...#|
+ 6 |#...B..........B...#|
+ 7 |#..................#|
+ 8 |##..#..............#|
+ 9 |.#..#..............#|
+10 |%#%%###.PP.........#|
+11 |.%~~###PPPPP....C..#|
+12 |.%~~~~#.PPPP.......#|
+13 |.#~~~~#%############|
    +--------------------+
 ```
 
@@ -85,6 +85,7 @@ Inside the Imperial Crypt, Regent Roderich attempts to claim Grado's Sacred Twin
 4. Roderich withdraws for Ch.18; once the stele and all 3 chests are secured, finish the final phantom to clear.
 
 > 💡 Garm (Duessel/Dozla/Halric), Gleipnir (Knoll/Ewan), and Ch.16's Bright Lance (Amelia/Cormag/Tana) are your premier weapons for Ch.Final!
+> 💡 The southwest sunken water basin `(2..5, 11..13)` is traversable only by fliers—Pegasus and Wyvern units can use it to flank or shelter rescued allies from ground foes.
 
 ## Villages, Houses, Chests & Shops
 
@@ -99,12 +100,12 @@ Inside the Imperial Crypt, Regent Roderich attempts to claim Grado's Sacred Twin
 
 | # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
-| **`E1`** | **[Boss] Valter** | Wyvern Kn. | 13 | `(4, 5)` | Killer Lance | — | Aggressive |
-| **`E2`** | **[Boss] Selena** | Mage Knight | 13 | `(15, 5)` | Elfire | — | Aggressive |
-| **`E3`** | **[Boss] Caellach** | Hero | 13 | `(5, 8)` | Silver Axe | — | Aggressive |
-| **`E4`** | **[Boss] Riev** | Bishop | 13 | `(14, 8)` | Aura | — | Aggressive |
+| **`E1`** | **[Boss] Valter** | Wyvern Kn. | 13 | `(15, 5)` | Killer Lance | — | Aggressive |
+| **`E2`** | **[Boss] Selena** | Mage Knight | 13 | `(16, 4)` | Elfire | — | Aggressive |
+| **`E3`** | **[Boss] Caellach** | Hero | 13 | `(4, 6)` | Silver Axe | — | Aggressive |
+| **`E4`** | **[Boss] Riev** | Bishop | 13 | `(15, 6)` | Aura | — | Aggressive |
 | **`E5`** | **[Boss] Glen** | Wyvern Lord | 14 | `(10, 4)` | Silver Lance | — | Guard / Range |
-| **`E6`** | **[Boss] Roderich** | General | 12 | `(10, 3)` | Spear | — | Guard / Range |
+| **`E6`** | **[Boss] Roderich** | General | 12 | `(9, 3)` | Spear | — | Guard / Range |
 
 ## Reinforcements & Turn Triggers
 

@@ -41,18 +41,18 @@
               1111111
     01234567890123456
    +-----------------+
- 0 |^^^t..........^^^|
- 1 |^^....tt...ttt.^^|
- 2 |.PP=............^|
- 3 |.PP=.....tt.....+|
- 4 |.PP=.V.==....==B.|
- 5 |t..=....H....=...|
- 6 |t..=t.tt=....=...|
- 7 |...=....===V.=...|
- 8 |...=.............|
- 9 |.....tt..tt.....^|
-10 |^......tt.....^^^|
-11 |^^^.t........^^^^|
+ 0 |M^^...........^MM|
+ 1 |XX^....tt..tt...M|
+ 2 |.PP.###..........|
+ 3 |.PP.###t..t.....+|
+ 4 |.PP.#V#........B.|
+ 5 |t.......H.###....|
+ 6 |t....t.t..###....|
+ 7 |..........#V#....|
+ 8 |.................|
+ 9 |.....tt..tt.....M|
+10 |^MM....t......TMM|
+11 |^MM...........TMM|
    +-----------------+
 ```
 
@@ -90,7 +90,7 @@ En route to the capital, Amelia's small band clears brigands, imperial deserters
 | # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
 | **`E1`** | Brigand | Brigand | 5 | `(7, 4)` | Iron Axe | — | Aggressive |
-| **`E2`** | Brigand | Brigand | 4 | `(10, 7)` | Hand Axe | — | Aggressive |
+| **`E2`** | Brigand | Brigand | 4 | `(15, 7)` | Hand Axe | — | Aggressive |
 | **`E3`** | Remnant | Mercenary | 5 | `(14, 3)` | Iron Sword | Yes | Aggressive |
 | **`E4`** | Remnant | Myrmidon | 4 | `(14, 4)` | Iron Sword | — | Aggressive |
 | **`E5`** | Brigand | Brigand | 4 | `(14, 5)` | Iron Axe | — | Guard / Range |
