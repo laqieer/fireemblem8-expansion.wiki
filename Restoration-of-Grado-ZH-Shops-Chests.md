@@ -106,7 +106,8 @@
 | [CH02](Restoration-of-Grado-ZH-Ch02) | `(13, 5)` | 民家/大厅 | +500G | 任意我方单位访问 |
 | [CH02](Restoration-of-Grado-ZH-Ch02) | `(14, 5)` | 宝箱 | 天使之衣（最大HP+7） | 宝箱钥匙开锁 |
 | [CH02](Restoration-of-Grado-ZH-Ch02) | `(1, 10)` | 武器店 | 帝都武器店（10种武器/钥匙/伤药） | 按合法性抉择于 T2(CENTRAL) / T4(COUNCIL) / T5(LOCAL) 开放 |
-| [CH03](Restoration-of-Grado-ZH-Ch03) | `(8, 2)` | 目标区域 | 夺取营地旗帜 / 过关 +1,500G | 踩踏 `(8, 2)` 或全灭敌军 |
+| [CH03](Restoration-of-Grado-ZH-Ch03) | `(8, 2)` | 旗帜区域 | 触发旗帜异兆与动摇阵营倒戈/撤离事件（不直接过关） | 任意我方单位踏上 `(8, 2)` |
+| [CH03](Restoration-of-Grado-ZH-Ch03) | `过关` | 过关报酬 | +1,500G | 全灭所有剩余敌军 |
 | [CH04](Restoration-of-Grado-ZH-Ch04) | `(9, 5)` | 村庄 | +1,000G | 任意我方单位访问 |
 | [CH04](Restoration-of-Grado-ZH-Ch04) | `(5, 10)` | 民家 | +200G | 任意我方单位访问 |
 | [CH04](Restoration-of-Grado-ZH-Ch04) | `(14, 3)` | 宝箱 | 盗贼钥匙 + 800G | 莱因开锁或宝箱钥匙 |

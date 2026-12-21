@@ -49,7 +49,7 @@ On a sunset mountain plateau, the surviving Grado Wyvern Corps is split: Baldric
 1. **Cormag** (Lv.9 Wyvern Rider) joins automatically at chapter start, and **Knoll** is now deployable—his dark magic shreds low-Res wyverns!
 2. **Key Persuasion**: Have **Cormag or Amelia** Talk to **Kahn** so the wavering wyvern squad stands down peacefully, slashing enemy pressure and recording preserved wyverns (`GRADO_FLAG_CH03_WYVERN_KEPT`).
 3. Reva's bow deals **×3 flier effectiveness** against holdout wyverns; protect her with Odo and Duessel.
-4. Baldric withdraws upon defeat for later chapters. Rout remaining foes or capture the banner at `(8, 2)` to clear and earn **+1,500G**.
+4. Baldric withdraws upon defeat for later chapters. Stepping on the banner at `(8, 2)` triggers the banner omen and faction-switch event (it does NOT clear the chapter)—**rout all remaining enemies** to win and earn **+1,500G**.
 
 > 💡 If you chose `LOCAL` in Ch.2, expect one extra holdout wyvern—position Reva and Knoll accordingly.
 
@@ -63,7 +63,8 @@ On a sunset mountain plateau, the surviving Grado Wyvern Corps is split: Baldric
 
 | Coords | Type | Contents / Reward | Trigger / Unlock Condition |
 | --- | --- | --- | --- |
-| `(8, 2)` | Banner Objective | Capture Banner / Clear +1,500G | Reach `(8, 2)` or rout all foes |
+| `(8, 2)` | Banner Event | Triggers banner omen & wavering-faction switch event (does not clear chapter) | Step on `(8, 2)` with a blue unit |
+| `Clear` | Clear Reward | +1,500G | Rout all remaining enemies |
 
 ## Enemy Roster (Normal/Hard Baseline)
 

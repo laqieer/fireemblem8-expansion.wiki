@@ -49,7 +49,7 @@ Princess L'Arachel, Dozla, and a Rausten Envoy arrive to negotiate medical aid a
 2. **Special Loss Condition**: If the Green **Rausten Envoy** dies, it is instant Game Over! Escort the Envoy into the temple zone `(14..16, 4..6)` to enable Seize at `(15, 5)` (or hold 9 turns / rout all foes).
 3. **Dual Choice (Turn 2 / Talk to Envoy / Temple Arrival)**:
   1. **Medical Aid (`STATE-RAUSTEN-MED`)**: **Full** (+1,500G, keeps Vendor & Ch.Final Medical Bishop), **Limited** (keeps Vendor & Bishop), **Refuse** (**immediately closes Vendor `(4, 2)` and cancels Ch.Final Medical Bishop!**).
-  2. **Research Data (`STATE-RAUSTEN-DATA`)**: **Surrender** or **Joint Custody** avoid extra monsters; **Retain** spawns an extra Crimson Eye Mogall in both Ch.16 and Ch.Final!
+  2. **Research Data (`STATE-RAUSTEN-DATA`)**: **Surrender** or **Joint Custody** avoid extra monsters; **Retain** spawns an extra Lv.5 Shadowshot Gorgon at `(16, 8)` in Ch.16 and a Lv.15 Crimson Eye Mogall at `(10, 4)` in Ch.Final!
 4. Buy **Physic, Restore, and Elixirs** at Vendor `(4, 2)` (while open), loot chest `(14, 2)` for **Physic + 1,200G**, and defeat Boss **Holk** (Lv.7 Warrior, 50 HP / 20 Str). Clear grants **+800G**.
 
 > 💡 Even if you plan to Refuse medical oversight, shop at `(4, 2)` on Turn 1 BEFORE the Turn 2 negotiation closes it!
@@ -98,7 +98,7 @@ Princess L'Arachel, Dozla, and a Rausten Envoy arrive to negotiate medical aid a
 | --- | --- |
 | **Surrender Research** | Surrenders research to Rausten; prevents extra dark-monster nodes in Ch.16 and Ch.Final. |
 | **Joint Custody** | Joint Grado–Rausten custody with no Ch.16/Ch.Final penalty spawns. |
-| **Retain in Grado** | Retains data in Grado: **spawns an extra Crimson Eye Mogall node in both Ch.16 and Ch.Final!** |
+| **Retain in Grado** | Retains data in Grado: **spawns an extra Lv.5 Shadowshot Gorgon at `(16, 8)` in Ch.16 AND a Lv.15 Crimson Eye Mogall at `(10, 4)` in Ch.Final!** |
 
 ➡️ [Story Arc, Strategic Choices & All Endings](Restoration-of-Grado-EN-Choices-Endings)
 

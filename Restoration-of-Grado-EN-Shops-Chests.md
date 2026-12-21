@@ -106,7 +106,8 @@
 | [CH02](Restoration-of-Grado-EN-Ch02) | `(13, 5)` | Civic Hall | +500G | Visit with any unit |
 | [CH02](Restoration-of-Grado-EN-Ch02) | `(14, 5)` | Chest | Angelic Robe (+7 Max HP) | Open with Chest Key |
 | [CH02](Restoration-of-Grado-EN-Ch02) | `(1, 10)` | Armory | Capital Armory (10 items incl. Heavy Spear & Chest Key) | Opens Turn 2 (CENTRAL) / Turn 4 (COUNCIL) / Turn 5 (LOCAL) |
-| [CH03](Restoration-of-Grado-EN-Ch03) | `(8, 2)` | Banner Objective | Capture Banner / Clear +1,500G | Reach `(8, 2)` or rout all foes |
+| [CH03](Restoration-of-Grado-EN-Ch03) | `(8, 2)` | Banner Event | Triggers banner omen & wavering-faction switch event (does not clear chapter) | Step on `(8, 2)` with a blue unit |
+| [CH03](Restoration-of-Grado-EN-Ch03) | `Clear` | Clear Reward | +1,500G | Rout all remaining enemies |
 | [CH04](Restoration-of-Grado-EN-Ch04) | `(9, 5)` | Village | +1,000G | Visit with any unit |
 | [CH04](Restoration-of-Grado-EN-Ch04) | `(5, 10)` | House | +200G | Visit with any unit |
 | [CH04](Restoration-of-Grado-EN-Ch04) | `(14, 3)` | Chest | Lockpick + 800G | Rein Lockpick or Chest Key |

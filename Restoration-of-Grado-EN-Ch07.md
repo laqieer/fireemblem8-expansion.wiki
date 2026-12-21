@@ -47,7 +47,7 @@ General Glen's former wyvern battalion is riled up by hardliner Delvin and Baldr
 ## Walkthrough & Tactical Strategy
 
 1. **Two Key Talks**:
-  1. Talk to Green Wyvern Rider **Falk** `(10, 8)` with **Cormag or Amelia** to recruit him.
+  1. Talk to Green Wyvern Rider **Falk** `(10, 8)` with **Cormag ONLY** to recruit him! (Talking with Amelia is rejected, though it resets so Cormag can still recruit him afterward.)
   2. Have **Cormag** Talk to **Oran** so Oran and the wavering wyverns stand down and leave the field (`GRADO_FLAG_CH07_GUARD_KEPT`).
 2. Watch out for map **Ballistae** (extra on Hard)—keep Cormag, Vanessa, and Falk outside their firing radius!
 3. Baldric withdraws again if defeated. Use magic (Knoll, Vera) and bows (Reva, Neimi) to pierce high-Def wyverns, then focus down Boss **Delvin** (Lv.11 Wyvern Rider, 16 Str / 15 Def) to clear and earn **+2,000G**.
@@ -58,7 +58,7 @@ General Glen's former wyvern battalion is riled up by hardliner Delvin and Baldr
 
 | Character | Class | Lv | Starting / Equipped Items | Recruitment Method |
 | --- | --- | ---: | --- | --- |
-| **[Falk](Restoration-of-Grado-EN-Characters-Stats)** | Wyvern Rider | 7 | Iron Lance, Vulnerary | Talk with **Cormag** or **Amelia** in Ch.7 (starts as Green NPC) |
+| **[Falk](Restoration-of-Grado-EN-Characters-Stats)** | Wyvern Rider | 7 | Iron Lance, Vulnerary | Talk with **Cormag** ONLY in Ch.7 (starts as Green NPC; Amelia's talk is rejected without locking out Cormag) |
 
 ## Villages, Houses, Chests & Shops
 

@@ -30,14 +30,14 @@
 | `SUP-012` | **Duessel** | **Odo** | 15 | +8 | 9 / 19 / 29 | Comrades | old posts, new law | Yes |
 | `SUP-013` | **Duessel** | **Gerik** | 15 | +8 | 9 / 19 / 29 | Comrades | veterans' respect | Yes |
 | `SUP-014` | **Knoll** | **Vera** | 15 | +8 | 9 / 19 / 29 | Friends | recording truth | Yes |
-| `SUP-015` | **Knoll** | **Saleh** | 25 | +15 | 4 / 9 / 15 | Comrades | guarding knowledge | Yes |
-| `SUP-016` | **Knoll** | **L'Arachel** | 25 | +15 | 4 / 9 / 15 | Comrades | trust and seals | Yes |
+| `SUP-015` | **Knoll** | **Saleh** | 25 | +15 | 4 / 10 / 16 | Comrades | guarding knowledge | Yes |
+| `SUP-016` | **Knoll** | **L'Arachel** | 25 | +15 | 4 / 10 / 16 | Comrades | trust and seals | Yes |
 | `SUP-017` | **Cormag** | **Falk** | 15 | +8 | 9 / 19 / 29 | Comrades | wyvern rebirth | Yes |
-| `SUP-019` | **Cormag** | **Tana** | 25 | +15 | 4 / 9 / 15 | Comrades | shared skies | Yes |
+| `SUP-019` | **Cormag** | **Tana** | 25 | +15 | 4 / 10 / 16 | Comrades | shared skies | Yes |
 | `SUP-020` | **Natasha** | **Elna** | 15 | +8 | 9 / 19 / 29 | Friends | faith in care | Yes |
 | `SUP-023` | **Gerik** | **Marisa** | 15 | +8 | 9 / 19 / 29 | Mentor | blade discipline | Yes |
 | `SUP-024` | **Marisa** | **Tethys** | 15 | +8 | 9 / 19 / 29 | Family / Retainer | sisters in arms | Yes |
-| `SUP-025` | **Marisa** | **Tana** | 25 | +15 | 4 / 9 / 15 | Comrades | equal footing | Yes |
+| `SUP-025` | **Marisa** | **Tana** | 25 | +15 | 4 / 10 / 16 | Comrades | equal footing | Yes |
 | `SUP-026` | **Neimi** | **Colm** | 15 | +8 | 9 / 19 / 29 | Friends | lifelong scouts | Yes |
 | `SUP-027` | **Franz** | **Neimi** | 15 | +8 | 9 / 19 / 29 | Comrades | Renais escort | Yes |
 | `SUP-028` | **Franz** | **Vanessa** | 15 | +8 | 9 / 19 / 29 | Comrades | land and sky | Yes |
@@ -49,17 +49,17 @@
 | `SUP-034` | **Elna** | **Vera** | 15 | +8 | 9 / 19 / 29 | Friends | faith and study | Yes |
 | `SUP-036` | **Falk** | **Vanessa** | 15 | +8 | 9 / 19 / 29 | Comrades | former sky rivals | Yes |
 | `SUP-037` | **Elna** | **Artur** | 15 | +8 | 9 / 19 / 29 | Comrades | clinic clerics | Yes |
-| `SUP-038` | **Artur** | **L'Arachel** | 25 | +15 | 4 / 9 / 15 | Comrades | light and bounds | Yes |
-| `SUP-039` | **Saleh** | **Ewan** | 25 | +15 | 4 / 9 / 15 | Mentor | master and pupil | Yes |
-| `SUP-040` | **Ewan** | **Vera** | 25 | +15 | 4 / 9 / 15 | Friends | young mages | Yes |
-| `SUP-041` | **L'Arachel** | **Dozla** | 25 | +15 | 4 / 9 / 15 | Family / Retainer | sworn retainer | Yes |
-| `SUP-042` | **Dozla** | **Gerik** | 25 | +15 | 4 / 9 / 15 | Comrades | broad shoulders | Yes |
-| `SUP-043` | **Dozla** | **Halric** | 25 | +15 | 4 / 9 / 15 | Friends | axe brothers | Yes |
-| `SUP-044` | **Saleh** | **Artur** | 25 | +15 | 4 / 9 / 15 | Comrades | warding echoes | Yes |
-| `SUP-046` | **Tana** | **Rein** | 25 | +15 | 4 / 9 / 15 | Comrades | gray relief routes | Yes |
+| `SUP-038` | **Artur** | **L'Arachel** | 25 | +15 | 4 / 10 / 16 | Comrades | light and bounds | Yes |
+| `SUP-039` | **Saleh** | **Ewan** | 25 | +15 | 4 / 10 / 16 | Mentor | master and pupil | Yes |
+| `SUP-040` | **Ewan** | **Vera** | 25 | +15 | 4 / 10 / 16 | Friends | young mages | Yes |
+| `SUP-041` | **L'Arachel** | **Dozla** | 25 | +15 | 4 / 10 / 16 | Family / Retainer | sworn retainer | Yes |
+| `SUP-042` | **Dozla** | **Gerik** | 25 | +15 | 4 / 10 / 16 | Comrades | broad shoulders | Yes |
+| `SUP-043` | **Dozla** | **Halric** | 25 | +15 | 4 / 10 / 16 | Friends | axe brothers | Yes |
+| `SUP-044` | **Saleh** | **Artur** | 25 | +15 | 4 / 10 / 16 | Comrades | warding echoes | Yes |
+| `SUP-046` | **Tana** | **Rein** | 25 | +15 | 4 / 10 / 16 | Comrades | gray relief routes | Yes |
 | `SUP-047` | **Falk** | **Odo** | 15 | +8 | 9 / 19 / 29 | Comrades | Grado soldiers | Yes |
 | `SUP-048` | **Perrin** | **Vanessa** | 15 | +8 | 9 / 19 / 29 | Comrades | swift outriders | Yes |
-| `SUP-049` | **Knoll** | **Ewan** | 25 | +15 | 4 / 9 / 15 | Mentor | dark-magic discipline | Yes |
+| `SUP-049` | **Knoll** | **Ewan** | 25 | +15 | 4 / 10 / 16 | Mentor | dark-magic discipline | Yes |
 | `SUP-050` | **Tethys** | **Colm** | 15 | +8 | 9 / 19 / 29 | Friends | dancer and thief | Yes |
 | `SUP-051` | **Neimi** | **Tethys** | 15 | +8 | 9 / 19 / 29 | Family / Retainer | warm encouragement | Yes |
 

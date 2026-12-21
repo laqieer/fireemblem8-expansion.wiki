@@ -52,7 +52,7 @@ A violent aftershock tears open the Southern Fissure, exposing a phantom city be
 3. **Monster-Slaying Vault!** Open the southeast vault chest `(16, 10)` for a **Bright Lance** (Rank E, 60 uses, Monster-effective) + **+1,500G**!
 4. Shield evacuating civilians, defeat **Weiss** (Fenrir/Nosferatu) for good, and either escape west `(1, 4..8)` or rout all foes (**+1,500G** clear).
 
-> 💡 Retaining research in Ch.15 adds an extra high-threat Mogall here.
+> 💡 Retaining research in Ch.15 spawns an extra **Lv.5 Shadowshot Gorgon** at `(16, 8)` (3–10 range)—watch its long-range siege threat!
 > 💡 Choosing People's Shield in Ch.13 grants an extra **+500G** at chapter start.
 
 ## Villages, Houses, Chests & Shops

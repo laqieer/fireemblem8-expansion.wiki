@@ -106,7 +106,8 @@
 | [CH02](Restoration-of-Grado-JA-Ch02) | `(13, 5)` | 市民庁 | +500G | 味方で訪問 |
 | [CH02](Restoration-of-Grado-JA-Ch02) | `(14, 5)` | 宝箱 | 天使の衣（最大HP+7） | 宝の鍵で開錠 |
 | [CH02](Restoration-of-Grado-JA-Ch02) | `(1, 10)` | 武器屋 | 帝都武器屋（貫きの槍・宝の鍵含む10種） | 選択に応じて 2T(CENTRAL) / 4T(COUNCIL) / 5T(LOCAL) に開放 |
-| [CH03](Restoration-of-Grado-JA-Ch03) | `(8, 2)` | 旗目標 | 旗確保／クリア報酬 +1,500G | `(8, 2)` 到達または敵全滅 |
+| [CH03](Restoration-of-Grado-JA-Ch03) | `(8, 2)` | 軍旗イベント | 軍旗オーメン＆動揺隊離脱イベント（クリアには敵全滅が必要） | 味方が `(8, 2)` に到達 |
+| [CH03](Restoration-of-Grado-JA-Ch03) | `クリア時` | クリア報酬 | +1,500G | 残存敵を全滅 |
 | [CH04](Restoration-of-Grado-JA-Ch04) | `(9, 5)` | 村 | +1,000G | 味方で訪問 |
 | [CH04](Restoration-of-Grado-JA-Ch04) | `(5, 10)` | 民家 | +200G | 味方で訪問 |
 | [CH04](Restoration-of-Grado-JA-Ch04) | `(14, 3)` | 宝箱 | とうぞくのカギ + 800G | ラインまたは宝の鍵 |

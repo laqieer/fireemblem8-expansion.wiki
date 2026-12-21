@@ -53,7 +53,7 @@ There is **no hidden morality meter** and **no single "True Ending."** Instead, 
 
 | Option | Effects / Notes |
 | --- | --- |
-| **Full Accord** | Immediate **+2,000G** grant plus **+1,000G** subsidy in Ch.11; shapes diplomatic epilogue overlay. |
+| **Full Accord** | Immediate **+2,000G** grant plus **+1,000G** post-prep subsidy in Ch.11; shapes diplomatic epilogue overlay. |
 | **Limited Pact** | Immediate **+1,000G** grant (no Ch.11 subsidy) while preserving equal-sovereignty terms. |
 | **Stand Alone** | 0G gold grant for strict self-reliance (the 4 Renais allies recruited at opening remain in your army). |
 
@@ -111,7 +111,7 @@ There is **no hidden morality meter** and **no single "True Ending."** Instead, 
 | --- | --- |
 | **Surrender Research** | Surrenders research to Rausten; prevents extra dark-monster nodes in Ch.16 and Ch.Final. |
 | **Joint Custody** | Joint Grado–Rausten custody with no Ch.16/Ch.Final penalty spawns. |
-| **Retain in Grado** | Retains data in Grado: **spawns an extra Crimson Eye Mogall node in both Ch.16 and Ch.Final!** |
+| **Retain in Grado** | Retains data in Grado: **spawns an extra Lv.5 Shadowshot Gorgon at `(16, 8)` in Ch.16 AND a Lv.15 Crimson Eye Mogall at `(10, 4)` in Ch.Final!** |
 
 ### [CH18](Restoration-of-Grado-EN-Ch18) — Ch.18: New Grado Constitutional Direction (Selects the 4 National Endings!) (`STATE-DIRECTION`)
 

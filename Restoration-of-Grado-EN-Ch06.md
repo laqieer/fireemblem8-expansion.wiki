@@ -88,7 +88,7 @@ Renais dispatches envoys Franz, Vanessa, Neimi, and Colm to the border station. 
 
 | Option | Effects / Notes |
 | --- | --- |
-| **Full Accord** | Immediate **+2,000G** grant plus **+1,000G** subsidy in Ch.11; shapes diplomatic epilogue overlay. |
+| **Full Accord** | Immediate **+2,000G** grant plus **+1,000G** post-prep subsidy in Ch.11; shapes diplomatic epilogue overlay. |
 | **Limited Pact** | Immediate **+1,000G** grant (no Ch.11 subsidy) while preserving equal-sovereignty terms. |
 | **Stand Alone** | 0G gold grant for strict self-reliance (the 4 Renais allies recruited at opening remain in your army). |
 
