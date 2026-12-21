@@ -24,20 +24,22 @@
 
 ### Player Starting / Deployment Positions (Blue P#)
 
-| # | Character | Coords |
+> Prep-screen chapters assign living deployed allies sequentially to these coordinates (Slot 1 is always Amelia; remaining slots are arranged freely on the Prep screen).
+
+| # | Deployment Slot | Coords |
 | --- | --- | --- |
-| **`P1`** | Amelia | `(9, 12)` |
-| **`P2`** | Duessel | `(10, 12)` |
-| **`P3`** | Knoll | `(8, 12)` |
-| **`P4`** | Cormag | `(11, 12)` |
-| **`P5`** | Natasha | `(9, 13)` |
-| **`P6`** | Tana | `(10, 13)` |
-| **`P7`** | L'Arachel | `(8, 13)` |
-| **`P8`** | Dozla | `(11, 13)` |
-| **`P9`** | Saleh | `(9, 11)` |
-| **`P10`** | Gerik | `(7, 12)` |
-| **`P11`** | Elna | `(8, 11)` |
-| **`P12`** | Artur | `(10, 11)` |
+| **`P1`** | Slot 1 (Amelia / Party Leader) | `(9, 12)` |
+| **`P2`** | Deployment Slot 2 (Prep Screen) | `(10, 12)` |
+| **`P3`** | Deployment Slot 3 (Prep Screen) | `(8, 12)` |
+| **`P4`** | Deployment Slot 4 (Prep Screen) | `(11, 12)` |
+| **`P5`** | Deployment Slot 5 (Prep Screen) | `(9, 13)` |
+| **`P6`** | Deployment Slot 6 (Prep Screen) | `(10, 13)` |
+| **`P7`** | Deployment Slot 7 (Prep Screen) | `(8, 13)` |
+| **`P8`** | Deployment Slot 8 (Prep Screen) | `(11, 13)` |
+| **`P9`** | Deployment Slot 9 (Prep Screen) | `(9, 11)` |
+| **`P10`** | Deployment Slot 10 (Prep Screen) | `(7, 12)` |
+| **`P11`** | Deployment Slot 11 (Prep Screen) | `(8, 11)` |
+| **`P12`** | Deployment Slot 12 (Prep Screen) | `(10, 11)` |
 
 ## Tactical Terrain Map (Decoded from Live Game Map)
 

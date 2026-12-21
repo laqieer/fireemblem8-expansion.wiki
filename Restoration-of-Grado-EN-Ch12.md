@@ -24,18 +24,20 @@
 
 ### Player Starting / Deployment Positions (Blue P#)
 
-| # | Character | Coords |
+> Prep-screen chapters assign living deployed allies sequentially to these coordinates (Slot 1 is always Amelia; remaining slots are arranged freely on the Prep screen).
+
+| # | Deployment Slot | Coords |
 | --- | --- | --- |
-| **`P1`** | Amelia | `(8, 10)` |
-| **`P2`** | Knoll | `(9, 10)` |
-| **`P3`** | Duessel | `(7, 11)` |
-| **`P4`** | Natasha | `(8, 11)` |
-| **`P5`** | Cormag | `(9, 11)` |
-| **`P6`** | Elna | `(10, 11)` |
-| **`P7`** | Artur | `(6, 10)` |
-| **`P8`** | Falk | `(11, 10)` |
-| **`P9`** | Gerik | `(8, 9)` |
-| **`P10`** | Vera | `(7, 9)` |
+| **`P1`** | Slot 1 (Amelia / Party Leader) | `(8, 10)` |
+| **`P2`** | Deployment Slot 2 (Prep Screen) | `(9, 10)` |
+| **`P3`** | Deployment Slot 3 (Prep Screen) | `(7, 11)` |
+| **`P4`** | Deployment Slot 4 (Prep Screen) | `(8, 11)` |
+| **`P5`** | Deployment Slot 5 (Prep Screen) | `(9, 11)` |
+| **`P6`** | Deployment Slot 6 (Prep Screen) | `(10, 11)` |
+| **`P7`** | Deployment Slot 7 (Prep Screen) | `(6, 10)` |
+| **`P8`** | Deployment Slot 8 (Prep Screen) | `(11, 10)` |
+| **`P9`** | Deployment Slot 9 (Prep Screen) | `(8, 9)` |
+| **`P10`** | Deployment Slot 10 (Prep Screen) | `(7, 9)` |
 
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
@@ -103,13 +105,13 @@ Deep inside a dark sanctum, a false resurrection calling itself the 'Prince's Sh
 
 ## Reinforcements & Turn Triggers
 
-- **Turns 3 & 6 Enemy Phase**: Summoned shade reinforcements.
+- **Turns 3 & 6 Enemy Phase**: Summoned shade reinforcements while Boss Shadow is alive (Turn 6 wave is suppressed if Ch.10 `STATE-TRUTH = FULL`).
 
 ### Detailed Reinforcement & Conditional Wave Unit Data
 
-#### Turns 3 & 6 Enemy Phase — Summoned Shade Wave
+#### Turns 3 & 6 Enemy Phase — Summoned Shade Wave (Boss alive; T6 skipped if `TRUTH = FULL`)
 
-*Spawns on both Turn 3 and Turn 6 Enemy Phase*
+*Requires Boss Shadow alive; Turn 6 wave is suppressed if Ch.10 choice was `STATE-TRUTH = FULL`*
 
 | # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
 | --- | --- | --- | ---: | --- | --- | --- | --- |

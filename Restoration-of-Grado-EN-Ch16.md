@@ -27,23 +27,25 @@
 | # | Rect Coords (W×H) | Area Event Effect |
 | --- | --- | --- |
 | **`A`** | `(16, 3)` | Secret Armory Tile (Silver weapons, Elixir, Chest Key, Master Seal) |
-| **`B`** | `(1, 4)–(1, 8)` (1×5) | West Rift Escape Zone (evacuee & player escape exit) |
+| **`B`** | `(1, 4)–(1, 8)` (1×5) | West Rift Escape Zone (evacuees / Rescue drop-off exit; Amelia stepping in clears chapter) |
 
 ### Player Starting / Deployment Positions (Blue P#)
 
-| # | Character | Coords |
+> Prep-screen chapters assign living deployed allies sequentially to these coordinates (Slot 1 is always Amelia; remaining slots are arranged freely on the Prep screen).
+
+| # | Deployment Slot | Coords |
 | --- | --- | --- |
-| **`P1`** | Amelia | `(12, 6)` |
-| **`P2`** | Cormag | `(11, 6)` |
-| **`P3`** | Natasha | `(12, 7)` |
-| **`P4`** | Knoll | `(11, 7)` |
-| **`P5`** | Duessel | `(13, 6)` |
-| **`P6`** | Tana | `(13, 7)` |
-| **`P7`** | L'Arachel | `(12, 5)` |
-| **`P8`** | Dozla | `(11, 5)` |
-| **`P9`** | Saleh | `(10, 6)` |
-| **`P10`** | Gerik | `(10, 5)` |
-| **`P11`** | Elna | `(10, 7)` |
+| **`P1`** | Slot 1 (Amelia / Party Leader) | `(12, 6)` |
+| **`P2`** | Deployment Slot 2 (Prep Screen) | `(11, 6)` |
+| **`P3`** | Deployment Slot 3 (Prep Screen) | `(12, 7)` |
+| **`P4`** | Deployment Slot 4 (Prep Screen) | `(11, 7)` |
+| **`P5`** | Deployment Slot 5 (Prep Screen) | `(13, 6)` |
+| **`P6`** | Deployment Slot 6 (Prep Screen) | `(13, 7)` |
+| **`P7`** | Deployment Slot 7 (Prep Screen) | `(12, 5)` |
+| **`P8`** | Deployment Slot 8 (Prep Screen) | `(11, 5)` |
+| **`P9`** | Deployment Slot 9 (Prep Screen) | `(10, 6)` |
+| **`P10`** | Deployment Slot 10 (Prep Screen) | `(10, 5)` |
+| **`P11`** | Deployment Slot 11 (Prep Screen) | `(10, 7)` |
 
 ## Tactical Terrain Map (Decoded from Live Game Map)
 

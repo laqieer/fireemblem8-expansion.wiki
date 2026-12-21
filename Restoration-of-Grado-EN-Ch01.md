@@ -24,14 +24,16 @@
 
 ### Player Starting / Deployment Positions (Blue P#)
 
-| # | Character | Coords |
+> Prep-screen chapters assign living deployed allies sequentially to these coordinates (Slot 1 is always Amelia; remaining slots are arranged freely on the Prep screen).
+
+| # | Deployment Slot | Coords |
 | --- | --- | --- |
-| **`P1`** | Amelia | `(2, 2)` |
-| **`P2`** | Duessel | `(2, 3)` |
-| **`P3`** | Natasha | `(2, 4)` |
-| **`P4`** | Reva | `(1, 2)` |
-| **`P5`** | Odo | `(1, 3)` |
-| **`P6`** | Perrin | `(1, 4)` |
+| **`P1`** | Slot 1 (Amelia / Party Leader) | `(2, 2)` |
+| **`P2`** | Deployment Slot 2 (Prep Screen) | `(2, 3)` |
+| **`P3`** | Deployment Slot 3 (Prep Screen) | `(2, 4)` |
+| **`P4`** | Deployment Slot 4 (Prep Screen) | `(1, 2)` |
+| **`P5`** | Deployment Slot 5 (Prep Screen) | `(1, 3)` |
+| **`P6`** | Deployment Slot 6 (Prep Screen) | `(1, 4)` |
 
 ## Tactical Terrain Map (Decoded from Live Game Map)
 

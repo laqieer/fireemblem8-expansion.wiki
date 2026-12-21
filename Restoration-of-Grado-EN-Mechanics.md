@@ -38,7 +38,7 @@
 ## 3. Restoration of Grado Custom Rules
 
 1. **Amelia's Lord Authority**:
-   - **Convoy (Supply)**: Amelia and any unit adjacent to Amelia can access the Supply convoy on any map.
+   - **Convoy (Supply)**: Unlocks from **Ch.2 onward** (including Ch.5; unavailable in Prologue & Ch.1); Amelia and any unit adjacent to her can access the Supply convoy.
    - **Seize**: Amelia can seize every chapter throne/gate; in **Ch.2**, active **Duessel** can also seize the Assembly Hall dais.
    - **Game Over Conditions**: Amelia's defeat always triggers Game Over. Chapter-specific loss conditions also apply in **Ch.11** (all grain wagons destroyed before delivery) and **Ch.15** (Rausten Envoy defeated).
 2. **Core-4 Retirement vs. Permadeath**:

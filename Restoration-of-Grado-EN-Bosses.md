@@ -8,9 +8,6 @@ Stats shown are **Normal Mode** baselines. Easy applies `-2` to `-3` level/stat 
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [CH00](Restoration-of-Grado-EN-Ch00) | **Captain** | Fighter | 6 | 26 | 8 | 8 | 7 | 2 | 6 | 1 | Iron Axe, Hand Axe, Vulnerary *(Drop)* | A masked officer of the old guard who refuses to lower the imperial flag. |
 | [CH01](Restoration-of-Grado-EN-Ch01) | **Garr** | Brigand | 7 | 32 | 11 | 6 | 6 | 2 | 5 | 0 | Steel Axe, Hand Axe, Vulnerary *(Drop)* | A ruthless bandit chief preying on Grado's shattered inland farms. |
-| [CH02](Restoration-of-Grado-EN-Ch02) | **Roderich** | General | 13 | 52 | 21 | 14 | 11 | 9 | 20 | 12 | Silver Lance | Leader of the Oathsworn who calls himself Corundum, the seventh general. |
-| [CH17](Restoration-of-Grado-EN-Ch17) | **Roderich** | General | 12 | 52 | 21 | 14 | 11 | 9 | 20 | 12 | Spear | Leader of the Oathsworn who calls himself Corundum, the seventh general. |
-| [CH18](Restoration-of-Grado-EN-Ch18) | **Roderich** | General | 15 | 52 | 21 | 14 | 11 | 9 | 20 | 12 | Silver Lance, Tomahawk *(Drop)* | Leader of the Oathsworn who calls himself Corundum, the seventh general. |
 | [CH02](Restoration-of-Grado-EN-Ch02) | **Drus** | Knight | 8 | 34 | 12 | 8 | 5 | 3 | 14 | 3 | Vulnerary, Steel Lance *(Drop)* | An Oathsworn knight holding the dais in the name of Roderich's order. |
 | [CH03](Restoration-of-Grado-EN-Ch03) | **Kahn** *(Persuadable)* | Wyvern Rider | 6 | 28 | 11 | 8 | 8 | 3 | 10 | 2 | Iron Lance, Vulnerary *(Drop)* | A seasoned wyvern-corps veteran torn between old oaths and Cormag's call. |
 | [CH03](Restoration-of-Grado-EN-Ch03) | **Baldric** | Wyvern Rider | 8 | 35 | 14 | 10 | 9 | 4 | 13 | 3 | Steel Lance | A proud wyvern commander clinging fiercely to Grado's old imperial glory. |
@@ -35,6 +32,8 @@ Stats shown are **Normal Mode** baselines. Easy applies `-2` to `-3` level/stat 
 | [CH17](Restoration-of-Grado-EN-Ch17) | **Caellach** | Hero | 13 | 47 | 19 | 14 | 13 | 14 | 15 | 13 | Silver Axe | A distorted phantom of the Tiger Eye, one of Grado's fallen generals. |
 | [CH17](Restoration-of-Grado-EN-Ch17) | **Riev** | Bishop | 13 | 49 | 14 | 21 | 19 | 9 | 16 | 18 | Aura | A distorted phantom of the Blood Beryl, one of Grado's fallen generals. |
 | [CH17](Restoration-of-Grado-EN-Ch17) | **Glen** | Wyvern Lord | 14 | 46 | 20 | 17 | 13 | 7 | 18 | 5 | Silver Lance | A distorted phantom of the Sunstone, Cormag's fallen elder brother. |
+| [CH17](Restoration-of-Grado-EN-Ch17) | **Roderich** | General | 12 | 52 | 21 | 14 | 11 | 9 | 20 | 12 | Spear | Leader of the Oathsworn who calls himself Corundum, the seventh general. |
+| [CH18](Restoration-of-Grado-EN-Ch18) | **Roderich** | General | 15 | 52 | 21 | 14 | 11 | 9 | 20 | 12 | Silver Lance, Tomahawk *(Drop)* | Leader of the Oathsworn who calls himself Corundum, the seventh general. |
 | [CH18](Restoration-of-Grado-EN-Ch18) | **Lund** | Sage | 10 | 38 | 16 | 14 | 12 | 7 | 9 | 16 | Elfire | A Grado count backing restorationists with forged decrees and gold. |
 | [CHFINAL](Restoration-of-Grado-EN-ChFinal) | **Dream** | Necromancer | 20 | 72 | 24 | 20 | 18 | 0 | 22 | 22 | Naglfar, Nosferatu *(Drop)* | An echo of Grado's grief and pride. Not a living soul. |
 

@@ -24,15 +24,17 @@
 
 ### Player Starting / Deployment Positions (Blue P#)
 
-| # | Character | Coords |
+> Prep-screen chapters assign living deployed allies sequentially to these coordinates (Slot 1 is always Amelia; remaining slots are arranged freely on the Prep screen).
+
+| # | Deployment Slot | Coords |
 | --- | --- | --- |
-| **`P1`** | Amelia | `(5, 10)` |
-| **`P2`** | Duessel | `(4, 10)` |
-| **`P3`** | Natasha | `(6, 10)` |
-| **`P4`** | Reva | `(7, 10)` |
-| **`P5`** | Odo | `(3, 10)` |
-| **`P6`** | Perrin | `(8, 10)` |
-| **`P7`** | Knoll | `(9, 10)` |
+| **`P1`** | Slot 1 (Amelia / Party Leader) | `(5, 10)` |
+| **`P2`** | Deployment Slot 2 (Prep Screen) | `(4, 10)` |
+| **`P3`** | Deployment Slot 3 (Prep Screen) | `(6, 10)` |
+| **`P4`** | Deployment Slot 4 (Prep Screen) | `(7, 10)` |
+| **`P5`** | Deployment Slot 5 (Prep Screen) | `(3, 10)` |
+| **`P6`** | Deployment Slot 6 (Prep Screen) | `(8, 10)` |
+| **`P7`** | Deployment Slot 7 (Prep Screen) | `(9, 10)` |
 
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
@@ -131,24 +133,21 @@ At the ruined Imperial Assembly Hall, Regent Roderich asserts authority and with
 
 | # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
-| **`E1`** | **[Boss] Roderich** | General | 13 | `(13, 2)` | Silver Lance | — | Guard / Range |
-| **`E2`** | Soldier | Knight | 6 | `(12, 2)` | Iron Lance | — | Guard / Range |
-| **`E3`** | Soldier | Myrmidon | 6 | `(14, 2)` | Iron Sword | — | Guard / Range |
-| **`E4`** | Soldier | Soldier | 5 | `(9, 4)` | Iron Lance | — | Guard / Range |
-| **`E5`** | Soldier | Cavalier | 5 | `(9, 2)` | Iron Lance | — | Guard / Range |
-| **`E6`** | Soldier | Fighter | 6 | `(10, 3)` | Hand Axe | — | Aggressive |
-| **`E7`** | Soldier | Archer | 5 | `(5, 6)` | Iron Bow | — | Guard / Range |
-| **`E8`** | Thief | Thief | 4 | `(10, 6)` | Iron Sword, Chest Key | Yes | Aggressive |
-| **`E9`** | **[Boss] Drus** | Knight | 8 | `(14, 1)` | Vulnerary, Steel Lance | Yes | Guard / Range |
+| **`E1`** | Soldier | Soldier | 5 | `(9, 4)` | Iron Lance | — | Guard / Range |
+| **`E2`** | Soldier | Cavalier | 5 | `(9, 2)` | Iron Lance | — | Guard / Range |
+| **`E3`** | Soldier | Fighter | 6 | `(10, 3)` | Hand Axe | — | Aggressive |
+| **`E4`** | Soldier | Archer | 5 | `(5, 6)` | Iron Bow | — | Guard / Range |
+| **`E5`** | Thief | Thief | 4 | `(10, 6)` | Iron Sword, Chest Key | Yes | Aggressive |
+| **`E6`** | **[Boss] Drus** | Knight | 8 | `(14, 1)` | Vulnerary, Steel Lance | Yes | Guard / Range |
 
 ### Easy Mode Roster Differences
 
-- Easy Mode roster: **5** units vs Normal/Hard baseline **9** units (`Easy -2 Lv`).
+- Easy Mode roster: **5** units vs Normal/Hard baseline **6** units (`Easy -2 Lv`).
 
 ## Reinforcements & Turn Triggers
 
 - **Turn 3 Enemy Phase**: Wave 1 (single-unit wave on `CENTRAL` or Easy; fuller waves on Normal/Hard).
-- **Turns 4–5**: Wave 2 reinforcements (unless `CENTRAL`) and Armory unlock notices.
+- **Turns 4–5 Player Phase**: Wave 2 reinforcements spawn only on `LOCAL` (Easy: Turn 4 only; never on `COUNCIL`), alongside Armory unlock notices (`COUNCIL` Turn 4, `LOCAL` Turn 5).
 
 ### Detailed Reinforcement & Conditional Wave Unit Data
 
@@ -179,18 +178,18 @@ At the ruined Imperial Assembly Hall, Regent Roderich asserts authority and with
 | **`R2`** | Brigand | Brigand | 4 | `(13, 11)` | Iron Axe | — | Aggressive |
 | **`R3`** | Brigand | Brigand | 4 | `(12, 11)` | Hand Axe | — | Aggressive |
 
-#### Turns 4 / 5 — Wave 2 (Normal, `COUNCIL`/`LOCAL`)
+#### Turns 4 / 5 Player Phase — Wave 2 (Normal, `LOCAL` only)
 
-*Normal mode when not `CENTRAL` (Easy: T4 only)*
+*Spawns only when `STATE-LEGITIMACY = LOCAL` (Easy: T4 only; never on `COUNCIL`)*
 
 | # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
 | **`R4`** | Brigand | Brigand | 4 | `(0, 10)` | Iron Axe | — | Aggressive |
 | **`R5`** | Brigand | Brigand | 4 | `(0, 11)` | Iron Axe | — | Aggressive |
 
-#### Turns 4 / 5 — Wave 2 (Hard, `COUNCIL`/`LOCAL`)
+#### Turns 4 / 5 Player Phase — Wave 2 (Hard, `LOCAL` only)
 
-*Hard mode when not `CENTRAL`*
+*Hard mode only when `STATE-LEGITIMACY = LOCAL` (never on `COUNCIL`)*
 
 | # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
