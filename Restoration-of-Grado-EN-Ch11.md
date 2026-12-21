@@ -47,7 +47,7 @@ A brutal winter famine strikes Grado as Krahl returns to ambush the relief grain
 ## Walkthrough & Tactical Strategy
 
 1. **Special Loss Condition**: If **all Green grain wagons** are destroyed before reaching the eastern delivery zone, you lose immediately! Clear the road ahead or **Rescue-carry** a wagon straight into the delivery zone.
-2. If you signed Full or Limited Accord with Renais in Ch.6, you receive **+1,000G** subsidy here.
+2. If you signed **Full Accord** with Renais in Ch.6, you receive a **+1,000G** post-prep famine relief subsidy here.
 3. Send fliers to visit both relief houses: Peninsula `(2, 1)` and South `(17, 11)` to record regional relief flags.
 4. Defeat **Krahl** permanently, confirm grain delivery in the east zone, and **Seize `(18, 6)`** with Amelia for **+2,000G**.
 5. **Clear Choice (`CHOICE-RATION`)**: Picking **Feed Frontier** or **Split Evenly** avoids the Ch.Final Wight penalty wave caused by **Feed Capital**.
@@ -58,7 +58,7 @@ A brutal winter famine strikes Grado as Krahl returns to ambush the relief grain
 
 | Coords | Type | Contents / Reward | Trigger / Unlock Condition |
 | --- | --- | --- | --- |
-| `Opening` | Renais Subsidy | +1,000G (if Renais Full/Limited pact active) | Ch.6 Full or Limited Accord |
+| `Opening` | Renais Subsidy | +1,000G (Ch.6 Full Accord only) | Ch.6 Full Accord (`STATE-RENAIS = FULL`) |
 | `(2, 1) / (17, 11)` | Relief Houses (×2) | Records Peninsula & South famine-relief flags | Visit both houses |
 | `(18, 6)` | Clear Reward | +2,000G | Deliver grain & seize with Amelia |
 

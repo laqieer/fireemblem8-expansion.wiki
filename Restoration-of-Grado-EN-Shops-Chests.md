@@ -134,7 +134,7 @@
 | [CH10](Restoration-of-Grado-EN-Ch10) | `(2, 1)` | Chest | Guiding Ring | Open chest |
 | [CH10](Restoration-of-Grado-EN-Ch10) | `(14, 1)` | Chest | +1,500G | Open chest |
 | [CH10](Restoration-of-Grado-EN-Ch10) | `Clear` | Clear Reward | +500G | Survive 10 turns or rout |
-| [CH11](Restoration-of-Grado-EN-Ch11) | `Opening` | Renais Subsidy | +1,000G (if Renais Full/Limited pact active) | Ch.6 Full or Limited Accord |
+| [CH11](Restoration-of-Grado-EN-Ch11) | `Opening` | Renais Subsidy | +1,000G (Ch.6 Full Accord only) | Ch.6 Full Accord (`STATE-RENAIS = FULL`) |
 | [CH11](Restoration-of-Grado-EN-Ch11) | `(2, 1) / (17, 11)` | Relief Houses (×2) | Records Peninsula & South famine-relief flags | Visit both houses |
 | [CH11](Restoration-of-Grado-EN-Ch11) | `(18, 6)` | Clear Reward | +2,000G | Deliver grain & seize with Amelia |
 | [CH12](Restoration-of-Grado-EN-Ch12) | `(2, 2)` | Chest | Elysian Whip | Open before killing boss |
@@ -151,13 +151,13 @@
 | [CH15](Restoration-of-Grado-EN-Ch15) | `(14, 2)` | Chest | Physic + 1,200G | Open chest |
 | [CH15](Restoration-of-Grado-EN-Ch15) | `(4, 2)` | Vendor | Physic, Restore, Mend, Shine, Elixir (8 items) | Closes immediately if `MED = REFUSE` |
 | [CH15](Restoration-of-Grado-EN-Ch15) | `Talk / Clear` | Aid / Clear | Full Medical +1,500G; Clear +800G | Escort Envoy and clear chapter |
-| [CH16](Restoration-of-Grado-EN-Ch16) | `(16, 10)` | Vault Chest | **Vidofnir (Sacred Twin Lance)** + 1,500G | Open chest (do not miss!) |
+| [CH16](Restoration-of-Grado-EN-Ch16) | `(16, 10)` | Vault Chest | **Bright Lance (Monster-effective)** + 1,500G | Open chest (do not miss!) |
 | [CH16](Restoration-of-Grado-EN-Ch16) | `(16, 3)` | Secret Armory | All Silver weapons, Elixir, Chest Key, Master Seal (7 items) | Accessible directly at `(16, 3)` |
 | [CH16](Restoration-of-Grado-EN-Ch16) | `Start / Clear` | Grant / Clear | Start +500G (Wyvern Shield); Clear +1,500G | Escape west or rout |
 | [CH17](Restoration-of-Grado-EN-Ch17) | `(10, 2)` | Prayer Stele (Gaiden Key) | **Unlocks Ch.18x: May Everyone Be Happy** | Visit `(10, 2)` before routing |
-| [CH17](Restoration-of-Grado-EN-Ch17) | `(3, 2)` | Chest | **Garm (Sacred Twin Axe)** + 3,000G | Open chest |
+| [CH17](Restoration-of-Grado-EN-Ch17) | `(3, 2)` | Chest | **Garm (Sacred Twin Axe)** | Open chest |
 | [CH17](Restoration-of-Grado-EN-Ch17) | `(16, 2)` | Chest | **Gleipnir (Sacred Twin Dark Tome)** | Open chest |
-| [CH17](Restoration-of-Grado-EN-Ch17) | `(16, 11)` | Chest | **Master Seal** | Open chest |
+| [CH17](Restoration-of-Grado-EN-Ch17) | `(16, 11)` | Chest | **Master Seal** + 3,000G | Open chest |
 | [CH18](Restoration-of-Grado-EN-Ch18) | `(16, 10)` | Holding Room | Free Elwin → traps Lund on Turn 5+ escape | Elwin survived Ch.14 & visit `(16, 10)` |
 | [CH18](Restoration-of-Grado-EN-Ch18) | `Talk Roderich` | Non-Lethal Capture | Captures Roderich & avoids Ch.Final Martyr wave | Amelia or Duessel talks to Roderich |
 | [CH18](Restoration-of-Grado-EN-Ch18) | `Clear` | Clear Reward | +2,000G + 4-Way National Direction Vote | Defend 10 turns or rout coup forces |

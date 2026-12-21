@@ -25,7 +25,7 @@
 | Class | Skill / Action | Trigger & Effect |
 | --- | --- | --- |
 | **Swordmaster / Berserker** | Crit Boost | Passive **+15% Critical** rate |
-| **Sniper** | Sure Shot | `Level%` activation: guaranteed hit and **×1.5** damage |
+| **Sniper** | Sure Shot | `Level%` activation: bypasses the hit roll for a guaranteed hit (normal damage; excluded on ballistae) |
 | **Wyvern Knight** | Pierce | `Level%` activation: ignores enemy Defense completely |
 | **General** | Great Shield | `Enemy Level%` activation: negates all incoming damage (0 dmg) |
 | **Assassin** | Silencer | **50%** chance on a critical hit to instantly KO non-boss foes |

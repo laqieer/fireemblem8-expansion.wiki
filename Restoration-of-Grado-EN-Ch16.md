@@ -49,7 +49,7 @@ A violent aftershock tears open the Southern Fissure, exposing a phantom city be
 
 1. **Terrain Quake Alert!** After Turn 3's warning, **Turn 4 tears two impassable cliff fissures at `(8..9, 5)` and `(8..9, 7)`** flanking the center road. Position foot and cavalry units carefully so they don't get trapped!
 2. **Must-Visit Secret Armory `(16, 3)`**: Stocks **Silver Sword/Lance/Axe/Bow, Elixir, Chest Key, and Master Seal**! Spend your gold here to finalize promotions and endgame Silver weaponry.
-3. **Sacred Twin Lance!** Open the southeast vault chest `(16, 10)` for **Vidofnir** (+5 Def, Monster-effective S-rank Lance) + **+1,500G**!
+3. **Monster-Slaying Vault!** Open the southeast vault chest `(16, 10)` for a **Bright Lance** (Rank E, 60 uses, Monster-effective) + **+1,500G**!
 4. Shield evacuating civilians, defeat **Weiss** (Fenrir/Nosferatu) for good, and either escape west `(1, 4..8)` or rout all foes (**+1,500G** clear).
 
 > 💡 Retaining research in Ch.15 adds an extra high-threat Mogall here.
@@ -59,7 +59,7 @@ A violent aftershock tears open the Southern Fissure, exposing a phantom city be
 
 | Coords | Type | Contents / Reward | Trigger / Unlock Condition |
 | --- | --- | --- | --- |
-| `(16, 10)` | Vault Chest | **Vidofnir (Sacred Twin Lance)** + 1,500G | Open chest (do not miss!) |
+| `(16, 10)` | Vault Chest | **Bright Lance (Monster-effective)** + 1,500G | Open chest (do not miss!) |
 | `(16, 3)` | Secret Armory | All Silver weapons, Elixir, Chest Key, Master Seal (7 items) | Accessible directly at `(16, 3)` |
 | `Start / Clear` | Grant / Clear | Start +500G (Wyvern Shield); Clear +1,500G | Escape west or rout |
 

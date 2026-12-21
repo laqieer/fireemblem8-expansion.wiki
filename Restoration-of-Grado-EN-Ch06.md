@@ -49,9 +49,9 @@ Renais dispatches envoys Franz, Vanessa, Neimi, and Colm to the border station. 
 2. Restock magic, Heal staves, and Door Keys at **Vendor `(2, 2)`** right near your start!
 3. Fly Vanessa or Cormag to North Village `(5, 2)` for **+1,000G**, and secure South Village `(13, 10)` for a **Mend** staff.
 4. Handle Turn 4 reinforcements, then trap Bow Boss **Selas** (Lv.11 Archer) at 1-range where he cannot counterattack. Seize `(17, 6)` with Amelia.
-5. **Clear Choice (`CHOICE-RENAIS`)**: **Full Accord** (+2,000G now + 1,000G in Ch.11), **Limited Pact** (+1,000G now + Ch.11 subsidy), or **Stand Alone** (0G; all 4 Renais allies stay regardless).
+5. **Clear Choice (`CHOICE-RENAIS`)**: **Full Accord** (+2,000G now + 1,000G in Ch.11), **Limited Pact** (+1,000G now, no Ch.11 subsidy), or **Stand Alone** (0G; all 4 Renais allies stay regardless).
 
-> 💡 Full Accord (+2,000G) or Limited Pact (+1,000G) provides valuable mid-game liquidity for Silver weapons and promotion seals.
+> 💡 Full Accord (3,000G total including Ch.11's 1,000G subsidy) or Limited Pact (1,000G) provides valuable mid-game liquidity for Silver weapons and promotion seals.
 
 ## Recruitments & Talk Events
 
@@ -89,7 +89,7 @@ Renais dispatches envoys Franz, Vanessa, Neimi, and Colm to the border station. 
 | Option | Effects / Notes |
 | --- | --- |
 | **Full Accord** | Immediate **+2,000G** grant plus **+1,000G** subsidy in Ch.11; shapes diplomatic epilogue overlay. |
-| **Limited Pact** | Immediate **+1,000G** grant plus Ch.11 subsidy while preserving equal-sovereignty terms. |
+| **Limited Pact** | Immediate **+1,000G** grant (no Ch.11 subsidy) while preserving equal-sovereignty terms. |
 | **Stand Alone** | 0G gold grant for strict self-reliance (the 4 Renais allies recruited at opening remain in your army). |
 
 ➡️ [Story Arc, Strategic Choices & All Endings](Restoration-of-Grado-EN-Choices-Endings)

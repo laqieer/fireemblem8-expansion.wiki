@@ -137,19 +137,19 @@
 | **Heal** | E | 1 | 2 | 0 | 100 | 0 | 30 | 600G | Restores HP to allies in adjacent spaces. |
 | **Mend** | D | 1 | 4 | 0 | 100 | 0 | 20 | 1,000G | Restores many HP to allies in adjacent spaces. |
 | **Recover** | C | 1 | 6 | 0 | 100 | 0 | 15 | 2,250G | Restores all HP to allies in adjacent spaces. |
-| **Physic** | B | 1–0 | 5 | 0 | 100 | 0 | 15 | 3,750G | Restores HP to allies at a distance. |
-| **Fortify** | A | 1–0 | 7 | 0 | 100 | 0 | 8 | 8,000G | Restores all HP to allies nearby. |
+| **Physic** | B | 1–max(5, Mag/2) | 5 | 0 | 100 | 0 | 15 | 3,750G | Restores HP to allies at a distance. |
+| **Fortify** | A | 1–max(5, Mag/2) | 7 | 0 | 100 | 0 | 8 | 8,000G | Restores all HP to allies nearby. |
 | **Restore** | C | 1 | 4 | 0 | 100 | 0 | 10 | 2,000G | Returns allies to normal condition. (Cures sleep, etc.) |
-| **Silence** | B | 1–0 | 7 | 0 | 70 | 0 | 3 | 1,200G | Halts all enemy magic for several turns. |
-| **Sleep** | B | 1–0 | 8 | 0 | 65 | 0 | 3 | 1,500G | Puts enemies to sleep for several turns. |
-| **Berserk** | B | 1–0 | 8 | 0 | 60 | 0 | 3 | 1,800G | Sends enemies into a berserker rage. |
+| **Silence** | B | 1–max(5, Mag/2) | 7 | 0 | 70 | 0 | 3 | 1,200G | Halts all enemy magic for several turns. |
+| **Sleep** | B | 1–max(5, Mag/2) | 8 | 0 | 65 | 0 | 3 | 1,500G | Puts enemies to sleep for several turns. |
+| **Berserk** | B | 1–max(5, Mag/2) | 8 | 0 | 60 | 0 | 3 | 1,800G | Sends enemies into a berserker rage. |
 | **Warp** | A | 1 | 5 | 0 | 100 | 0 | 5 | 7,500G | Moves allies in adjacent spaces instantly elsewhere. |
-| **Rescue** | B | 1–0 | 6 | 0 | 100 | 0 | 3 | 1,800G | Moves allies from distant spaces to adjacent ones. |
-| **Torch** | D | 1–0 | 5 | 0 | 100 | 0 | 10 | 1,000G | Lights an area. The light grows weaker each turn. |
+| **Rescue** | B | 1–max(5, Mag/2) | 6 | 0 | 100 | 0 | 3 | 1,800G | Moves allies from distant spaces to adjacent ones. |
+| **Torch** | D | 1–max(5, Mag/2) | 5 | 0 | 100 | 0 | 10 | 1,000G | Lights an area. The light grows weaker each turn. |
 | **Hammerne** | C | 1 | 7 | 0 | 100 | 0 | 3 | 1,800G | Restores an adjacent ally's weapons to new condition. |
 | **Unlock** | D | 1–2 | 7 | 0 | 100 | 0 | 10 | 1,500G | Unlocks doors, even from a distance. |
 | **Barrier** | C | 1 | 4 | 0 | 100 | 0 | 15 | 2,250G | Increases magic resistance of adjacent allies briefly. |
-| **Latona** | S | 15 | 5 | 0 | 100 | 0 | 3 | — | A Sacred Twin staff. The ancient Staff of Latona. |
+| **Latona** | S | All | 5 | 0 | 100 | 0 | 3 | — | A Sacred Twin staff. The ancient Staff of Latona. |
 | **Nightmare** | - | 1–3 | 8 | 0 | 70 | 0 | 1 | — | Def+5, Res+5 · Lulls all enemies within range into a deep slumber. |
 
 ## Consumables, Boosters & Promotion Items

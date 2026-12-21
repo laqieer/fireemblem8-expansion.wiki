@@ -54,7 +54,7 @@ There is **no hidden morality meter** and **no single "True Ending."** Instead, 
 | Option | Effects / Notes |
 | --- | --- |
 | **Full Accord** | Immediate **+2,000G** grant plus **+1,000G** subsidy in Ch.11; shapes diplomatic epilogue overlay. |
-| **Limited Pact** | Immediate **+1,000G** grant plus Ch.11 subsidy while preserving equal-sovereignty terms. |
+| **Limited Pact** | Immediate **+1,000G** grant (no Ch.11 subsidy) while preserving equal-sovereignty terms. |
 | **Stand Alone** | 0G gold grant for strict self-reliance (the 4 Renais allies recruited at opening remain in your army). |
 
 ### [CH08](Restoration-of-Grado-EN-Ch08) — Ch.8: Salt Road Customs Settlement (`STATE-SALTROAD`)

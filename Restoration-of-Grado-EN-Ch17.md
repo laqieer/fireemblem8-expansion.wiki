@@ -49,9 +49,9 @@ Inside the Imperial Crypt, Regent Roderich attempts to claim Grado's Sacred Twin
 
 1. **GAIDEN UNLOCK — DO NOT MISS!** Visit the **Prayer Stele at `(10, 2)`** before defeating the last phantom! This sets `GRADO_FLAG_CH18X_OPEN = 1` and unlocks **Ch.18x: May Everyone Be Happy** after Ch.18.
 2. **Claim Both Grado Sacred Twins Before Clearing**:
-  - Chest `(3, 2)`: **Garm** (+5 Spd S-rank Axe, Monster-effective) + **+3,000G**!
-  - Chest `(16, 2)`: **Gleipnir** (+5 Skl S-rank Dark Tome, Monster-effective)!
-  - Chest `(16, 11)`: **Master Seal**!
+  - Chest `(3, 2)`: **Garm** (+5 Spd S-rank Axe, Monster-effective)!
+  - Chest `(16, 2)`: **Gleipnir** (+5 Skl S-rank Dark Tome)!
+  - Chest `(16, 11)`: **Master Seal + 3,000G**!
 3. **Tackle the Five Fallen Generals One by One**:
   - **Valter** (Wyvern Knight Lv.13, Pierce): snipe with bows/magic immediately.
   - **Selena** (Mage Knight Lv.13, 17 Res): hit with physical lances/axes.
@@ -60,16 +60,16 @@ Inside the Imperial Crypt, Regent Roderich attempts to claim Grado's Sacred Twin
   - **Glen** (Wyvern Lord Lv.14, 18 Def / 5 Res): delete with magic!
 4. Roderich withdraws for Ch.18; once the stele and all 3 chests are secured, finish the final phantom to clear.
 
-> 💡 Garm (Duessel/Dozla/Halric), Gleipnir (Knoll/Ewan), and Ch.16's Vidofnir (Amelia/Cormag/Tana) are your ultimate weapons for Ch.Final!
+> 💡 Garm (Duessel/Dozla/Halric), Gleipnir (Knoll/Ewan), and Ch.16's Bright Lance (Amelia/Cormag/Tana) are your premier weapons for Ch.Final!
 
 ## Villages, Houses, Chests & Shops
 
 | Coords | Type | Contents / Reward | Trigger / Unlock Condition |
 | --- | --- | --- | --- |
 | `(10, 2)` | Prayer Stele (Gaiden Key) | **Unlocks Ch.18x: May Everyone Be Happy** | Visit `(10, 2)` before routing |
-| `(3, 2)` | Chest | **Garm (Sacred Twin Axe)** + 3,000G | Open chest |
+| `(3, 2)` | Chest | **Garm (Sacred Twin Axe)** | Open chest |
 | `(16, 2)` | Chest | **Gleipnir (Sacred Twin Dark Tome)** | Open chest |
-| `(16, 11)` | Chest | **Master Seal** | Open chest |
+| `(16, 11)` | Chest | **Master Seal** + 3,000G | Open chest |
 
 ## Enemy Roster (Normal/Hard Baseline)
 

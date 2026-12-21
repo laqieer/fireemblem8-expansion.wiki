@@ -134,7 +134,7 @@
 | [CH10](Restoration-of-Grado-JA-Ch10) | `(2, 1)` | 宝箱 | 導きの指輪 | 開錠 |
 | [CH10](Restoration-of-Grado-JA-Ch10) | `(14, 1)` | 宝箱 | +1,500G | 開錠 |
 | [CH10](Restoration-of-Grado-JA-Ch10) | `クリア時` | クリア報酬 | +500G | 10T防衛または敵全滅 |
-| [CH11](Restoration-of-Grado-JA-Ch11) | `開始時` | ルネス補助 | +1,000G（第6章で協定締結時） | 第6章で全面または限定協力 |
+| [CH11](Restoration-of-Grado-JA-Ch11) | `開始時` | ルネス補助 | +1,000G（第6章で全面協定締結時のみ） | 第6章で全面協定を選択 |
 | [CH11](Restoration-of-Grado-JA-Ch11) | `(2, 1) / (17, 11)` | 救援民家（2か所） | 半島・南部救援フラグを記録 | 両方の民家を訪問 |
 | [CH11](Restoration-of-Grado-JA-Ch11) | `(18, 6)` | クリア報酬 | +2,000G | 納入後にアメリアで制圧 |
 | [CH12](Restoration-of-Grado-JA-Ch12) | `(2, 2)` | 宝箱 | 天空のムチ | ボス撃破前に開錠 |
@@ -151,13 +151,13 @@
 | [CH15](Restoration-of-Grado-JA-Ch15) | `(14, 2)` | 宝箱 | リブロー + 1,200G | 開錠 |
 | [CH15](Restoration-of-Grado-JA-Ch15) | `(4, 2)` | 道具屋 | リブロー・レスト・シャイン・特効薬等（8種） | `MED = REFUSE` 選択で即時閉店 |
 | [CH15](Restoration-of-Grado-JA-Ch15) | `交渉／クリア` | 援助・報酬 | 全面医療 +1,500G／クリア +800G | 特使護衛＆クリア |
-| [CH16](Restoration-of-Grado-JA-Ch16) | `(16, 10)` | 宝物庫宝箱 | **ヴィドフニル（双聖器）** + 1,500G | 開錠（必見！） |
+| [CH16](Restoration-of-Grado-JA-Ch16) | `(16, 10)` | 宝物庫宝箱 | **撃魔のやり（魔物特効）** + 1,500G | 開錠（必見！） |
 | [CH16](Restoration-of-Grado-JA-Ch16) | `(16, 3)` | 秘密の武器屋 | 銀武器4種・特効薬・宝の鍵・マスタープルフ（7種） | `(16, 3)` で直接利用可能 |
 | [CH16](Restoration-of-Grado-JA-Ch16) | `開始／クリア` | 支援・報酬 | 開始+500G（盾選択時）／クリア+1,500G | 西へ脱出または敵全滅 |
 | [CH17](Restoration-of-Grado-JA-Ch17) | `(10, 2)` | 祈りの石碑（外伝条件） | **第18章外伝『皆が幸せであるように』解放** | 全滅前に `(10, 2)` を訪問 |
-| [CH17](Restoration-of-Grado-JA-Ch17) | `(3, 2)` | 宝箱 | **ガルム（双聖器）** + 3,000G | 開錠 |
+| [CH17](Restoration-of-Grado-JA-Ch17) | `(3, 2)` | 宝箱 | **ガルム（双聖器）** | 開錠 |
 | [CH17](Restoration-of-Grado-JA-Ch17) | `(16, 2)` | 宝箱 | **グレイプニル（双聖器）** | 開錠 |
-| [CH17](Restoration-of-Grado-JA-Ch17) | `(16, 11)` | 宝箱 | **マスタープルフ** | 開錠 |
+| [CH17](Restoration-of-Grado-JA-Ch17) | `(16, 11)` | 宝箱 | **マスタープルフ** + 3,000G | 開錠 |
 | [CH18](Restoration-of-Grado-JA-Ch18) | `(16, 10)` | 監禁室 | エルウィン救出 → 5T以降のルンド逃亡を封鎖 | 第14章エルウィン生還＋`(16, 10)` 訪問 |
 | [CH18](Restoration-of-Grado-JA-Ch18) | `ローデリヒ会話` | 非殺傷捕縛 | ローデリヒ捕縛＆終章殉教者増援回避 | アメリアまたはデュッセルで会話 |
 | [CH18](Restoration-of-Grado-JA-Ch18) | `クリア時` | クリア報酬 | +2,000G＋4大国家体制選択 | 10T防衛または敵全滅 |

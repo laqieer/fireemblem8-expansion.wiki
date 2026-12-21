@@ -134,7 +134,7 @@
 | [CH10](Restoration-of-Grado-ZH-Ch10) | `(2, 1)` | 宝箱 | 引导之环（Guiding Ring） | 开锁 |
 | [CH10](Restoration-of-Grado-ZH-Ch10) | `(14, 1)` | 宝箱 | +1,500G | 开锁 |
 | [CH10](Restoration-of-Grado-ZH-Ch10) | `过关` | 过关报酬 | +500G | 守满 10 回合或全灭敌军 |
-| [CH11](Restoration-of-Grado-ZH-Ch11) | `开场` | 外交补贴 | +1,000G（若第6章接受鲁内斯合作） | 第6章选择全面或有限合作 |
+| [CH11](Restoration-of-Grado-ZH-Ch11) | `开场` | 外交补贴 | +1,000G（仅第6章选择全面接纳援军） | 第6章选择全面接纳援军 |
 | [CH11](Restoration-of-Grado-ZH-Ch11) | `(2, 1) / (17, 11)` | 民家（2处） | 记录半岛与南方救灾标志 | 分别访问两处民家 |
 | [CH11](Restoration-of-Grado-ZH-Ch11) | `(18, 6)` | 制压报酬 | +2,000G | 粮车送达后阿米莉娅制压 |
 | [CH12](Restoration-of-Grado-ZH-Ch12) | `(2, 2)` | 宝箱 | 天空之鞭（Elysian Whip） | 开锁（杀 Boss 前必拿） |
@@ -151,13 +151,13 @@
 | [CH15](Restoration-of-Grado-ZH-Ch15) | `(14, 2)` | 宝箱 | 远疗杖（Physic）+ 1,200G | 开锁 |
 | [CH15](Restoration-of-Grado-ZH-Ch15) | `(4, 2)` | 道具店 | 远疗/复原/大治疗杖、圣光魔法、特效药（8种） | 若选 `MED = REFUSE` 则立即关闭 |
 | [CH15](Restoration-of-Grado-ZH-Ch15) | `谈判 / 过关` | 援助 / 报酬 | 全面医疗 +1,500G；过关 +800G | 护送特使并完成章节 |
-| [CH16](Restoration-of-Grado-ZH-Ch16) | `(16, 10)` | 宝库宝箱 | **圣枪·维德佛尔尼尔（Vidofnir）** + 1,500G | 开锁（必拿！） |
+| [CH16](Restoration-of-Grado-ZH-Ch16) | `(16, 10)` | 宝库宝箱 | **袭魔之枪（Bright Lance，魔物特效）** + 1,500G | 开锁（必拿！） |
 | [CH16](Restoration-of-Grado-ZH-Ch16) | `(16, 3)` | 秘密武器店 | 全套银武器、特效药、宝箱钥匙、大师之证（7种） | 直接进入购物（无需会员卡） |
 | [CH16](Restoration-of-Grado-ZH-Ch16) | `开场 / 过关` | 支援 / 报酬 | 开场 +500G（飞龙盾）；过关 +1,500G | 全军西撤或全灭敌军 |
 | [CH17](Restoration-of-Grado-ZH-Ch17) | `(10, 2)` | 祈愿石碑（外传关键） | **解锁第 18 章外传《希望大家都能幸福》** | 访问 `(10, 2)`（清场前必做） |
-| [CH17](Restoration-of-Grado-ZH-Ch17) | `(3, 2)` | 宝箱 | **黑斧·加姆（Garm）** + 3,000G | 开锁 |
+| [CH17](Restoration-of-Grado-ZH-Ch17) | `(3, 2)` | 宝箱 | **黑斧·加姆（Garm）** | 开锁 |
 | [CH17](Restoration-of-Grado-ZH-Ch17) | `(16, 2)` | 宝箱 | **魔典·格莱普尼尔（Gleipnir）** | 开锁 |
-| [CH17](Restoration-of-Grado-ZH-Ch17) | `(16, 11)` | 宝箱 | **大师之证（Master Seal）** | 开锁 |
+| [CH17](Restoration-of-Grado-ZH-Ch17) | `(16, 11)` | 宝箱 | **大师之证（Master Seal）** + 3,000G | 开锁 |
 | [CH18](Restoration-of-Grado-ZH-Ch18) | `(16, 10)` | 禁闭室 | 解救艾尔温 → 第 5 回合起封锁出口拦截伦德 | 第 14 章艾尔温存活且本章访问 `(16, 10)` |
 | [CH18](Restoration-of-Grado-ZH-Ch18) | `对话罗德里希` | 非致命捕缚 | 捕缚罗德里希并避免终章殉道者增援 | 阿米莉娅或杜塞尔与罗德里希对话 |
 | [CH18](Restoration-of-Grado-ZH-Ch18) | `过关` | 过关报酬 | +2,000G + 4大国家政体最终抉择 | 守满 10 回合或全灭政变军 |

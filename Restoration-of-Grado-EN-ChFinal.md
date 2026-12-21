@@ -48,16 +48,16 @@ At the heart of the sunken phantom city awaits the **Dream of Empire**—a dark 
 
 ## Walkthrough & Tactical Strategy
 
-1. **Final Prep**: Deploy your strongest 12 units equipped with all three **Sacred Twins** (**Vidofnir**, **Garm**, **Gleipnir**), **Bishops** (Slayer ×3 vs Monsters), **Tethys** (Dance), Physic/Restore staves, and Elixirs!
+1. **Final Prep**: Deploy your strongest 12 units equipped with **Garm**, **Gleipnir**, **Bright Lance**, **Bishops** (Slayer ×3 vs Monsters), **Tethys** (Dance), Physic/Restore staves, and Elixirs!
 2. **Allied Support & Consequence Waves (`FEAT-DREAM-READ`)**:
   - Unless you refused Rausten medical aid in Ch.15, an allied **Lv.10 Bishop (Physic + Restore)** deploys at `(7, 11)`.
   - Up to 4 concrete consequence foes spawn from earlier flags (`TRUTH=SEALED` → Shadowshot Gorgon; `RATION=CAPITAL` → Silver Lance Wight; `DATA=RETAIN` → Crimson Eye Mogall; `RODERICH=KILLED` → Spear Paladin). Prioritize eliminating long-range Gorgon/Mogall threats first!
-3. **Clear the Flank Guardians**: Take out the left **Draco Zombie** (defense-ignoring Wretched Air—burst it in one turn with Sacred Twins/Slayer Bishops!) and the right **Cyclops**.
+3. **Clear the Flank Guardians**: Take out the left **Draco Zombie** (defense-ignoring Wretched Air—burst it in one turn with Garm, Bright Lance, or Slayer Bishops!) and the right **Cyclops**.
 4. **Defeat Final Boss — Dream of Empire (Lv.20 Necromancer, Naglfar + Nosferatu)**:
   - Easy: `HP 66 / Mag 22 / Skl 18 / Spd 16 / Def 20 / Res 20`
   - Normal: `HP 72 / Mag 24 / Skl 20 / Spd 18 / Def 22 / Res 22`
   - Hard: `HP 78 / Mag 26 / Skl 22 / Spd 20 / Def 24 / Res 24`
-  - Set up A-Support formations, then burst the boss down in a single Player Phase using Sacred Twins + Tethys Dance + Physic healing so Nosferatu cannot drag out the fight!
+  - Set up A-Support formations, then burst the boss down in a single Player Phase using Garm/Gleipnir/Silver weapons + Tethys Dance + Physic healing so Nosferatu cannot drag out the fight!
 5. Defeating *Dream of Empire* seals the rift and launches your chosen **National Ending** (with 14 dynamic policy overlays) followed by all **Paired and Solo Character Endings**!
 
 > 💡 Position A-Support pairs adjacent to each other before attacking Dream of Empire for massive Hit, Avoid, Attack, Defense, and Crit-Avoid bonuses!
