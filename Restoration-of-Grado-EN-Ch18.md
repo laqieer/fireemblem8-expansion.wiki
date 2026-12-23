@@ -11,7 +11,7 @@
 | **Map Dimensions** | `20 × 14` (TileConfig 3) |
 | **Prep Screen** | Yes |
 | **Max Deployment** | 12 |
-| **Victory Condition** | Defend the Hall (10t) |
+| **Victory Condition** | Defend Hall |
 | **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_TRUTH_DESPAIR_AND_HOPE` / `SONG_TWISTED_SHADOWS_A` |

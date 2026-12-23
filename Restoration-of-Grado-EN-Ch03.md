@@ -11,7 +11,7 @@
 | **Map Dimensions** | `17 × 13` (TileConfig 1) |
 | **Prep Screen** | Yes |
 | **Max Deployment** | 7 |
-| **Victory Condition** | Rout / Persuade |
+| **Victory Condition** | Rout / Recruit |
 | **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
 | **Difficulty Scaling** | Easy `-2 Lv` / Normal `±0` / Hard `+2 Lv` |
 | **Player / Enemy BGM** | `SONG_FOLLOW_ME` / `SONG_SHADOW_OF_THE_ENEMY` |

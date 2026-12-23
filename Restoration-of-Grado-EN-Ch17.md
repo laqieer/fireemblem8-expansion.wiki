@@ -11,7 +11,7 @@
 | **Map Dimensions** | `20 × 14` (TileConfig 3) |
 | **Prep Screen** | Yes |
 | **Max Deployment** | 11 |
-| **Victory Condition** | Defeat all phantoms |
+| **Victory Condition** | Rout phantoms |
 | **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_LAND_OF_PROMISE` / `SONG_TWISTED_SHADOWS_A` |

@@ -11,7 +11,7 @@
 | **Map Dimensions** | `19 × 13` (TileConfig 2) |
 | **Prep Screen** | Yes |
 | **Max Deployment** | 10 |
-| **Victory Condition** | Seize the manor gate |
+| **Victory Condition** | Seize gate |
 | **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_DETERMINATION` / `SONG_FROM_THE_DARKNESS` |
@@ -48,16 +48,16 @@
  0 |==============#####|
  1 |#=============#...#|
  2 |#==tt.==.=====#C★.#|
- 3 |=========.====#...#|
- 4 |====.=========##.##|
- 5 |=PPP=====.==####%##|
- 6 |#PPPP=====.=###.=..|
- 7 |#=PPP.====.=...====|
- 8 |==.===============#|
- 9 |#######===.=====.=#|
-10 |=#V##A#==t=.===t==#|
-11 |#===============..=|
-12 |#=..==##==####=====|
+ 3 |==============#...#|
+ 4 |=============###.##|
+ 5 |=PPP=====.===###%##|
+ 6 |=PPPP========...=..|
+ 7 |==PPP==============|
+ 8 |==================#|
+ 9 |=######==..=======#|
+10 |=#V##A#==t.====t==#|
+11 |===================|
+12 |======##==####=====|
    +-------------------+
 ```
 
@@ -125,7 +125,7 @@ Returning to Amelia's home village of Silva, you discover Count Lund's lackey Vo
 | # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
 | **`E1`** | Remnant | Cavalier | 15 | `(11, 5)` | Steel Lance | — | Aggressive |
-| **`E2`** | Remnant | Swordmaster | 4 | `(13, 4)` | Killing Edge | — | Guard / Range |
+| **`E2`** | Remnant | Swordmaster | 4 | `(13, 3)` | Killing Edge | — | Guard / Range |
 | **`E3`** | **[Boss] Vosk** | Paladin | 8 | `(16, 2)` | Silver Lance, Steel Sword | Yes | Guard / Range |
 
 ## Reinforcements & Turn Triggers

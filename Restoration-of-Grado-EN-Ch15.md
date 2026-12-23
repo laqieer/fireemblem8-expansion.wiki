@@ -11,7 +11,7 @@
 | **Map Dimensions** | `18 × 12` (TileConfig 2) |
 | **Prep Screen** | Yes |
 | **Max Deployment** | 11 |
-| **Victory Condition** | Escort envoy (8 turns) |
+| **Victory Condition** | Escort envoy |
 | **Defeat Condition** | Amelia OR the Rausten Envoy is defeated. |
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_TRUTH_DESPAIR_AND_HOPE` / `SONG_FROM_THE_DARKNESS` |
@@ -52,18 +52,18 @@
               11111111
     012345678901234567
    +------------------+
- 0 |#====##==.===#####|
- 1 |===###=======#...#|
+ 0 |#=======..===#####|
+ 1 |===###==..===#...#|
  2 |#==#S#=======#C..#|
- 3 |#====.=======#...#|
- 4 |#PPP=.=======#.###|
+ 3 |#============#...#|
+ 4 |#PPP=========#.###|
  5 |=PPPPRR======#.★.#|
  6 |=PPPPR=..====#...#|
  7 |==.==========#...#|
- 8 |#===.========##.##|
- 9 |=======t===####%##|
-10 |==.=====.==###.=..|
-11 |#===.======...====|
+ 8 |#===.========#...#|
+ 9 |=======t====###.##|
+10 |==.=========###%##|
+11 |#===========...=..|
    +------------------+
 ```
 

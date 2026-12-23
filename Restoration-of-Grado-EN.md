@@ -33,10 +33,10 @@
 
 | Chapter | Title | Objective | Map | Deploy | Recruits |
 | --- | --- | --- | --- | ---: | --- |
-| **CH00** | [Prologue: Funeral of an Empire](Restoration-of-Grado-EN-Ch00) | Defeat the captain | `16×12` | 3 | Amelia, Duessel, Natasha |
+| **CH00** | [Prologue: Funeral of an Empire](Restoration-of-Grado-EN-Ch00) | Defeat boss | `16×12` | 3 | Amelia, Duessel, Natasha |
 | **CH01** | [Ch.1: A Recruit Returns](Restoration-of-Grado-EN-Ch01) | Rout all foes | `17×12` | 6 | Reva |
 | **CH02** | [Ch.2: An Empire Without an Emperor](Restoration-of-Grado-EN-Ch02) | Seize the dais | `16×12` | 7 | Knoll, Odo, Perrin |
-| **CH03** | [Ch.3: Wyverns Return](Restoration-of-Grado-EN-Ch03) | Rout / Persuade | `17×13` | 7 | Cormag |
+| **CH03** | [Ch.3: Wyverns Return](Restoration-of-Grado-EN-Ch03) | Rout / Recruit | `17×13` | 7 | Cormag |
 | **CH04** | [Ch.4: Village in Ashes](Restoration-of-Grado-EN-Ch04) | Escape west | `18×13` | 8 | Rein |
 
 ### Act II: Roads of Rebuilding (Ch.5 – Ch.8, incl. Ch.5x)
@@ -56,20 +56,20 @@
 | **CH09** | [Ch.9: The White Tents](Restoration-of-Grado-EN-Ch09) | Defend camp | `16×12` | 9 | Elna, Artur |
 | **CH10** | [Ch.10: Whose Guilt](Restoration-of-Grado-EN-Ch10) | Protect trial | `17×12` | 9 | — |
 | **CH11** | [Ch.11: Winter of Hunger](Restoration-of-Grado-EN-Ch11) | Escort grain | `20×13` | 10 | — |
-| **CH12** | [Ch.12: Prince's Shadow](Restoration-of-Grado-EN-Ch12) | Defeat shadow | `18×13` | 10 | Saleh, Ewan |
+| **CH12** | [Ch.12: Prince's Shadow](Restoration-of-Grado-EN-Ch12) | Slay shadow | `18×13` | 10 | Saleh, Ewan |
 
 ### Act IV: Fissure & New Order (Ch.13 – Final, incl. Ch.18x)
 
 | Chapter | Title | Objective | Map | Deploy | Recruits |
 | --- | --- | --- | --- | ---: | --- |
-| **CH13** | [Ch.13: Wyverns No Longer Invade](Restoration-of-Grado-EN-Ch13) | Defeat all foes | `18×13` | 10 | Tana |
-| **CH14** | [Ch.14: Amelia's Village](Restoration-of-Grado-EN-Ch14) | Seize the manor gate | `19×13` | 10 | — |
-| **CH15** | [Ch.15: Rausten's Terms](Restoration-of-Grado-EN-Ch15) | Escort envoy (8 turns) | `18×12` | 11 | L'Arachel, Dozla |
-| **CH16** | [Ch.16: The Southern Fissure](Restoration-of-Grado-EN-Ch16) | Escape the fissure | `20×14` | 11 | — |
-| **CH17** | [Ch.17: The Last of the Six](Restoration-of-Grado-EN-Ch17) | Defeat all phantoms | `20×14` | 11 | — |
-| **CH18** | [Ch.18: The Regent's End](Restoration-of-Grado-EN-Ch18) | Defend the Hall (10t) | `20×14` | 12 | — |
-| **CH18X** `Gaiden` | [Ch.18x: May Everyone Be Happy](Restoration-of-Grado-EN-Ch18x) | Gather all memories | `18×13` | 10 | — |
-| **CHFINAL** | [Final: A New Grado](Restoration-of-Grado-EN-ChFinal) | Seal the Dream | `20×15` | 12 | — |
+| **CH13** | [Ch.13: Wyverns No Longer Invade](Restoration-of-Grado-EN-Ch13) | Rout all foes | `18×13` | 10 | Tana |
+| **CH14** | [Ch.14: Amelia's Village](Restoration-of-Grado-EN-Ch14) | Seize gate | `19×13` | 10 | — |
+| **CH15** | [Ch.15: Rausten's Terms](Restoration-of-Grado-EN-Ch15) | Escort envoy | `18×12` | 11 | L'Arachel, Dozla |
+| **CH16** | [Ch.16: The Southern Fissure](Restoration-of-Grado-EN-Ch16) | Flee fissure | `20×14` | 11 | — |
+| **CH17** | [Ch.17: The Last of the Six](Restoration-of-Grado-EN-Ch17) | Rout phantoms | `20×14` | 11 | — |
+| **CH18** | [Ch.18: The Regent's End](Restoration-of-Grado-EN-Ch18) | Defend Hall | `20×14` | 12 | — |
+| **CH18X** `Gaiden` | [Ch.18x: May Everyone Be Happy](Restoration-of-Grado-EN-Ch18x) | Find memories | `18×13` | 10 | — |
+| **CHFINAL** | [Final: A New Grado](Restoration-of-Grado-EN-ChFinal) | Seal Dream | `20×15` | 12 | — |
 
 ## Detailed Game Data
 

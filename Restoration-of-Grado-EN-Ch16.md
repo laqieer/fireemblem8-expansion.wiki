@@ -11,7 +11,7 @@
 | **Map Dimensions** | `20 × 14` (TileConfig 1) |
 | **Prep Screen** | Yes |
 | **Max Deployment** | 11 |
-| **Victory Condition** | Escape the fissure |
+| **Victory Condition** | Flee fissure |
 | **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_SHADOWS_APPROACH` / `SONG_TWISTED_SHADOWS_B` |

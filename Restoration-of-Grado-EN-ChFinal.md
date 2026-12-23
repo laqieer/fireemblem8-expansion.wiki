@@ -11,7 +11,7 @@
 | **Map Dimensions** | `20 × 15` (TileConfig 8) |
 | **Prep Screen** | Yes |
 | **Max Deployment** | 12 |
-| **Victory Condition** | Seal the Dream |
+| **Victory Condition** | Seal Dream |
 | **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_THE_FINAL_BATTLE` / `SONG_TWISTED_SHADOWS_A` |

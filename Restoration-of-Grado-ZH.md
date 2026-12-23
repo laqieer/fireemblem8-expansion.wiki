@@ -35,7 +35,7 @@
 | --- | --- | --- | --- | ---: | --- |
 | **CH00** | [序章 帝国的葬礼](Restoration-of-Grado-ZH-Ch00) | 击破护旗首领 | `16×12` | 3 | 阿米莉娅, 杜塞尔, 娜塔莎 |
 | **CH01** | [第1章 新兵归乡](Restoration-of-Grado-ZH-Ch01) | 歼灭全部敌军 | `17×12` | 6 | 蕾娃 |
-| **CH02** | [第2章 没有皇帝的帝国](Restoration-of-Grado-ZH-Ch02) | 制压议事厅裁决台 | `16×12` | 7 | 克诺鲁, 奥多, 佩兰 |
+| **CH02** | [第2章 没有皇帝的帝国](Restoration-of-Grado-ZH-Ch02) | 制压裁决台 | `16×12` | 7 | 克诺鲁, 奥多, 佩兰 |
 | **CH03** | [第3章 飞龙归来](Restoration-of-Grado-ZH-Ch03) | 歼灭或说得 | `17×13` | 7 | 科玛古 |
 | **CH04** | [第4章 灰烬中的村庄](Restoration-of-Grado-ZH-Ch04) | 全员西撤 | `18×13` | 8 | 莱因 |
 
@@ -68,7 +68,7 @@
 | **CH16** | [第16章 南方的裂痕](Restoration-of-Grado-ZH-Ch16) | 全军撤离 | `20×14` | 11 | — |
 | **CH17** | [第17章 最后的六将](Restoration-of-Grado-ZH-Ch17) | 击破五将幻影 | `20×14` | 11 | — |
 | **CH18** | [第18章 摄政的终点](Restoration-of-Grado-ZH-Ch18) | 守卫制宪会场 | `20×14` | 12 | — |
-| **CH18X** `外传` | [第18章外传 希望大家都能幸福](Restoration-of-Grado-ZH-Ch18x) | 收集记忆并汇合 | `18×13` | 10 | — |
+| **CH18X** `外传` | [第18章外传 希望大家都能幸福](Restoration-of-Grado-ZH-Ch18x) | 收集记忆汇合 | `18×13` | 10 | — |
 | **CHFINAL** | [终章 新的古拉德](Restoration-of-Grado-ZH-ChFinal) | 封闭帝国之梦 | `20×15` | 12 | — |
 
 ## 详细游戏资料
