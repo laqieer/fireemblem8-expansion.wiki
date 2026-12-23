@@ -45,23 +45,23 @@
               1111111
     01234567890123456
    +-----------------+
- 0 |MMM...........MMM|
- 1 |MM......B......MM|
- 2 |.....+.....+.....|
- 3 |........B........|
- 4 |....t.......tt...|
- 5 |......t..........|
- 6 |...t........tt...|
- 7 |.................|
- 8 |..t...B...R...t..|
- 9 |M.....t....t.....|
-10 |MM.....PPP.....MM|
-11 |MMM...PPPPP...MMM|
-12 |MMM.....PP....MMM|
+ 0 |Mt.............MM|
+ 1 |Mt......B......MM|
+ 2 |Mt...+.....+...MM|
+ 3 |Mt......B......MM|
+ 4 |Mt..t.......tt.MM|
+ 5 |Mt....t........MM|
+ 6 |Mt.t........tt.MM|
+ 7 |Mt.............MM|
+ 8 |Mt....B...R....MM|
+ 9 |Mt....t....t...MM|
+10 |Mt.....PPP.....MM|
+11 |Mt....PPPPP....MM|
+12 |Mt......PP.....MM|
    +-----------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 

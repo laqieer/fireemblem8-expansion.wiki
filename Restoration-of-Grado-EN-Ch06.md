@@ -45,22 +45,22 @@
               111111111
     0123456789012345678
    +-------------------+
- 0 |...=====.==.....==#|
- 1 |.######====.....==#|
- 2 |=#S##V#========.==#|
- 3 |=..===.====t====..=|
- 4 |==.==========.=====|
+ 0 |...=====.==...==###|
+ 1 |.######====...==#..|
+ 2 |=#S##V#=========#..|
+ 3 |=..===.====t====#..|
+ 4 |==.==========.==#..|
  5 |=RPR============###|
- 6 |=PPPP======.===B.★.|
- 7 |=RPR=.=======.===..|
- 8 |==.====.=======.===|
- 9 |#========.==###===#|
-10 |#====.=====.#V#===#|
-11 |####========.=###=#|
+ 6 |=PPPP======.===B#★.|
+ 7 |=RPR=.=======.=##..|
+ 8 |==.====.=======##%%|
+ 9 |#========.==###..==|
+10 |#====.=====.#V#====|
+11 |####========.======|
    +-------------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 
@@ -139,7 +139,7 @@ Renais dispatches envoys Franz, Vanessa, Neimi, and Colm to the border station. 
 
 | # | Character | Class | Lv | Coords | Starting / Equipped Items | Drop | AI Behavior |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
-| **`R1`** | Bandit | Cavalier | 8 | `(17, 2)` | Iron Lance | — | Aggressive |
+| **`R1`** | Bandit | Cavalier | 8 | `(15, 2)` | Iron Lance | — | Aggressive |
 
 
 ---

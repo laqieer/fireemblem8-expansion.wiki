@@ -28,15 +28,15 @@
 
 | # | Deployment Slot | Coords |
 | --- | --- | --- |
-| **`P1`** | Slot 1 (Amelia / Party Leader) | `(8, 7)` |
-| **`P2`** | Deployment Slot 2 (Prep Screen) | `(8, 5)` |
-| **`P3`** | Deployment Slot 3 (Prep Screen) | `(7, 6)` |
-| **`P4`** | Deployment Slot 4 (Prep Screen) | `(9, 6)` |
-| **`P5`** | Deployment Slot 5 (Prep Screen) | `(6, 7)` |
-| **`P6`** | Deployment Slot 6 (Prep Screen) | `(10, 7)` |
-| **`P7`** | Deployment Slot 7 (Prep Screen) | `(7, 8)` |
-| **`P8`** | Deployment Slot 8 (Prep Screen) | `(9, 8)` |
-| **`P9`** | Deployment Slot 9 (Prep Screen) | `(8, 6)` |
+| **`P1`** | Slot 1 (Amelia / Party Leader) | `(8, 5)` |
+| **`P2`** | Deployment Slot 2 (Prep Screen) | `(7, 2)` |
+| **`P3`** | Deployment Slot 3 (Prep Screen) | `(9, 2)` |
+| **`P4`** | Deployment Slot 4 (Prep Screen) | `(8, 3)` |
+| **`P5`** | Deployment Slot 5 (Prep Screen) | `(6, 2)` |
+| **`P6`** | Deployment Slot 6 (Prep Screen) | `(10, 2)` |
+| **`P7`** | Deployment Slot 7 (Prep Screen) | `(7, 3)` |
+| **`P8`** | Deployment Slot 8 (Prep Screen) | `(9, 3)` |
+| **`P9`** | Deployment Slot 9 (Prep Screen) | `(6, 3)` |
 
 ## Tactical Terrain Map (Decoded from Live Game Map)
 
@@ -46,20 +46,20 @@
    +-----------------+
  0 |#################|
  1 |#.C.#########.C.#|
- 2 |#...#...K...#...#|
- 3 |#...#R.....R#...#|
+ 2 |#...#.PPKPP.#...#|
+ 3 |#...#RPPPP.R#...#|
  4 |#...#...R...#...#|
  5 |#.......P.......#|
- 6 |#.....oPPPo.....#|
- 7 |#.....P.P.P.....#|
- 8 |#...#..P.P..#...#|
+ 6 |#.....o...o.....#|
+ 7 |#...............#|
+ 8 |#...#.......#...#|
  9 |#...#.o.B.o.#...#|
 10 |#...#.......#...#|
 11 |#################|
    +-----------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 

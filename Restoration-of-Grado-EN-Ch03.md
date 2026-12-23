@@ -57,14 +57,14 @@
  6 |..t...........t..|
  7 |.................|
  8 |....t.......t....|
- 9 |........R......^M|
+ 9 |........R........|
 10 |MMT....PPP....MMM|
 11 |.MTM...PPP...MMMM|
 12 |MTTMM.......^MMMM|
    +-----------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 

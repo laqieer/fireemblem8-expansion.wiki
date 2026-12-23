@@ -129,9 +129,11 @@
 | [CH08](Restoration-of-Grado-EN-Ch08) | `(16, 3)` | House / Stash | +1,000G | Visit `(16, 3)` |
 | [CH08](Restoration-of-Grado-EN-Ch08) | `(3, 11)` | Vendor | Steel weapons, Hand Axe, Vulnerary, Chest Key (7 items) | Open all chapter |
 | [CH08](Restoration-of-Grado-EN-Ch08) | `(13, 4)` | Seize Reward | +2,000G + **Master Seal** | Seize with Amelia |
+| [CH08](Restoration-of-Grado-EN-Ch08) | `A–E` | 5 Desert Treasures | Killing Edge, Speedwings, Elfire, Dracoshield, Physic | Thief/Rogue 100% / others Luck% |
 | [CH09](Restoration-of-Grado-EN-Ch09) | `(2, 3)` | Village | +1,000G | Visit `(2, 3)` |
 | [CH09](Restoration-of-Grado-EN-Ch09) | `(13, 3)` | Relief Station → Vendor | +500G and unlocks Vendor (Restore, Elixir, etc.) | Visit `(13, 3)` once to unlock shop |
 | [CH09](Restoration-of-Grado-EN-Ch09) | `(8, 2)` | Depot Area | Restore staff | Step on `(8, 2)` with a blue unit |
+| [CH09](Restoration-of-Grado-EN-Ch09) | `(13, 10)` | Arena | Wagered gold & combat EXP | Select Arena on `(13, 10)` |
 | [CH10](Restoration-of-Grado-EN-Ch10) | `(2, 1)` | Chest | Guiding Ring | Open chest |
 | [CH10](Restoration-of-Grado-EN-Ch10) | `(14, 1)` | Chest | +1,500G | Open chest |
 | [CH10](Restoration-of-Grado-EN-Ch10) | `Clear` | Clear Reward | +500G | Survive 10 turns or rout |

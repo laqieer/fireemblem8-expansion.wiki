@@ -50,22 +50,22 @@
               111111
     0123456789012345
    +----------------+
- 0 |#===...==...==..|
+ 0 |====...==...==..|
  1 |====...===..==..|
  2 |####.t.=====###=|
- 3 |##V#===.===B#S##|
+ 3 |##V#===.===B#S#=|
  4 |====.t========.=|
  5 |=======.==.=====|
- 6 |=.======.==##==#|
- 7 |=.==..R==R=====#|
- 8 |=====R=PP=R.==.#|
- 9 |======PPPP=====#|
-10 |===t.=PP=P..t==#|
-11 |#=====.=====.===|
+ 6 |=.======.=======|
+ 7 |=.==..R==R======|
+ 8 |=====R=PP=R=###=|
+ 9 |======PPPP==###=|
+10 |===t.=PP=P.=#@#=|
+11 |#=====.=========|
    +----------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 
@@ -76,7 +76,7 @@ Panic and plague grip the white relief tents as an agitator mob storms the camp.
 1. Objective: **Defend for 8 turns** (or **Rout** all enemies early).
 2. **Recruit Elna & Artur**: On Turn 1, Talk with any units to Green Cleric **Elna** `(5, 8)` and Monk **Artur** `(10, 8)`. Protect the two Green camp doctors to earn the highest Medical Network rating (`GRADO_FLAG_CH09_MEDNET`).
 3. **Relief Station Unlock**: Visit `(13, 3)` once to claim **+500G** and **unlock the Vendor on the exact same tile** (Heal, Mend, Restore, Vulnerary, Elixir, Door Key)!
-4. Visit northwest village `(2, 3)` for **+1,000G**, and step onto the north supply depot `(8, 2)` to reclaim a **Restore** staff.
+4. Visit northwest village `(2, 3)` for **+1,000G**, step onto the north supply depot `(8, 2)` for a **Restore** staff, and optionally challenge the playable **Arena at `(13, 10)`** in the southeast plaza for extra gold and EXP (yield with B if HP runs low!).
 5. Defeat Boss **Rioter** (Lv.12 Mercenary) and either rout the remaining enemies or hold until Turn 8.
 
 > 💡 Buy extra Mend and Restore staves at `(13, 3)`—Ch.10 features Sleep-staff threats where Restore shines!
@@ -95,6 +95,7 @@ Panic and plague grip the white relief tents as an agitator mob storms the camp.
 | `(2, 3)` | Village | +1,000G | Visit `(2, 3)` |
 | `(13, 3)` | Relief Station → Vendor | +500G and unlocks Vendor (Restore, Elixir, etc.) | Visit `(13, 3)` once to unlock shop |
 | `(8, 2)` | Depot Area | Restore staff | Step on `(8, 2)` with a blue unit |
+| `(13, 10)` | Arena | Wagered gold & combat EXP | Select Arena on `(13, 10)` |
 
 ### Vendor `(13, 3)`
 

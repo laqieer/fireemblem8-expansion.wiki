@@ -22,6 +22,16 @@
 
 > Map Markers: Blue circle `1..` = Player start/deploy (`P#`), Green circle `1..` = Allied/Neutral NPC (`N#`), Red circle `1..` = Initial Enemy (`E#`), Solid Red/Gold circle = Boss, Amber circle `R1..` = Reinforcement/Conditional spawn (`R#`), Red box `A, B..` = Area Event zone.
 
+### Area Events Index (Red Boxes A, B...)
+
+| # | Rect Coords (W×H) | Area Event Effect |
+| --- | --- | --- |
+| **`A`** | `(0, 0)–(2, 2)` (3×3) | Desert Hidden Treasure A — **Killing Edge** (Thief/Rogue 100%, other blue units Luck%; retryable until found) |
+| **`B`** | `(6, 1)–(8, 2)` (3×2) | Desert Hidden Treasure B — **Speedwings** (Thief/Rogue 100%, other blue units Luck%; retryable until found) |
+| **`C`** | `(16, 0)–(18, 2)` (3×3) | Desert Hidden Treasure C — **Elfire** (Thief/Rogue 100%, other blue units Luck%; retryable until found) |
+| **`D`** | `(0, 5)–(1, 7)` (2×3) | Desert Hidden Treasure D — **Dracoshield** (Thief/Rogue 100%, other blue units Luck%; retryable until found) |
+| **`E`** | `(16, 11)–(18, 13)` (3×3) | Desert Hidden Treasure E — **Physic** (Thief/Rogue 100%, other blue units Luck%; retryable until found) |
+
 ### Player Starting / Deployment Positions (Blue P#)
 
 > Prep-screen chapters assign living deployed allies sequentially to these coordinates (Slot 1 is always Amelia; remaining slots are arranged freely on the Prep screen).
@@ -46,12 +56,12 @@
     0123456789012345678
    +-------------------+
  0 |:::::::..:::::::::X|
- 1 |::::::::::::::..:::|
+ 1 |:t::::::::::::..:::|
  2 |:::::::t::::###.:::|
  3 |:::::::::::.###:H::|
  4 |::::::+:::..#★#::::|
  5 |:....:::......:....|
- 6 |..~~.::......:.~~..|
+ 6 |t.~~.::......:.~~..|
  7 |..~~.:.........~~+.|
  8 |.......###.....:::+|
  9 |....R..###....:::::|
@@ -62,7 +72,7 @@
    +-------------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 
@@ -73,8 +83,9 @@ A tax revolt erupts along the desert Salt Road led by warrior Krahl. Gerik's Mer
 1. **Gerik** (Lv.10 Mercenary), **Marisa** (Lv.5 Myrmidon, Sword rank boosted to C for her Killing Edge), and **Tethys** (Lv.1 Dancer) join automatically at chapter start!
 2. **Recruit Halric**: Talk to Green Fighter **Halric** `(8, 10)` with any unit, and guard the supply convoy wagon `(6, 11)` (`GRADO_FLAG_CH08_CONVOY_SAFE`).
 3. Shop at **Vendor `(3, 11)`** (Steel weapons, Hand Axe, Vulnerary, Chest Key). Visit village `(8, 10)` for **+800G** and northeast depot `(16, 3)` for **+1,000G**.
-4. Defeat **Krahl** (Lv.8 Warrior, 44 HP / 18 Str — withdraws until Ch.11) and **Seize `(13, 4)`** with Amelia for **+2,000G** and your first **Master Seal**!
-5. **Clear Choice (`CHOICE-SALTROAD`)**: Choose **Direct Rule**, **Shared Charter**, or **Local Guilds**.
+4. **5 Desert Hidden Treasures (Deploy Colm / Rein!)**: Following authentic FE8 desert rules, **Thieves/Rogues discover buried items at 100%** while other player units roll **Luck%** (missed rolls stay buried for later turns): `A (0..2, 0..2)` **Killing Edge**, `B (6..8, 1..2)` **Speedwings**, `C (16..18, 0..2)` **Elfire**, `D (0..1, 5..7)` **Dracoshield**, and `E (16..18, 11..13)` **Physic**!
+5. Defeat **Krahl** (Lv.8 Warrior, 44 HP / 18 Str — withdraws until Ch.11) and **Seize `(13, 4)`** with Amelia for **+2,000G** and your first **Master Seal**!
+6. **Clear Choice (`CHOICE-SALTROAD`)**: Choose **Direct Rule**, **Shared Charter**, or **Local Guilds**.
 
 > 💡 Fliers and mages ignore desert movement penalties—pair Tethys with Cormag/Vanessa/Knoll to outmaneuver the rebels.
 
@@ -95,6 +106,7 @@ A tax revolt erupts along the desert Salt Road led by warrior Krahl. Gerik's Mer
 | `(16, 3)` | House / Stash | +1,000G | Visit `(16, 3)` |
 | `(3, 11)` | Vendor | Steel weapons, Hand Axe, Vulnerary, Chest Key (7 items) | Open all chapter |
 | `(13, 4)` | Seize Reward | +2,000G + **Master Seal** | Seize with Amelia |
+| `A–E` | 5 Desert Treasures | Killing Edge, Speedwings, Elfire, Dracoshield, Physic | Thief/Rogue 100% / others Luck% |
 
 ### Vendor `(3, 11)`
 

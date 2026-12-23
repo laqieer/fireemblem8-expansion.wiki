@@ -52,22 +52,22 @@
               11111111
     012345678901234567
    +------------------+
- 0 |#====##==.........|
- 1 |===###====........|
- 2 |#==#S#====....C...|
- 3 |#====.============|
- 4 |#PPP=.====....####|
- 5 |=PPPPRR=======.★.#|
- 6 |=PPPPR=..=..=====#|
- 7 |==.=========##===#|
- 8 |#===.===========.#|
- 9 |=======t=======t==|
-10 |==.=====.===.===.=|
-11 |#===.=============|
+ 0 |#====##==.===#####|
+ 1 |===###=======#...#|
+ 2 |#==#S#=======#C..#|
+ 3 |#====.=======#...#|
+ 4 |#PPP=.=======#.###|
+ 5 |=PPPPRR======#.★.#|
+ 6 |=PPPPR=..====#...#|
+ 7 |==.==========#...#|
+ 8 |#===.========##.##|
+ 9 |=======t===####%##|
+10 |==.=====.==###.=..|
+11 |#===.======...====|
    +------------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 

@@ -45,14 +45,14 @@
               111111111
     0123456789012345678
    +-------------------+
- 0 |===========...=====|
- 1 |#===========..====.|
- 2 |#==tt.==.===..=C★==|
- 3 |=========.===.=.==.|
- 4 |====.========.==...|
- 5 |=PPP=====.===.=====|
- 6 |#PPPP=====.==.===..|
- 7 |#=PPP.====.==.=====|
+ 0 |==============#####|
+ 1 |#=============#...#|
+ 2 |#==tt.==.=====#C★.#|
+ 3 |=========.====#...#|
+ 4 |====.=========##.##|
+ 5 |=PPP=====.==####%##|
+ 6 |#PPPP=====.=###.=..|
+ 7 |#=PPP.====.=...====|
  8 |==.===============#|
  9 |#######===.=====.=#|
 10 |=#V##A#==t=.===t==#|
@@ -61,7 +61,7 @@
    +-------------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 

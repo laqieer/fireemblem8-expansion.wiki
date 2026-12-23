@@ -45,12 +45,12 @@
     01234567890123456
    +-----------------+
  0 |#################|
- 1 |############.C###|
+ 1 |##....######.C###|
  2 |#..V.R#.C..#..###|
  3 |#.....#....#..###|
  4 |#........o.#..###|
  5 |#PPPo.........B★.|
- 6 |#PPP............#|
+ 6 |#PPP.............|
  7 |#PPPo.#..o.#.o..#|
  8 |#.....#....#....#|
  9 |#.....#....#....#|
@@ -59,7 +59,7 @@
    +-----------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 

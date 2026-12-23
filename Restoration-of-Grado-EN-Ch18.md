@@ -56,13 +56,13 @@
  0 |####################|
  1 |####################|
  2 |#..#......K.....#..#|
- 3 |#..#....PPP..o..#..#|
+ 3 |#..#.o..PPP...o.#..#|
  4 |#......PPPPP.......#|
  5 |#....RR.PPPP.RR....#|
  6 |#..................#|
- 7 |#..................#|
- 8 |#.............###..#|
- 9 |#.............###..#|
+ 7 |#....o........o....#|
+ 8 |#..................#|
+ 9 |#..................#|
 10 |#.........B.....V..#|
 11 |#..............B...#|
 12 |#..................#|
@@ -70,7 +70,7 @@
    +--------------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 

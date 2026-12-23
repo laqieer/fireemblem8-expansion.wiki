@@ -129,9 +129,11 @@
 | [CH08](Restoration-of-Grado-JA-Ch08) | `(16, 3)` | 民家/保管庫 | +1,000G | `(16, 3)` を訪問 |
 | [CH08](Restoration-of-Grado-JA-Ch08) | `(3, 11)` | 道具屋 | 鋼武器一式・ておの・傷薬・宝の鍵（7種） | 常時利用可能 |
 | [CH08](Restoration-of-Grado-JA-Ch08) | `(13, 4)` | 制圧報酬 | +2,000G ＋ **マスタープルフ** | アメリアで制圧 |
+| [CH08](Restoration-of-Grado-JA-Ch08) | `A–E` | 砂漠の埋蔵財宝5種 | キルソード・はやての羽・エルファイアー・竜の盾・リブロー | 盗賊100%／その他は幸運% |
 | [CH09](Restoration-of-Grado-JA-Ch09) | `(2, 3)` | 村 | +1,000G | `(2, 3)` を訪問 |
 | [CH09](Restoration-of-Grado-JA-Ch09) | `(13, 3)` | 救護所→道具屋 | +500G＋道具屋開放（レスト・特効薬等） | `(13, 3)` を1回訪問すると開店 |
 | [CH09](Restoration-of-Grado-JA-Ch09) | `(8, 2)` | 補給庫 | レストの杖 | 味方が `(8, 2)` に到達 |
+| [CH09](Restoration-of-Grado-JA-Ch09) | `(13, 10)` | 闘技場 | 賞金＆戦闘経験値 | `(13, 10)` で「闘技場」を選択 |
 | [CH10](Restoration-of-Grado-JA-Ch10) | `(2, 1)` | 宝箱 | 導きの指輪 | 開錠 |
 | [CH10](Restoration-of-Grado-JA-Ch10) | `(14, 1)` | 宝箱 | +1,500G | 開錠 |
 | [CH10](Restoration-of-Grado-JA-Ch10) | `クリア時` | クリア報酬 | +500G | 10T防衛または敵全滅 |

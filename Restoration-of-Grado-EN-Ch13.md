@@ -51,8 +51,8 @@
               11111111
     012345678901234567
    +------------------+
- 0 |.###..MM^^MM....XX|
- 1 |.###............XX|
+ 0 |.###..MM^^MM...^MM|
+ 1 |.###.............M|
  2 |.#V#..........B...|
  3 |.....t......+.....|
  4 |......t...........|
@@ -61,13 +61,13 @@
  7 |........RRR...tt..|
  8 |..R.P.............|
  9 |..PPPPPt..........|
-10 |...PPPP.t.t.......|
-11 |MM..............TM|
-12 |MMM...........XXXT|
+10 |...PPPP.t.t....MMM|
+11 |MM............MMMM|
+12 |MMM..........^MMMM|
    +------------------+
 ```
 
-> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor
+> **Map Legend:** `.` Plains/Floor `=` Road/Bridge `t` Forest `^` Mountain `+` Fort `o` Pillar `~` Water `#` Wall/Roof `X` Cliff | `P` Start `B` Boss `★` Seize/Goal `R` Recruit/Key NPC `V` Village `H` House `C` Chest `A` Armory `S` Vendor `@` Arena
 
 ## Story Summary & Key Events
 

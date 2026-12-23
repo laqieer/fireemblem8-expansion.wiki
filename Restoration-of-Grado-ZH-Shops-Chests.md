@@ -129,9 +129,11 @@
 | [CH08](Restoration-of-Grado-ZH-Ch08) | `(16, 3)` | 仓库/民家 | +1,000G | 访问 `(16, 3)` |
 | [CH08](Restoration-of-Grado-ZH-Ch08) | `(3, 11)` | 商店 | 全套钢武器、手斧、伤药、宝箱钥匙（7种） | 全章开放 |
 | [CH08](Restoration-of-Grado-ZH-Ch08) | `(13, 4)` | 制压报酬 | +2,000G + **大师之证（Master Seal）** | 阿米莉娅制压税关 |
+| [CH08](Restoration-of-Grado-ZH-Ch08) | `A–E` | 沙漠埋藏财宝 | 必杀剑、疾风之羽、业火之书、龙之盾、远愈之杖 | 盗贼 100% / 其他我方幸运% |
 | [CH09](Restoration-of-Grado-ZH-Ch09) | `(2, 3)` | 村庄 | +1,000G | 访问 `(2, 3)` |
 | [CH09](Restoration-of-Grado-ZH-Ch09) | `(13, 3)` | 救护站→道具店 | +500G 并解锁道具店（含复原杖、特效药） | 先访问一次 `(13, 3)` 解锁商店 |
 | [CH09](Restoration-of-Grado-ZH-Ch09) | `(8, 2)` | 补给库区域 | 复原杖（Restore） | 任意我方单位踏入 `(8, 2)` |
+| [CH09](Restoration-of-Grado-ZH-Ch09) | `(13, 10)` | 斗技场 | 赏金与战斗经验值 | 战斗单位待机前选择「斗技场」 |
 | [CH10](Restoration-of-Grado-ZH-Ch10) | `(2, 1)` | 宝箱 | 引导之环（Guiding Ring） | 开锁 |
 | [CH10](Restoration-of-Grado-ZH-Ch10) | `(14, 1)` | 宝箱 | +1,500G | 开锁 |
 | [CH10](Restoration-of-Grado-ZH-Ch10) | `过关` | 过关报酬 | +500G | 守满 10 回合或全灭敌军 |
