@@ -35,13 +35,13 @@
 | 目标 | 权威文档 |
 | --- | --- |
 | 了解框架整体架构 | [架构概览](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/architecture.md) |
-| 编写角色、职业、道具、章节与事件数据 | [生成数据教程（英文）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/generated_data_tutorial.md) |
-| 启用或扩展入门机制与危险范围显示 | [入门特性（英文）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/starter_features.md) |
-| 编写扩展 UI 文本与多语言目录 | [本地化指南（英文）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/localization.md) |
+| 编写角色、职业、道具、章节与事件数据 | [生成数据教程](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/generated_data_tutorial.md) |
+| 启用或扩展入门机制与危险范围显示 | [入门特性](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/starter_features.md) |
+| 编写扩展 UI 文本与多语言目录 | [本地化指南](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/localization.md) |
 | 保持 README、文档与 Wiki 的英/日/中三语同步 | [多语言文档同步指南](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/multilingual_docs.md) |
-| 调试或编写确定性运行时测试场景 | [调试工具（英文）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/debugtools.md) 与 [gba-playtest（英文）](https://github.com/laqieer/fireemblem8-expansion/blob/master/tools/gba-playtest/README.md) |
-| 贡献代码或文档 | [贡献指南（英文）](https://github.com/laqieer/fireemblem8-expansion/blob/master/CONTRIBUTING.md) |
-| 执行归档用字节一致反编译匹配工作 | [归档反编译指南（英文）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/archival-decomp.md) |
+| 调试或编写确定性运行时测试场景 | [调试工具](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/debugtools.md) 与 [gba-playtest](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/gba-playtest.md) |
+| 贡献代码或文档 | [贡献指南](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/CONTRIBUTING.md) |
+| 执行归档用字节一致反编译匹配工作 | [归档反编译指南](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/archival-decomp.md) |
 
 ## 受支持路径与归档路径
 
@@ -49,6 +49,8 @@
 - **归档路径：** 通过 `make legacy` 或 `./scripts/quickstart.sh --legacy` 执行 agbcc 字节匹配构建，不属于发布框架路径。
 
 所有受维护指南与子系统参考请查阅[文档索引](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/README.md)。
+
+查看内置示例与社区作品请访问[基于 Fire Emblem 8 Expansion 构建的项目列表](Projects-Built-on-FE8-Expansion-ZH) — 欢迎将你基于本框架构建的项目加入展示！
 
 ## 法律与发布边界
 

@@ -35,13 +35,13 @@
 | 目的 | 参照ガイド |
 | --- | --- |
 | フレームワークの全体構造を理解する | [アーキテクチャ概要](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/architecture.md) |
-| キャラクター・クラス・アイテム・章・イベントを作成する | [生成データチュートリアル（英語）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/generated_data_tutorial.md) |
-| スターター機能や危険範囲表示を有効化・拡張する | [スターター機能（英語）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/starter_features.md) |
-| 拡張 UI テキストやロケールカタログを作成する | [ローカライズガイド（英語）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/localization.md) |
+| キャラクター・クラス・アイテム・章・イベントを作成する | [生成データチュートリアル](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/generated_data_tutorial.md) |
+| スターター機能や危険範囲表示を有効化・拡張する | [スターター機能](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/starter_features.md) |
+| 拡張 UI テキストやロケールカタログを作成する | [ローカライズガイド](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/localization.md) |
 | README・ドキュメント・Wiki の英・日・中同期を維持する | [多言語ドキュメント同期ガイド](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/multilingual_docs.md) |
-| デバッグや決定論的ランタイムシナリオを追加する | [デバッグツール（英語）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/debugtools.md)・[gba-playtest（英語）](https://github.com/laqieer/fireemblem8-expansion/blob/master/tools/gba-playtest/README.md) |
-| コードやドキュメントに貢献する | [コントリビューションガイド（英語）](https://github.com/laqieer/fireemblem8-expansion/blob/master/CONTRIBUTING.md) |
-| アーカイブ用途のバイト一致デコンパイル作業を行う | [アーカイブ・デコンパイルガイド（英語）](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/archival-decomp.md) |
+| デバッグや決定論的ランタイムシナリオを追加する | [デバッグツール](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/debugtools.md)・[gba-playtest](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/gba-playtest.md) |
+| コードやドキュメントに貢献する | [コントリビューションガイド](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/CONTRIBUTING.md) |
+| アーカイブ用途のバイト一致デコンパイル作業を行う | [アーカイブ・デコンパイルガイド](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/archival-decomp.md) |
 
 ## サポート経路とアーカイブ経路
 
@@ -49,6 +49,8 @@
 - **アーカイブ専用:** `make legacy` または `./scripts/quickstart.sh --legacy` による agbcc バイト一致ビルド。リリースフレームワーク経路ではありません。
 
 管理されている全ガイドとサブシステムリファレンスの一覧は[ドキュメント目次](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/README.md)を参照してください。
+
+同梱作品やコミュニティ制作プロジェクトは[Fire Emblem 8 Expansion 製プロジェクト一覧](Projects-Built-on-FE8-Expansion-JA)をご覧ください。本フレームワークで構築した作品の登録も歓迎しています！
 
 ## 法的・リリース境界
 

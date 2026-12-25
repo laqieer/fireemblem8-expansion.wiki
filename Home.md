@@ -50,6 +50,8 @@ This installs or verifies the supported modern toolchain, builds the release ROM
 
 See the [documentation index](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/README.md) for every maintained guide and subsystem reference.
 
+Explore community and example works in [Projects Built on Fire Emblem 8 Expansion](Projects-Built-on-FE8-Expansion) — built something on this framework? Feel free to add your project!
+
 ## Legal and release boundary
 
 The build requires no original ROM. A legally obtained `baserom.gba` is optional and used only for archival disassembly comparison. Do not distribute ROMs, saves, savestates, patches, generated binary outputs, or unapproved game assets.

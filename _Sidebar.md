@@ -3,6 +3,7 @@
 - [Home (English)](Home)
 - [日本語ホーム](Home-JA)
 - [简体中文首页](Home-ZH)
+- [Projects built on this framework](Projects-Built-on-FE8-Expansion) ([日本語](Projects-Built-on-FE8-Expansion-JA) · [简体中文](Projects-Built-on-FE8-Expansion-ZH))
 
 **Restoration of Grado Wiki**
 
@@ -27,9 +28,9 @@
 - [Architecture](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/architecture.md) ([日本語](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/architecture.md) · [简体中文](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/architecture.md))
 - [Support matrix](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/framework-support.md) ([日本語](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/framework-support.md) · [简体中文](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/framework-support.md))
 - [Multilingual sync](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/multilingual_docs.md) ([日本語](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/multilingual_docs.md) · [简体中文](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/multilingual_docs.md))
-- [Generated data](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/generated_data_tutorial.md)
-- [Starter features](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/starter_features.md)
-- [Localization](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/localization.md)
-- [Debug tools](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/debugtools.md)
-- [Contributing](https://github.com/laqieer/fireemblem8-expansion/blob/master/CONTRIBUTING.md)
+- [Generated data](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/generated_data_tutorial.md) ([日本語](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/generated_data_tutorial.md) · [简体中文](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/generated_data_tutorial.md))
+- [Starter features](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/starter_features.md) ([日本語](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/starter_features.md) · [简体中文](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/starter_features.md))
+- [Localization](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/localization.md) ([日本語](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/localization.md) · [简体中文](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/localization.md))
+- [Debug tools](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/debugtools.md) ([日本語](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/debugtools.md) · [简体中文](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/debugtools.md))
+- [Contributing](https://github.com/laqieer/fireemblem8-expansion/blob/master/CONTRIBUTING.md) ([日本語](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/CONTRIBUTING.md) · [简体中文](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/CONTRIBUTING.md))
 - [Governance](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/project-governance.md) ([日本語](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/project-governance.md) · [简体中文](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/project-governance.md))
