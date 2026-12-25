@@ -56,7 +56,7 @@
 | **CH09** | [Ch.9: The White Tents](Restoration-of-Grado-EN-Ch09) | Defend camp | `16×12` | 9 | Elna, Artur |
 | **CH10** | [Ch.10: Whose Guilt](Restoration-of-Grado-EN-Ch10) | Protect trial | `17×12` | 9 | — |
 | **CH11** | [Ch.11: Winter of Hunger](Restoration-of-Grado-EN-Ch11) | Escort grain | `20×13` | 10 | — |
-| **CH12** | [Ch.12: Prince's Shadow](Restoration-of-Grado-EN-Ch12) | Slay shadow | `18×13` | 10 | Saleh, Ewan |
+| **CH12** | [Ch.12: Prince's Shadow](Restoration-of-Grado-EN-Ch12) | Slay Shadow | `18×13` | 10 | Saleh, Ewan |
 
 ### Act IV: Fissure & New Order (Ch.13 – Final, incl. Ch.18x)
 

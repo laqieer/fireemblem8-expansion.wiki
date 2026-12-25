@@ -43,7 +43,7 @@ GBA 原作『ファイアーエムブレム 聖魔の光石』（FE8）をプレ
 | キャラクター | 加入章 | クラス | Lv | 置換元の原作枠 | プロフィール / 解説 |
 | --- | --- | --- | ---: | --- | --- |
 | **[オド](Restoration-of-Grado-JA-Characters-Stats)** | [CH02](Restoration-of-Grado-JA-Ch02) | アーマーナイト | 4 | `CHARACTER_GILLIAM` (ギリアム) | グラド帝都の城門を守る古参の重甲兵。誠実で、持ち場への忠義に厚い。 |
-| **[レヴァ](Restoration-of-Grado-JA-Characters-Stats)** | [CH01](Restoration-of-Grado-JA-Ch01) | アーチャー | 2 | `CHARACTER_ROSS` (ロス) | グラド内陸の町出身の若い狩人。口は悪いが実直で、村人を支える。 |
+| **[レーヴァ](Restoration-of-Grado-JA-Characters-Stats)** | [CH01](Restoration-of-Grado-JA-Ch01) | アーチャー | 2 | `CHARACTER_ROSS` (ロス) | グラド内陸の町出身の若い狩人。口は悪いが実直で、村人を支える。 |
 | **[ライン](Restoration-of-Grado-JA-Characters-Stats)** | [CH04](Restoration-of-Grado-JA-Ch04) | 盗賊 | 3 | `CHARACTER_INNES` (ヒーニアス) | グラドの裏道と鍵に精通した盗賊。口は悪いが人命救助には手を貸す。 |
 | **[エルナ](Restoration-of-Grado-JA-Characters-Stats)** | [CH09](Restoration-of-Grado-JA-Ch09) | シスター | 6 | `CHARACTER_MOULDER` (モルダ) | 白い天幕で避難民を癒やし続けるグラドの献身的な僧侶。 |
 | **[ファルク](Restoration-of-Grado-JA-Characters-Stats)** | [CH07](Restoration-of-Grado-JA-Ch07) | ドラゴンナイト | 7 | `CHARACTER_KYLE` (カイル) | クーガーの呼びかけにのみ応えるグレン旧部下の飛竜騎士。 |

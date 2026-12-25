@@ -11,7 +11,7 @@
 | **Map Dimensions** | `18 × 13` (TileConfig 3) |
 | **Prep Screen** | Yes |
 | **Max Deployment** | 10 |
-| **Victory Condition** | Slay shadow |
+| **Victory Condition** | Slay Shadow |
 | **Defeat Condition** | Amelia's defeat causes Game Over. The 4 core veterans (Duessel, Natasha, Knoll, Cormag) retreat wounded; all other allies suffer permadeath. |
 | **Difficulty Scaling** | Easy `-3 Lv` / Normal `±0` / Hard `+3 Lv` |
 | **Player / Enemy BGM** | `SONG_CONFRONT_THE_PAST` / `SONG_ENVOY_FROM_THE_DARK` |

@@ -114,36 +114,36 @@
 | [CH04](Restoration-of-Grado-ZH-Ch04) | `(0, 3..5)` | 疏散报酬 | ≥3人: 特效药 / 1～2人: 伤药 | 全员从西侧撤退区脱出 |
 | [CH05](Restoration-of-Grado-ZH-Ch05) | `(8, 2)` | 宝箱（外传关键） | 利昂的研究箱 → **解锁第5章外传** | 开锁（制压前必拿） |
 | [CH05](Restoration-of-Grado-ZH-Ch05) | `(3, 2)` | 总管室 | +1,000G（财政物流档案） | 访问 `(3, 2)` |
-| [CH05](Restoration-of-Grado-ZH-Ch05) | `(13, 1)` | 宝箱 | 业火（Elfire） | 开锁 |
+| [CH05](Restoration-of-Grado-ZH-Ch05) | `(13, 1)` | 宝箱 | 地狱业火（Elfire） | 开锁 |
 | [CH05](Restoration-of-Grado-ZH-Ch05) | `(13, 10)` | 宝箱 | +1,500G | 开锁 |
 | [CH05X](Restoration-of-Grado-ZH-Ch05x) | `(3, 2)` | 宝箱 | 未寄出的信 A（剧情标志） | 开锁 |
 | [CH05X](Restoration-of-Grado-ZH-Ch05x) | `(7, 8)` | 书架/民家 | 未寄出的信 B（剧情标志） | 访问 `(7, 8)` |
 | [CH05X](Restoration-of-Grado-ZH-Ch05x) | `(10, 9)` | 宝箱 | +1,000G | 开锁 |
 | [CH05X](Restoration-of-Grado-ZH-Ch05x) | `(11, 2)` | 终桌区域 | 能量之环（力/魔 +2）+ 利昂的愿望 | 任意我方单位踏入 `(11, 2)` |
 | [CH06](Restoration-of-Grado-ZH-Ch06) | `(5, 2)` | 北村庄 | +1,000G | 访问 `(5, 2)` |
-| [CH06](Restoration-of-Grado-ZH-Ch06) | `(13, 10)` | 南村庄 | 大治疗杖（Mend） | 访问 `(13, 10)` |
+| [CH06](Restoration-of-Grado-ZH-Ch06) | `(13, 10)` | 南村庄 | 治疗之杖（Mend） | 访问 `(13, 10)` |
 | [CH06](Restoration-of-Grado-ZH-Ch06) | `(2, 2)` | 道具店 | 魔法/杖/伤药/门钥匙（6种） | 全章开放 |
 | [CH06](Restoration-of-Grado-ZH-Ch06) | `过关抉择` | 外交援助 | 全面:+2,000G / 有限:+1,000G / 谢绝:0G | 制压 `(17, 6)` 后选择 |
 | [CH07](Restoration-of-Grado-ZH-Ch07) | `过关` | 过关报酬 | +2,000G | 击破 Boss 德尔文 |
 | [CH08](Restoration-of-Grado-ZH-Ch08) | `(8, 10)` | 村庄 | +800G | 访问 `(8, 10)` |
 | [CH08](Restoration-of-Grado-ZH-Ch08) | `(16, 3)` | 仓库/民家 | +1,000G | 访问 `(16, 3)` |
 | [CH08](Restoration-of-Grado-ZH-Ch08) | `(3, 11)` | 商店 | 全套钢武器、手斧、伤药、宝箱钥匙（7种） | 全章开放 |
-| [CH08](Restoration-of-Grado-ZH-Ch08) | `(13, 4)` | 制压报酬 | +2,000G + **大师之证（Master Seal）** | 阿米莉娅制压税关 |
-| [CH08](Restoration-of-Grado-ZH-Ch08) | `A–E` | 沙漠埋藏财宝 | 必杀剑、疾风之羽、业火之书、龙之盾、远愈之杖 | 盗贼 100% / 其他我方幸运% |
+| [CH08](Restoration-of-Grado-ZH-Ch08) | `(13, 4)` | 制压报酬 | +2,000G + **统帅之证（Master Seal）** | 阿米莉娅制压税关 |
+| [CH08](Restoration-of-Grado-ZH-Ch08) | `A–E` | 沙漠埋藏财宝 | 必杀剑、疾风之羽、地狱业火、龙之盾、治愈之杖 | 盗贼 100% / 其他我方幸运% |
 | [CH09](Restoration-of-Grado-ZH-Ch09) | `(2, 3)` | 村庄 | +1,000G | 访问 `(2, 3)` |
-| [CH09](Restoration-of-Grado-ZH-Ch09) | `(13, 3)` | 救护站→道具店 | +500G 并解锁道具店（含复原杖、特效药） | 先访问一次 `(13, 3)` 解锁商店 |
-| [CH09](Restoration-of-Grado-ZH-Ch09) | `(8, 2)` | 补给库区域 | 复原杖（Restore） | 任意我方单位踏入 `(8, 2)` |
+| [CH09](Restoration-of-Grado-ZH-Ch09) | `(13, 3)` | 救护站→道具店 | +500G 并解锁道具店（含复原之杖、特效药） | 先访问一次 `(13, 3)` 解锁商店 |
+| [CH09](Restoration-of-Grado-ZH-Ch09) | `(8, 2)` | 补给库区域 | 复原之杖（Restore） | 任意我方单位踏入 `(8, 2)` |
 | [CH09](Restoration-of-Grado-ZH-Ch09) | `(13, 10)` | 斗技场 | 赏金与战斗经验值 | 战斗单位待机前选择「斗技场」 |
-| [CH10](Restoration-of-Grado-ZH-Ch10) | `(2, 1)` | 宝箱 | 引导之环（Guiding Ring） | 开锁 |
+| [CH10](Restoration-of-Grado-ZH-Ch10) | `(2, 1)` | 宝箱 | 指引之戒（Guiding Ring） | 开锁 |
 | [CH10](Restoration-of-Grado-ZH-Ch10) | `(14, 1)` | 宝箱 | +1,500G | 开锁 |
 | [CH10](Restoration-of-Grado-ZH-Ch10) | `过关` | 过关报酬 | +500G | 守满 10 回合或全灭敌军 |
 | [CH11](Restoration-of-Grado-ZH-Ch11) | `开场` | 外交补贴 | +1,000G（仅第6章选择全面接纳援军） | 第6章选择全面接纳援军 |
 | [CH11](Restoration-of-Grado-ZH-Ch11) | `(2, 1) / (17, 11)` | 民家（2处） | 记录半岛与南方救灾标志 | 分别访问两处民家 |
 | [CH11](Restoration-of-Grado-ZH-Ch11) | `(18, 6)` | 制压报酬 | +2,000G | 粮车送达后阿米莉娅制压 |
 | [CH12](Restoration-of-Grado-ZH-Ch12) | `(2, 2)` | 宝箱 | 天空之鞭（Elysian Whip） | 开锁（杀 Boss 前必拿） |
-| [CH12](Restoration-of-Grado-ZH-Ch12) | `(15, 2)` | 宝箱 | **大师之证（Master Seal）** | 开锁 |
+| [CH12](Restoration-of-Grado-ZH-Ch12) | `(15, 2)` | 宝箱 | **统帅之证（Master Seal）** | 开锁 |
 | [CH12](Restoration-of-Grado-ZH-Ch12) | `(15, 10)` | 宝箱 | +1,500G | 开锁 |
-| [CH12](Restoration-of-Grado-ZH-Ch12) | `过关` | 过关报酬 | +1,000G | 击破王子影 |
+| [CH12](Restoration-of-Grado-ZH-Ch12) | `过关` | 过关报酬 | +1,000G | 击破王子之影 |
 | [CH13](Restoration-of-Grado-ZH-Ch13) | `(2, 2)` | 村庄 | +1,000G | 访问 `(2, 2)` |
 | [CH13](Restoration-of-Grado-ZH-Ch13) | `(12, 3)` | 裂隙封印 | 永久停止第 4 / 7 回合魔物增援 | 任意我方单位踏入 `(12, 3)` |
 | [CH13](Restoration-of-Grado-ZH-Ch13) | `过关` | 过关报酬 | +1,000G | 全灭敌军 |
@@ -151,17 +151,17 @@
 | [CH14](Restoration-of-Grado-ZH-Ch14) | `(5, 10)` | 武器店 | 钢武器、必杀枪、银剑/银枪/银斧、伤药、宝箱钥匙（10种） | 全章开放 |
 | [CH14](Restoration-of-Grado-ZH-Ch14) | `(15, 2)` | 宝箱 | 霸者之证（Ocean Seal） | 开锁 |
 | [CH14](Restoration-of-Grado-ZH-Ch14) | `(16, 2)` | 制压报酬 | +1,700G | 阿米莉娅制压庄园大门 |
-| [CH15](Restoration-of-Grado-ZH-Ch15) | `(14, 2)` | 宝箱 | 远疗杖（Physic）+ 1,200G | 开锁 |
-| [CH15](Restoration-of-Grado-ZH-Ch15) | `(4, 2)` | 道具店 | 远疗/复原/大治疗杖、圣光魔法、特效药（8种） | 若选 `MED = REFUSE` 则立即关闭 |
+| [CH15](Restoration-of-Grado-ZH-Ch15) | `(14, 2)` | 宝箱 | 治愈之杖（Physic）+ 1,200G | 开锁 |
+| [CH15](Restoration-of-Grado-ZH-Ch15) | `(4, 2)` | 道具店 | 治愈/复原/治疗之杖、圣光魔法、特效药（8种） | 若选 `MED = REFUSE` 则立即关闭 |
 | [CH15](Restoration-of-Grado-ZH-Ch15) | `谈判 / 过关` | 援助 / 报酬 | 全面医疗 +1,500G；过关 +800G | 护送特使并完成章节 |
 | [CH16](Restoration-of-Grado-ZH-Ch16) | `(16, 10)` | 宝库宝箱 | **袭魔之枪（Bright Lance，魔物特效）** + 1,500G | 开锁（必拿！） |
-| [CH16](Restoration-of-Grado-ZH-Ch16) | `(16, 3)` | 秘密武器店 | 全套银武器、特效药、宝箱钥匙、大师之证（7种） | 直接进入购物（无需会员卡） |
+| [CH16](Restoration-of-Grado-ZH-Ch16) | `(16, 3)` | 秘密武器店 | 全套银武器、特效药、宝箱钥匙、统帅之证（7种） | 直接进入购物（无需会员卡） |
 | [CH16](Restoration-of-Grado-ZH-Ch16) | `开场 / 过关` | 支援 / 报酬 | 开场 +500G（飞龙盾）；过关 +1,500G | 全军西撤或全灭敌军 |
 | [CH17](Restoration-of-Grado-ZH-Ch17) | `(10, 2)` | 祈愿石碑（外传关键） | **解锁第 18 章外传《希望大家都能幸福》** | 访问 `(10, 2)`（清场前必做） |
-| [CH17](Restoration-of-Grado-ZH-Ch17) | `(3, 2)` | 宝箱 | **黑斧·加姆（Garm）** | 开锁 |
-| [CH17](Restoration-of-Grado-ZH-Ch17) | `(16, 2)` | 宝箱 | **魔典·格莱普尼尔（Gleipnir）** | 开锁 |
-| [CH17](Restoration-of-Grado-ZH-Ch17) | `(16, 11)` | 宝箱 | **大师之证（Master Seal）** + 3,000G | 开锁 |
-| [CH18](Restoration-of-Grado-ZH-Ch18) | `(16, 10)` | 禁闭室 | 解救艾尔温 → 第 5 回合起封锁出口拦截伦德 | 第 14 章艾尔温存活且本章访问 `(16, 10)` |
+| [CH17](Restoration-of-Grado-ZH-Ch17) | `(3, 2)` | 宝箱 | **黑斧·贾尔姆（Garm）** | 开锁 |
+| [CH17](Restoration-of-Grado-ZH-Ch17) | `(16, 2)` | 宝箱 | **魔典·格雷普尼尔（Gleipnir）** | 开锁 |
+| [CH17](Restoration-of-Grado-ZH-Ch17) | `(16, 11)` | 宝箱 | **统帅之证（Master Seal）** + 3,000G | 开锁 |
+| [CH18](Restoration-of-Grado-ZH-Ch18) | `(16, 10)` | 禁闭室 | 解救埃尔文 → 第 5 回合起封锁出口拦截伦德 | 第 14 章埃尔文存活且本章访问 `(16, 10)` |
 | [CH18](Restoration-of-Grado-ZH-Ch18) | `对话罗德里希` | 非致命捕缚 | 捕缚罗德里希并避免终章殉道者增援 | 阿米莉娅或杜塞尔与罗德里希对话 |
 | [CH18](Restoration-of-Grado-ZH-Ch18) | `过关` | 过关报酬 | +2,000G + 4大国家政体最终抉择 | 守满 10 回合或全灭政变军 |
 | [CH18X](Restoration-of-Grado-ZH-Ch18x) | `(9, 10)` | 宝箱 | 特效药（Elixir）+ 1,500G | 收齐 5 段记忆前开锁 |

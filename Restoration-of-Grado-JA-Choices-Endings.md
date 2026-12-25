@@ -63,7 +63,7 @@
 | --- | --- |
 | **中央管理を行う** | 中央直轄で塩の道を統制。ハルリクの個人ED差分および第14章の敵増派に影響。 |
 | **共同規約を結ぶ** | 減税と共同規約による折衷案。安定した移行をもたらす。 |
-| **地域自治を認める** | 地域ギルド自治を容認。ライン個人ED、ライン×レヴァ（SUP-033）、ターナ×ライン（SUP-046）の差分を解放。 |
+| **地域自治を認める** | 地域ギルド自治を容認。ライン個人ED、ライン×レーヴァ（SUP-033）、ターナ×ライン（SUP-046）の差分を解放。 |
 
 ### [CH10](Restoration-of-Grado-JA-Ch10) — 第10章：戦争責任記録の公開範囲 (`STATE-TRUTH`)
 
@@ -89,12 +89,12 @@
 | **国家の常備軍** | 国家の正規常備軍として再編維持する。 |
 | **最小限に縮小** | 最小限まで縮小（クーガー離脱時は縮退）。ファルクの縮小版個人ED差分を解放。 |
 
-### [CH14](Restoration-of-Grado-JA-Ch14) — 第14章：アメリアの故郷（シルヴァ村）統治 (`STATE-VILLAGE`)
+### [CH14](Restoration-of-Grado-JA-Ch14) — 第14章：アメリアの故郷（シルバ村）統治 (`STATE-VILLAGE`)
 
 | 選択肢 | 特効・効果・解説 |
 | --- | --- |
-| **村の自治を認める** | 村の自治を承認。レヴァ個人EDおよびアメリア×レヴァ（SUP-010）ペアED差分を解放。 |
-| **直接駐屯を置く** | 正規軍の直接駐屯を選択。レヴァの駐屯版個人ED差分を解放。 |
+| **村の自治を認める** | 村の自治を承認。レーヴァ個人EDおよびアメリア×レーヴァ（SUP-010）ペアED差分を解放。 |
+| **直接駐屯を置く** | 正規軍の直接駐屯を選択。レーヴァの駐屯版個人ED差分を解放。 |
 | **調停と協約** | 村と中央による調停協約を締結。 |
 
 ### [CH15](Restoration-of-Grado-JA-Ch15) — 第15章（二重選択1）：ロストン医療協力 (`STATE-RAUSTEN-MED`)
@@ -144,11 +144,11 @@
 
 | 種別 | ID / キャラクター | 発生・解放条件 |
 | --- | --- | --- |
-| ペアED | `SUP-010-SELF` (アメリア × レヴァ) | `GRADO_FLAG_CH14_SELF` |
+| ペアED | `SUP-010-SELF` (アメリア × レーヴァ) | `GRADO_FLAG_CH14_SELF` |
 | ペアED | `SUP-016-MED-REFUSE` (ノール × ラーチェル) | `GRADO_FLAG_CH15_MED_REFUSE` |
 | ペアED | `SUP-017-WYVERN-SHIELD` (クーガー × ファルク) | `GRADO_FLAG_CH13_SHIELD` |
 | ペアED | `SUP-019-FOREIGN` (クーガー × ターナ) | `GRADO_FLAG_CH18_DIR_FOREIGN` |
-| ペアED | `SUP-033-AUTONOMY` (ライン × レヴァ) | `GRADO_FLAG_CH08_AUTONOMY` |
+| ペアED | `SUP-033-AUTONOMY` (ライン × レーヴァ) | `GRADO_FLAG_CH08_AUTONOMY` |
 | ペアED | `SUP-038-MED-FULL` (アスレイ × ラーチェル) | `GRADO_FLAG_CH15_MED_FULL` |
 | ペアED | `SUP-046-AUTONOMY` (ターナ × ライン) | `GRADO_FLAG_CH08_AUTONOMY` |
 | キャラクター | `AMELIA-CH18X` (アメリア) | `GRADO_FLAG_CH18X_OPEN` (成立) |
@@ -159,8 +159,8 @@
 | キャラクター | `NATASHA-RETIRED` (ナターシャ) | `GRADO_STATE_RETREAT_NATASHA` (成立) |
 | キャラクター | `ODO-CENTRAL` (オド) | `GRADO_FLAG_CH18_DIR_CENTRAL` |
 | キャラクター | `ODO-RECKONING` (オド) | `GRADO_FLAG_CH18_DIR_RECKONING` |
-| キャラクター | `REVA-SELF` (レヴァ) | `GRADO_FLAG_CH14_SELF` |
-| キャラクター | `REVA-GARRISON` (レヴァ) | `GRADO_FLAG_CH14_GARRISON` |
+| キャラクター | `REVA-SELF` (レーヴァ) | `GRADO_FLAG_CH14_SELF` |
+| キャラクター | `REVA-GARRISON` (レーヴァ) | `GRADO_FLAG_CH14_GARRISON` |
 | キャラクター | `REIN-AUTONOMY` (ライン) | `GRADO_FLAG_CH08_AUTONOMY` |
 | キャラクター | `ELNA-NATASHA-RETIRED` (エルナ) | `GRADO_STATE_RETREAT_NATASHA` (成立) |
 | キャラクター | `FALK-SHIELD` (ファルク) | `GRADO_FLAG_CH13_SHIELD` |

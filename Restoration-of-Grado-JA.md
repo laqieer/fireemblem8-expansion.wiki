@@ -2,7 +2,7 @@
 
 *Fire Emblem: Restoration of Grado — 攻略ガイド＆詳細データベース Wiki*
 
-🌐 [简体中文](Restoration-of-Grado-ZH) | [English](Restoration-of-Grado-EN) | **日本語** · [フレームワーク Wiki トップへ](Home)
+🌐 [简体中文](Restoration-of-Grado-ZH) | [English](Restoration-of-Grado-EN) | **日本語** · [フレームワーク Wiki トップへ](Home-JA)
 
 ## 作品概要
 
@@ -34,8 +34,8 @@
 | 章 | 章タイトル | 勝利条件 | マップ | 出撃枠 | 加入仲間 |
 | --- | --- | --- | --- | ---: | --- |
 | **CH00** | [序章 帝国の葬儀](Restoration-of-Grado-JA-Ch00) | 護旗隊長を倒せ | `16×12` | 3 | アメリア, デュッセル, ナターシャ |
-| **CH01** | [第1章 新兵の帰郷](Restoration-of-Grado-JA-Ch01) | 敵の全滅 | `17×12` | 6 | レヴァ |
-| **CH02** | [第2章 皇帝のいない帝国](Restoration-of-Grado-JA-Ch02) | 議事堂を制圧 | `16×12` | 7 | ノール, オド, ペラン |
+| **CH01** | [第1章 新兵の帰郷](Restoration-of-Grado-JA-Ch01) | 敵の全滅 | `17×12` | 6 | レーヴァ |
+| **CH02** | [第2章 皇帝のいない帝国](Restoration-of-Grado-JA-Ch02) | 裁決壇を制圧 | `16×12` | 7 | ノール, オド, ペラン |
 | **CH03** | [第3章 飛竜帰還](Restoration-of-Grado-JA-Ch03) | 全滅・説得 | `17×13` | 7 | クーガー |
 | **CH04** | [第4章 灰の中の村](Restoration-of-Grado-JA-Ch04) | 西へ撤退 | `18×13` | 8 | ライン |
 

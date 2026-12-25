@@ -100,7 +100,7 @@
 | [CH00](Restoration-of-Grado-JA-Ch00) | `(3..5, 3..4)` | イベント | 序章オーメン記録（`GRADO_FLAG_CH00_OMEN`） | 味方が祭壇エリアに進入 |
 | [CH00](Restoration-of-Grado-JA-Ch00) | `クリア時` | クリア報酬 | 特効薬（葬列無傷）または 傷薬（被害あり） | 護旗隊長を撃破 |
 | [CH01](Restoration-of-Grado-JA-Ch01) | `(5, 4)` | 村 | 1,000G | 味方で訪問 |
-| [CH01](Restoration-of-Grado-JA-Ch01) | `(11, 7)` | 村 | 500G＋**レヴァ**加入（アメリア訪問時） | アメリアで訪問推奨 |
+| [CH01](Restoration-of-Grado-JA-Ch01) | `(11, 7)` | 村 | 500G＋**レーヴァ**加入（アメリア訪問時） | アメリアで訪問推奨 |
 | [CH01](Restoration-of-Grado-JA-Ch01) | `(8, 5)` | 民家 | てやり | 味方で訪問 |
 | [CH02](Restoration-of-Grado-JA-Ch02) | `開始時` | 支給金 | +1,500G | 開始時に自動支給 |
 | [CH02](Restoration-of-Grado-JA-Ch02) | `(13, 5)` | 市民庁 | +500G | 味方で訪問 |
@@ -121,7 +121,7 @@
 | [CH05X](Restoration-of-Grado-JA-Ch05x) | `(10, 9)` | 宝箱 | +1,000G | 開錠 |
 | [CH05X](Restoration-of-Grado-JA-Ch05x) | `(11, 2)` | 書斎の机 | エナジーリング（力/魔+2）＋リオンの願い | 味方が `(11, 2)` に待機 |
 | [CH06](Restoration-of-Grado-JA-Ch06) | `(5, 2)` | 北の村 | +1,000G | `(5, 2)` を訪問 |
-| [CH06](Restoration-of-Grado-JA-Ch06) | `(13, 10)` | 南の村 | リカバー | `(13, 10)` を訪問 |
+| [CH06](Restoration-of-Grado-JA-Ch06) | `(13, 10)` | 南の村 | リライブ | `(13, 10)` を訪問 |
 | [CH06](Restoration-of-Grado-JA-Ch06) | `(2, 2)` | 道具屋 | 魔法・ライブ・傷薬・扉の鍵（6種） | 常時利用可能 |
 | [CH06](Restoration-of-Grado-JA-Ch06) | `クリア選択` | 協定資金 | 全面:+2,000G / 限定:+1,000G / 単独:0G | `(17, 6)` 制圧後に選択 |
 | [CH07](Restoration-of-Grado-JA-Ch07) | `クリア時` | クリア報酬 | +2,000G | デルビン撃破 |
