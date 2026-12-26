@@ -3,6 +3,7 @@
 - [Home (English)](Home)
 - [日本語ホーム](Home-JA)
 - [简体中文首页](Home-ZH)
+- [Use this template](https://github.com/laqieer/fireemblem8-expansion/generate)
 - [Projects built on this framework](Projects-Built-on-FE8-Expansion) ([日本語](Projects-Built-on-FE8-Expansion-JA) · [简体中文](Projects-Built-on-FE8-Expansion-ZH))
 
 **Restoration of Grado Wiki**

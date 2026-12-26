@@ -2,7 +2,7 @@
 
 🌐 **English** | [日本語](Projects-Built-on-FE8-Expansion-JA) | [简体中文](Projects-Built-on-FE8-Expansion-ZH) · [Back to Wiki Home](Home)
 
-This page collects projects built on [`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion). Whether you are building a full campaign, a mechanics showcase, or a localized ROM-hack base, we welcome you to share your project here.
+This page collects projects built on the [`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) template repository. Whether you are building a full campaign, a mechanics showcase, or a localized ROM-hack base, we welcome you to start your own project from the template and share it here.
 
 ## Featured projects
 

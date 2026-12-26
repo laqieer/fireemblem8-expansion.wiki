@@ -2,7 +2,7 @@
 
 🌐 [English](Projects-Built-on-FE8-Expansion) | [日本語](Projects-Built-on-FE8-Expansion-JA) | **简体中文** · [返回 Wiki 首页](Home-ZH)
 
-本页面汇总基于 [`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) 构建的各类项目。无论你是开发完整战役、机制演示作品还是多语言改版基础，都欢迎将你的项目收录于此。
+本页面汇总基于 [`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) 模板仓库构建的各类项目。无论你是开发完整战役、机制演示作品还是多语言改版基础，都欢迎使用本模板开启自己的项目并分享于此。
 
 ## 收录项目
 

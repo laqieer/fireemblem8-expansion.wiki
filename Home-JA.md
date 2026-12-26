@@ -2,7 +2,7 @@
 
 🌐 [English](Home) | **日本語** | [简体中文](Home-ZH)
 
-[`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) のプロジェクト Wiki へようこそ。現代的な GCC/AAPCS ツールチェインで『ファイアーエムブレム 聖魔の光石』の拡張ベースを構築するためのフレームワークです。
+[`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) のプロジェクト Wiki へようこそ。現代的な GCC/AAPCS ツールチェインで独自の『ファイアーエムブレム 聖魔の光石』拡張プロジェクトを構築するための **GitHub テンプレートリポジトリ**兼フレームワークです。
 
 > **ドキュメント方針:** コアフレームワークの権威ある技術ドキュメントはリポジトリ内のバージョン管理された Markdown ファイル（`docs/`・`docs/ja/`・`docs/zh-Hans/`）であり、CI により**英語・日本語・簡体字中国語**の同期整合性が検証されます。同梱のプレイアブル作品（**『グラド復興記』 / Restoration of Grado**）については、リポジトリのソースデータから直接生成された3言語完全攻略＆データベース Wiki も公開しています。
 
@@ -15,6 +15,19 @@
 | **简体中文 (Simplified Chinese)** | [《古拉德复兴录》攻略与资料首页](Restoration-of-Grado-ZH) | [与原版区别](Restoration-of-Grado-ZH-Differences) · [人物加入](Restoration-of-Grado-ZH-Characters-Recruitment) · [全武器道具](Restoration-of-Grado-ZH-Items) · [分支与结局](Restoration-of-Grado-ZH-Choices-Endings) |
 | **English** | [Restoration of Grado — Walkthrough & Data Home](Restoration-of-Grado-EN) | [Differences vs FE8](Restoration-of-Grado-EN-Differences) · [Recruitment](Restoration-of-Grado-EN-Characters-Recruitment) · [Weapons & Items](Restoration-of-Grado-EN-Items) · [Choices & Endings](Restoration-of-Grado-EN-Choices-Endings) |
 | **日本語 (Japanese)** | [『グラド復興記』攻略＆データベース トップ](Restoration-of-Grado-JA) | [原作との違い](Restoration-of-Grado-JA-Differences) · [仲間加入表](Restoration-of-Grado-JA-Characters-Recruitment) · [武器・アイテム](Restoration-of-Grado-JA-Items) · [分岐・ED一覧](Restoration-of-Grado-JA-Choices-Endings) |
+
+## 独自プロジェクトを始める（テンプレートリポジトリ）
+
+[`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) は、独自の『ファイアーエムブレム 聖魔の光石』改造 ROM やキャンペーンを構築するための **GitHub テンプレートリポジトリ**です。GitHub 上で **[Use this template](https://github.com/laqieer/fireemblem8-expansion/generate)**（**Create a new repository**）をクリックするか、GitHub CLI で作成・初期化します。
+
+```bash
+gh repo create my-fe8-project --template laqieer/fireemblem8-expansion --public --clone
+cd my-fe8-project
+git submodule update --init --recursive
+./scripts/quickstart.sh
+```
+
+非公開リポジトリにする場合は `--public` の代わりに `--private` を指定してください（フォークはフレームワーク本体へ貢献する場合のみ使用します）。続いて `config.mk` の `EXPANSION_ROM_TITLE`・`EXPANSION_ROM_GAME_CODE`・`EXPANSION_ROM_MAKER_CODE`・`EXPANSION_SAVE_COMPAT_EPOCH` を作品向けに更新し、`./configure` で任意機能やロケールを永続化した上で、直接編集または分離された `FE8_PROJECT` プロファイルとしてコンテンツを作成します。詳細は[クイックスタート＆テンプレートガイド](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/quickstart.md)を参照し、著作権のある ROM・セーブ・パッチを Git に含めない（`python3 scripts/artifact_guard.py --revision HEAD`）よう確認した上で、完成作品は[Fire Emblem 8 Expansion 製プロジェクト一覧](Projects-Built-on-FE8-Expansion-JA)へぜひ登録してください。
 
 ## クイックスタート（フレームワーク）
 
@@ -34,6 +47,7 @@
 
 | 目的 | 参照ガイド |
 | --- | --- |
+| この GitHub テンプレートから独自プロジェクトを始める | [クイックスタート＆テンプレートガイド](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/quickstart.md) |
 | フレームワークの全体構造を理解する | [アーキテクチャ概要](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/architecture.md) |
 | キャラクター・クラス・アイテム・章・イベントを作成する | [生成データチュートリアル](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/generated_data_tutorial.md) |
 | スターター機能や危険範囲表示を有効化・拡張する | [スターター機能](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/ja/starter_features.md) |

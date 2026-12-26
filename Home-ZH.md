@@ -2,7 +2,7 @@
 
 🌐 [English](Home) | [日本語](Home-JA) | **简体中文**
 
-欢迎访问 [`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) 项目 Wiki。这是一个基于现代 GCC/AAPCS 工具链构建《火焰之纹章：圣魔之光石》扩展作品的开发框架。
+欢迎访问 [`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) 项目 Wiki。这是一个 **GitHub 模板仓库**与现代 GCC/AAPCS 开发框架，可用于构建你自己的《火焰之纹章：圣魔之光石》扩展作品。
 
 > **文档策略：** 对于核心框架，仓库中受版本控制的 Markdown 文件（`docs/`、`docs/ja/`、`docs/zh-Hans/`）始终是权威技术文档，并由 CI 强制校验**英文、日文与简体中文**内容同步。对于内置可游玩示例战役（**《古拉德复兴录》 / Restoration of Grado**），本 Wiki 同时托管直接从仓库源码数据生成的完整三语玩家攻略与资料库。
 
@@ -15,6 +15,19 @@
 | **简体中文 (Simplified Chinese)** | [《古拉德复兴录》攻略与资料首页](Restoration-of-Grado-ZH) | [与原版区别](Restoration-of-Grado-ZH-Differences) · [人物加入](Restoration-of-Grado-ZH-Characters-Recruitment) · [全武器道具](Restoration-of-Grado-ZH-Items) · [分支与结局](Restoration-of-Grado-ZH-Choices-Endings) |
 | **English** | [Restoration of Grado — Walkthrough & Data Home](Restoration-of-Grado-EN) | [Differences vs FE8](Restoration-of-Grado-EN-Differences) · [Recruitment](Restoration-of-Grado-EN-Characters-Recruitment) · [Weapons & Items](Restoration-of-Grado-EN-Items) · [Choices & Endings](Restoration-of-Grado-EN-Choices-Endings) |
 | **日本語 (Japanese)** | [『グラド復興記』攻略＆データベース トップ](Restoration-of-Grado-JA) | [原作との違い](Restoration-of-Grado-JA-Differences) · [仲間加入表](Restoration-of-Grado-JA-Characters-Recruitment) · [武器・アイテム](Restoration-of-Grado-JA-Items) · [分岐・ED一覧](Restoration-of-Grado-JA-Choices-Endings) |
+
+## 创建你自己的项目（模板仓库）
+
+[`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) 已配置为 **GitHub 模板仓库**，方便你构建自己的《火焰之纹章：圣魔之光石》改版或原创战役。在 GitHub 页面点击 **[Use this template](https://github.com/laqieer/fireemblem8-expansion/generate)**（**Create a new repository**），或通过 GitHub CLI 创建并初始化仓库：
+
+```bash
+gh repo create my-fe8-project --template laqieer/fireemblem8-expansion --public --clone
+cd my-fe8-project
+git submodule update --init --recursive
+./scripts/quickstart.sh
+```
+
+如需私有仓库，请将 `--public` 替换为 `--private`（仅在向本框架反馈贡献时才需要 Fork）。随后在 `config.mk` 中自定义 `EXPANSION_ROM_TITLE`、`EXPANSION_ROM_GAME_CODE`、`EXPANSION_ROM_MAKER_CODE` 与 `EXPANSION_SAVE_COMPAT_EPOCH`，通过 `./configure` 持久化可选特性与多语言，并直接编辑源码或以独立的 `FE8_PROJECT` 配置组织内容。详见[快速开始与模板指南](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/quickstart.md)；注意切勿将受版权保护的 ROM、存档或补丁提交到 Git（可用 `python3 scripts/artifact_guard.py --revision HEAD` 检查），作品完成后欢迎提交至[基于 Fire Emblem 8 Expansion 构建的项目列表](Projects-Built-on-FE8-Expansion-ZH)。
 
 ## 快速开始（框架）
 
@@ -34,6 +47,7 @@
 
 | 目标 | 权威文档 |
 | --- | --- |
+| 使用本 GitHub 模板创建自己的项目 | [快速开始与模板指南](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/quickstart.md) |
 | 了解框架整体架构 | [架构概览](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/architecture.md) |
 | 编写角色、职业、道具、章节与事件数据 | [生成数据教程](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/generated_data_tutorial.md) |
 | 启用或扩展入门机制与危险范围显示 | [入门特性](https://github.com/laqieer/fireemblem8-expansion/blob/master/docs/zh-Hans/starter_features.md) |

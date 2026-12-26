@@ -2,7 +2,7 @@
 
 🌐 [English](Projects-Built-on-FE8-Expansion) | **日本語** | [简体中文](Projects-Built-on-FE8-Expansion-ZH) · [Wiki トップへ戻る](Home-JA)
 
-このページでは [`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) を基盤に構築されたプロジェクトをまとめています。完全キャンペーン、メカニクス実証作品、多言語対応ベースなど、本フレームワークで制作されたプロジェクトの登録を歓迎します。
+このページでは [`fireemblem8-expansion`](https://github.com/laqieer/fireemblem8-expansion) テンプレートリポジトリを基盤に構築されたプロジェクトをまとめています。完全キャンペーン、メカニクス実証作品、多言語対応ベースなど、テンプレートから始めたご自身の作品の登録を歓迎します。
 
 ## 登録プロジェクト
 
