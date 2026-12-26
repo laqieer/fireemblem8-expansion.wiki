@@ -2,6 +2,22 @@
 
 🌐 [简体中文](Restoration-of-Grado-ZH-Characters-Recruitment) | [English](Restoration-of-Grado-EN-Characters-Recruitment) | **日本語** · [攻略トップへ戻る](Restoration-of-Grado-JA)
 
+## グラド新キャラ8名 フル顔グラフィックアニメ（96×80・まばたき＆口パク）
+
+『グラド復興記』で新規追加されたオリジナル操作可能キャラ8名の 96×80 フル顔グラフィック（GBA実機仕様のまばたき＋3フレーム口パクアニメ）です。
+
+| **[オド](Restoration-of-Grado-JA-Characters-Stats)** | **[レーヴァ](Restoration-of-Grado-JA-Characters-Stats)** | **[ライン](Restoration-of-Grado-JA-Characters-Stats)** | **[エルナ](Restoration-of-Grado-JA-Characters-Stats)** |
+| :---: | :---: | :---: | :---: |
+| ![オド](images/portraits/odo_full.gif) | ![レーヴァ](images/portraits/reva_full.gif) | ![ライン](images/portraits/rein_full.gif) | ![エルナ](images/portraits/elna_full.gif) |
+| [CH02](Restoration-of-Grado-JA-Ch02) · アーマーナイト Lv.4 | [CH01](Restoration-of-Grado-JA-Ch01) · アーチャー Lv.2 | [CH04](Restoration-of-Grado-JA-Ch04) · 盗賊 Lv.3 | [CH09](Restoration-of-Grado-JA-Ch09) · シスター Lv.6 |
+
+| **[ファルク](Restoration-of-Grado-JA-Characters-Stats)** | **[ペラン](Restoration-of-Grado-JA-Characters-Stats)** | **[ヴェラ](Restoration-of-Grado-JA-Characters-Stats)** | **[ハルリク](Restoration-of-Grado-JA-Characters-Stats)** |
+| :---: | :---: | :---: | :---: |
+| ![ファルク](images/portraits/falk_full.gif) | ![ペラン](images/portraits/perrin_full.gif) | ![ヴェラ](images/portraits/vera_full.gif) | ![ハルリク](images/portraits/halric_full.gif) |
+| [CH07](Restoration-of-Grado-JA-Ch07) · ドラゴンナイト Lv.7 | [CH02](Restoration-of-Grado-JA-Ch02) · ソシアルナイト Lv.3 | [CH05](Restoration-of-Grado-JA-Ch05) · 魔道士 Lv.3 | [CH08](Restoration-of-Grado-JA-Ch08) · 戦士 Lv.5 |
+
+## 全26名 味方加入条件・プロフィール一覧
+
 | キャラクター | 顔グラフィック | 区分 | 加入章 | クラス | Lv | 加入条件 | 敗退扱い | プロフィール / 解説 |
 | --- | :---: | --- | --- | --- | ---: | --- | --- | --- |
 | **アメリア** | ![アメリア](images/portraits/amelia.png) | 中核5名 | [CH00](Restoration-of-Grado-JA-Ch00) | 新人兵士 | 1 | 序章開始時に自動加入（主人公・輸送隊兼任・制圧可能） | 撃破でゲームオーバー | グラド帝国の小さな村シルバ出身純粋で真っ直ぐな少女 |

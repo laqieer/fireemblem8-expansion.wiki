@@ -40,16 +40,16 @@
 
 ## 3. 全 8 名古拉德原创角色一览（取代未回归的原版角色栏位）
 
-| 角色 | 加入章节 | 职业 | Lv | 替换的原版栏位 | 角色简介 / 说明 |
-| --- | --- | --- | ---: | --- | --- |
-| **[奥多](Restoration-of-Grado-ZH-Characters-Stats)** | [CH02](Restoration-of-Grado-ZH-Ch02) | 重甲骑士 | 4 | `CHARACTER_GILLIAM` (吉利安姆) | 镇守古拉德帝都城门的重甲老兵。忠厚守职，心系旧日秩序。 |
-| **[蕾娃](Restoration-of-Grado-ZH-Characters-Stats)** | [CH01](Restoration-of-Grado-ZH-Ch01) | 弓箭手 | 2 | `CHARACTER_ROSS` (罗斯) | 古拉德内陆矿镇的年轻女猎手。言辞直率，务实重情，守护乡邻。 |
-| **[莱因](Restoration-of-Grado-ZH-Characters-Stats)** | [CH04](Restoration-of-Grado-ZH-Ch04) | 盗贼 | 3 | `CHARACTER_INNES` (希尼亚斯) | 熟悉古拉德小道与开锁的盗贼。嘴上刻薄，却愿搭手救人。 |
-| **[艾尔娜](Restoration-of-Grado-ZH-Characters-Stats)** | [CH09](Restoration-of-Grado-ZH-Ch09) | 修女 | 6 | `CHARACTER_MOULDER` (摩达) | 在白色帐篷下照料难民的古拉德随军医师。 |
-| **[法尔克](Restoration-of-Grado-ZH-Characters-Stats)** | [CH07](Restoration-of-Grado-ZH-Ch07) | 龙骑士 | 7 | `CHARACTER_KYLE` (凯尔) | 只愿追随科玛古归队的格伦旧部飞龙骑士。 |
-| **[佩兰](Restoration-of-Grado-ZH-Characters-Stats)** | [CH02](Restoration-of-Grado-ZH-Ch02) | 轻骑士 | 3 | `CHARACTER_FORDE` (弗鲁迪) | 守卫古拉德边境军镇的年轻骑兵。渴求安稳秩序，拒绝伪造与枷锁。 |
-| **[薇拉](Restoration-of-Grado-ZH-Characters-Stats)** | [CH05](Restoration-of-Grado-ZH-Ch05) | 魔法师 | 3 | `CHARACTER_SYRENE` (西蕾尼) | 在火海中抢救宫廷档案的古拉德年轻魔道士。 |
-| **[哈里克](Restoration-of-Grado-ZH-Characters-Stats)** | [CH08](Restoration-of-Grado-ZH-Ch08) | 战士 | 5 | `CHARACTER_GARCIA` (加西亚) | 为守护乡里盐路商队而举斧作战的盐工。 |
+| 角色 | 头像 | 加入章节 | 职业 | Lv | 替换的原版栏位 | 角色简介 / 说明 |
+| --- | :---: | --- | --- | ---: | --- | --- |
+| **[奥多](Restoration-of-Grado-ZH-Characters-Stats)** | ![奥多](images/portraits/odo_full.gif) | [CH02](Restoration-of-Grado-ZH-Ch02) | 重甲骑士 | 4 | `CHARACTER_GILLIAM` (吉利安姆) | 镇守古拉德帝都城门的重甲老兵。忠厚守职，心系旧日秩序。 |
+| **[蕾娃](Restoration-of-Grado-ZH-Characters-Stats)** | ![蕾娃](images/portraits/reva_full.gif) | [CH01](Restoration-of-Grado-ZH-Ch01) | 弓箭手 | 2 | `CHARACTER_ROSS` (罗斯) | 古拉德内陆矿镇的年轻女猎手。言辞直率，务实重情，守护乡邻。 |
+| **[莱因](Restoration-of-Grado-ZH-Characters-Stats)** | ![莱因](images/portraits/rein_full.gif) | [CH04](Restoration-of-Grado-ZH-Ch04) | 盗贼 | 3 | `CHARACTER_INNES` (希尼亚斯) | 熟悉古拉德小道与开锁的盗贼。嘴上刻薄，却愿搭手救人。 |
+| **[艾尔娜](Restoration-of-Grado-ZH-Characters-Stats)** | ![艾尔娜](images/portraits/elna_full.gif) | [CH09](Restoration-of-Grado-ZH-Ch09) | 修女 | 6 | `CHARACTER_MOULDER` (摩达) | 在白色帐篷下照料难民的古拉德随军医师。 |
+| **[法尔克](Restoration-of-Grado-ZH-Characters-Stats)** | ![法尔克](images/portraits/falk_full.gif) | [CH07](Restoration-of-Grado-ZH-Ch07) | 龙骑士 | 7 | `CHARACTER_KYLE` (凯尔) | 只愿追随科玛古归队的格伦旧部飞龙骑士。 |
+| **[佩兰](Restoration-of-Grado-ZH-Characters-Stats)** | ![佩兰](images/portraits/perrin_full.gif) | [CH02](Restoration-of-Grado-ZH-Ch02) | 轻骑士 | 3 | `CHARACTER_FORDE` (弗鲁迪) | 守卫古拉德边境军镇的年轻骑兵。渴求安稳秩序，拒绝伪造与枷锁。 |
+| **[薇拉](Restoration-of-Grado-ZH-Characters-Stats)** | ![薇拉](images/portraits/vera_full.gif) | [CH05](Restoration-of-Grado-ZH-Ch05) | 魔法师 | 3 | `CHARACTER_SYRENE` (西蕾尼) | 在火海中抢救宫廷档案的古拉德年轻魔道士。 |
+| **[哈里克](Restoration-of-Grado-ZH-Characters-Stats)** | ![哈里克](images/portraits/halric_full.gif) | [CH08](Restoration-of-Grado-ZH-Ch08) | 战士 | 5 | `CHARACTER_GARCIA` (加西亚) | 为守护乡里盐路商队而举斧作战的盐工。 |
 
 ## 4. 与原版《圣魔之光石》保持一致的底层机制
 

@@ -2,6 +2,22 @@
 
 🌐 [简体中文](Restoration-of-Grado-ZH-Characters-Recruitment) | **English** | [日本語](Restoration-of-Grado-JA-Characters-Recruitment) · [Back to Grado Wiki Home](Restoration-of-Grado-EN)
 
+## 8 New Original Grado Characters — Animated Full Portraits (96×80 · Eye & Mouth)
+
+Animated 96×80 dialogue full portraits for all 8 newly added original Grado playable characters (rendered with GBA eye-blink and 3-frame talking mouth frames):
+
+| **[Odo](Restoration-of-Grado-EN-Characters-Stats)** | **[Reva](Restoration-of-Grado-EN-Characters-Stats)** | **[Rein](Restoration-of-Grado-EN-Characters-Stats)** | **[Elna](Restoration-of-Grado-EN-Characters-Stats)** |
+| :---: | :---: | :---: | :---: |
+| ![Odo](images/portraits/odo_full.gif) | ![Reva](images/portraits/reva_full.gif) | ![Rein](images/portraits/rein_full.gif) | ![Elna](images/portraits/elna_full.gif) |
+| [CH02](Restoration-of-Grado-EN-Ch02) · Knight Lv.4 | [CH01](Restoration-of-Grado-EN-Ch01) · Archer Lv.2 | [CH04](Restoration-of-Grado-EN-Ch04) · Thief Lv.3 | [CH09](Restoration-of-Grado-EN-Ch09) · Cleric Lv.6 |
+
+| **[Falk](Restoration-of-Grado-EN-Characters-Stats)** | **[Perrin](Restoration-of-Grado-EN-Characters-Stats)** | **[Vera](Restoration-of-Grado-EN-Characters-Stats)** | **[Halric](Restoration-of-Grado-EN-Characters-Stats)** |
+| :---: | :---: | :---: | :---: |
+| ![Falk](images/portraits/falk_full.gif) | ![Perrin](images/portraits/perrin_full.gif) | ![Vera](images/portraits/vera_full.gif) | ![Halric](images/portraits/halric_full.gif) |
+| [CH07](Restoration-of-Grado-EN-Ch07) · Wyvern Rider Lv.7 | [CH02](Restoration-of-Grado-EN-Ch02) · Cavalier Lv.3 | [CH05](Restoration-of-Grado-EN-Ch05) · Mage Lv.3 | [CH08](Restoration-of-Grado-EN-Ch08) · Fighter Lv.5 |
+
+## All 26 Playable Characters — Recruitment & Profiles
+
 | Character | Portrait | Group | Join Ch. | Class | Lv | Recruitment Method | Defeat Rule | Description |
 | --- | :---: | --- | --- | --- | ---: | --- | --- | --- |
 | **Amelia** | ![Amelia](images/portraits/amelia.png) | Core 5 | [CH00](Restoration-of-Grado-EN-Ch00) | Recruit | 1 | Joins automatically at Prologue opening (Lord, Convoy carrier, Seizer) | Game Over on defeat | A young girl from a small village in Grado. She is honest and sincere. |

@@ -40,16 +40,16 @@ If you already know official GBA *Fire Emblem: The Sacred Stones* (FE8), read th
 
 ## 3. The 8 Original Grado Allies (Occupying Non-Returning Vanilla FE8 Slots)
 
-| Character | Join Ch. | Class | Lv | Replaced Vanilla Slot | Description |
-| --- | --- | --- | ---: | --- | --- |
-| **[Odo](Restoration-of-Grado-EN-Characters-Stats)** | [CH02](Restoration-of-Grado-EN-Ch02) | Knight | 4 | `CHARACTER_GILLIAM` (Gilliam) | A veteran gate guard of Grado's capital. Steadfast and bound by duty. |
-| **[Reva](Restoration-of-Grado-EN-Characters-Stats)** | [CH01](Restoration-of-Grado-EN-Ch01) | Archer | 2 | `CHARACTER_ROSS` (Ross) | A hunter from an inland Grado town. Sharp-tongued, practical, and loyal. |
-| **[Rein](Restoration-of-Grado-EN-Characters-Stats)** | [CH04](Restoration-of-Grado-EN-Ch04) | Thief | 3 | `CHARACTER_INNES` (Innes) | A streetwise Grado thief who knows every back alley and lock in town. |
-| **[Elna](Restoration-of-Grado-EN-Characters-Stats)** | [CH09](Restoration-of-Grado-EN-Ch09) | Cleric | 6 | `CHARACTER_MOULDER` (Moulder) | A devoted Grado field healer tending refugees beneath the white tents. |
-| **[Falk](Restoration-of-Grado-EN-Characters-Stats)** | [CH07](Restoration-of-Grado-EN-Ch07) | Wyvern Rider | 7 | `CHARACTER_KYLE` (Kyle) | A wyvern rider of Glen's old guard who answers only to Cormag. |
-| **[Perrin](Restoration-of-Grado-EN-Characters-Stats)** | [CH02](Restoration-of-Grado-EN-Ch02) | Cavalier | 3 | `CHARACTER_FORDE` (Forde) | A young cavalier of Grado's border. He seeks order without chains. |
-| **[Vera](Restoration-of-Grado-EN-Characters-Stats)** | [CH05](Restoration-of-Grado-EN-Ch05) | Mage | 3 | `CHARACTER_SYRENE` (Syrene) | A young Grado court mage salvaging records from the burning library. |
-| **[Halric](Restoration-of-Grado-EN-Characters-Stats)** | [CH08](Restoration-of-Grado-EN-Ch08) | Fighter | 5 | `CHARACTER_GARCIA` (Garcia) | A salt-road laborer who took up an axe to shield local convoys. |
+| Character | Portrait | Join Ch. | Class | Lv | Replaced Vanilla Slot | Description |
+| --- | :---: | --- | --- | ---: | --- | --- |
+| **[Odo](Restoration-of-Grado-EN-Characters-Stats)** | ![Odo](images/portraits/odo_full.gif) | [CH02](Restoration-of-Grado-EN-Ch02) | Knight | 4 | `CHARACTER_GILLIAM` (Gilliam) | A veteran gate guard of Grado's capital. Steadfast and bound by duty. |
+| **[Reva](Restoration-of-Grado-EN-Characters-Stats)** | ![Reva](images/portraits/reva_full.gif) | [CH01](Restoration-of-Grado-EN-Ch01) | Archer | 2 | `CHARACTER_ROSS` (Ross) | A hunter from an inland Grado town. Sharp-tongued, practical, and loyal. |
+| **[Rein](Restoration-of-Grado-EN-Characters-Stats)** | ![Rein](images/portraits/rein_full.gif) | [CH04](Restoration-of-Grado-EN-Ch04) | Thief | 3 | `CHARACTER_INNES` (Innes) | A streetwise Grado thief who knows every back alley and lock in town. |
+| **[Elna](Restoration-of-Grado-EN-Characters-Stats)** | ![Elna](images/portraits/elna_full.gif) | [CH09](Restoration-of-Grado-EN-Ch09) | Cleric | 6 | `CHARACTER_MOULDER` (Moulder) | A devoted Grado field healer tending refugees beneath the white tents. |
+| **[Falk](Restoration-of-Grado-EN-Characters-Stats)** | ![Falk](images/portraits/falk_full.gif) | [CH07](Restoration-of-Grado-EN-Ch07) | Wyvern Rider | 7 | `CHARACTER_KYLE` (Kyle) | A wyvern rider of Glen's old guard who answers only to Cormag. |
+| **[Perrin](Restoration-of-Grado-EN-Characters-Stats)** | ![Perrin](images/portraits/perrin_full.gif) | [CH02](Restoration-of-Grado-EN-Ch02) | Cavalier | 3 | `CHARACTER_FORDE` (Forde) | A young cavalier of Grado's border. He seeks order without chains. |
+| **[Vera](Restoration-of-Grado-EN-Characters-Stats)** | ![Vera](images/portraits/vera_full.gif) | [CH05](Restoration-of-Grado-EN-Ch05) | Mage | 3 | `CHARACTER_SYRENE` (Syrene) | A young Grado court mage salvaging records from the burning library. |
+| **[Halric](Restoration-of-Grado-EN-Characters-Stats)** | ![Halric](images/portraits/halric_full.gif) | [CH08](Restoration-of-Grado-EN-Ch08) | Fighter | 5 | `CHARACTER_GARCIA` (Garcia) | A salt-road laborer who took up an axe to shield local convoys. |
 
 ## 4. What Remains Identical to Official FE8
 

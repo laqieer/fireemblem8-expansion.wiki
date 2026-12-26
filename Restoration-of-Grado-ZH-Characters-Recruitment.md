@@ -2,6 +2,22 @@
 
 🌐 **简体中文** | [English](Restoration-of-Grado-EN-Characters-Recruitment) | [日本語](Restoration-of-Grado-JA-Characters-Recruitment) · [返回攻略首页](Restoration-of-Grado-ZH)
 
+## 新增 8 名古拉德原创角色全头像动画（96×80 · 眨眼与说话）
+
+以下为《古拉德复兴录》新增的 8 名原创可操控角色 96×80 全身对话框头像动态预览（按 GBA 实机眨眼与 3 帧口型动画合成）：
+
+| **[奥多](Restoration-of-Grado-ZH-Characters-Stats)** | **[蕾娃](Restoration-of-Grado-ZH-Characters-Stats)** | **[莱因](Restoration-of-Grado-ZH-Characters-Stats)** | **[艾尔娜](Restoration-of-Grado-ZH-Characters-Stats)** |
+| :---: | :---: | :---: | :---: |
+| ![奥多](images/portraits/odo_full.gif) | ![蕾娃](images/portraits/reva_full.gif) | ![莱因](images/portraits/rein_full.gif) | ![艾尔娜](images/portraits/elna_full.gif) |
+| [CH02](Restoration-of-Grado-ZH-Ch02) · 重甲骑士 Lv.4 | [CH01](Restoration-of-Grado-ZH-Ch01) · 弓箭手 Lv.2 | [CH04](Restoration-of-Grado-ZH-Ch04) · 盗贼 Lv.3 | [CH09](Restoration-of-Grado-ZH-Ch09) · 修女 Lv.6 |
+
+| **[法尔克](Restoration-of-Grado-ZH-Characters-Stats)** | **[佩兰](Restoration-of-Grado-ZH-Characters-Stats)** | **[薇拉](Restoration-of-Grado-ZH-Characters-Stats)** | **[哈里克](Restoration-of-Grado-ZH-Characters-Stats)** |
+| :---: | :---: | :---: | :---: |
+| ![法尔克](images/portraits/falk_full.gif) | ![佩兰](images/portraits/perrin_full.gif) | ![薇拉](images/portraits/vera_full.gif) | ![哈里克](images/portraits/halric_full.gif) |
+| [CH07](Restoration-of-Grado-ZH-Ch07) · 龙骑士 Lv.7 | [CH02](Restoration-of-Grado-ZH-Ch02) · 轻骑士 Lv.3 | [CH05](Restoration-of-Grado-ZH-Ch05) · 魔法师 Lv.3 | [CH08](Restoration-of-Grado-ZH-Ch08) · 战士 Lv.5 |
+
+## 全 26 名可操控角色加入与定位一览
+
 | 角色 | 头像 | 分类 | 加入章节 | 职业 | Lv | 加入方式 | 阵亡判定 | 角色简介 / 说明 |
 | --- | :---: | --- | --- | --- | ---: | --- | --- | --- |
 | **阿米莉娅** | ![阿米莉娅](images/portraits/amelia.png) | 核心5将 | [CH00](Restoration-of-Grado-ZH-Ch00) | 新人士兵 | 1 | 序章初期自动加入（主角，兼任运输队与制压者） | 阵亡即 Game Over | 古拉德领内希鲁巴村出身的少女，单纯而直爽。 |
